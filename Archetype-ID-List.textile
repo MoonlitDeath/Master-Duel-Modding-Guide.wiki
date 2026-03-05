@@ -525,133 +525,131 @@ This is the numerical list of Archetypes ID that the game uses, credit to Very T
 521 Blackwing Synchros?
 522 Rescue ACE
 523 Purrely
-524
-525
-526
-527
-528
-529
-530
-531
-532
-533
-534
-535
-536
-537
-538
-539
-540
-541
-542
-543
-544
-545
-546
-547
-548
-549
-550
-551
-552
-553
-554
-555
-556
-557
-558
-559
-560
-561
-562
-563
-564
-565
-566
-567
-568
-569
-570
-571
-572
-573
-574
-575
-576
-577
-578
-579
-580
-581
-582
-583
-584
-585
-586
-587
-588
-589
-590
-591
-592
-593
-594
-595
-596
-597
-598
-599
-600
-601
-602
-603
-604
-605
-606
-607
-608
-609
-610
-611
-612
-613
-614
-615
-616
-617
-618
-619
-620
-621
-622
-623
-624
-625
-626
-627
-628
-629
-630
-631
-632
-633
-634
-635
-636
-637
-638
-639
-640
-641
-642
-643
-644
-645
-646
-647
-648
-649
-650
-651
-652
+524 Mikanko
+525 Chaos
+526 Aquamirror
+527 Infernoble Knight
+528 Visas Starfrost
+529 Labyrinth Wall
+530 Gate Gaurdian/Labyrinth
+531 Gate Guardian
+532 Gold Pride
+533 Firewall 
+534 Mannadium
+535 Nemleria
+536 GranSolfachord
+537 Favorite
+538 Vanquish Soul
+539 Nouvelles
+540 Recipe
+541 Visas
+542 Infernoble Arms
+543 Synchro (cards with synchro in the name like spells/traps)
+544 Crimson Dragon?
+545 Gazelle/Berformet
+546 Charles? Infernoble
+547 Counter
+548 Battlin' Boxer spells/trap
+549 Earthbound Immortal
+550 Red Dragon Archfiend
+551 Tistina
+552 Sinful Spoils
+553 Snake Eyes
+554 Horus
+555 Armored xyz?
+556 Veda
+557 Diabellstar 
+558 Patissciel Couverture
+559 Heart
+560 spells/traps for Spirit monsters
+561 Supreme King
+562 Memento
+563 Centur-Ion 
+564 Vaalmonica
+565 Yubel
+566 Yubel with other related cards
+567 Goblin Biker
+568 Voiceless Voice
+569 Skull Guardian
+570 White
+571 White Aura
+572 Flame Swordsman
+573 Salamandra
+574 Toy
+575 Ashened City
+576 Shining Sarcophagus
+577 Ragnaraika 
+578 Tenpai Dragon
+579 Sangen
+580 Millennium 
+581 White Forest
+582 Fiendsmith
+583 Emblema 
+584 Obliterate!!!
+585 Puppet (again)
+586 Mulcharmy
+587 Tachyon
+588 Union
+589 Blue Tears
+590 Wedju/Grief tablet?
+591 Clear
+592 Mimighoul
+593 Shark
+594 Number 32
+595 Metalmorph spell/trap
+596 Metalmorph monsters
+597 Primite
+598 Azamina
+599 Six Strike
+600 Morganite
+601 Summer Schoolwork Successful!
+602 Ryzeal
+603 Maliss
+604 Ryu-Ge
+605 UNKNOWN/Empty
+606 Gladiator Beast (all)
+607 Diabell
+608 Argostars
+609 Aqua Jet
+610 Dragon Ruler
+611 Temple of the Kings
+612 Apophis
+613 Serket
+614 Murakamo
+615 Motor
+616 Regenesis
+617 Ancient Fairy
+618 Dominus
+619 Dracotail
+620 Yummy
+621 K9
+622 Teleport
+623 Artmage
+624 Power Patron
+625 UNKNOWN/Blank
+626 UNKNOWN/Blank
+627 D/D/D Doom King
+628 Hecahands (TEST)
+629 Koala
+630 Macro Cosmos
+631 UNKNOWN/Blank
+632 UNKNOWN/Blank
+633 UNKNOWN/Blank
+634 Junk Warrior
+635 Boss Rush/BES
+636 Ecclesia, the Virtuous
+637 UNKNOWN/Blank
+638 Magnet spells
+639 UNKNOWN/Blank
+640 UNKNOWN/Blank
+641 Call of the Haunted
+642 UNKNOWN/Blank
+643 Fairy Tail
+644 Heroic Champion
+645 UNKNOWN/Blank 
+646 UNKNOWN/Blank
+647 UNKNOWN/Blank
+648 UNKNOWN/Blank
+649 Aleister the Invoker
+650 Invoke
 
