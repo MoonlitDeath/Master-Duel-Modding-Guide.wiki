@@ -1,0 +1,511 @@
+This is the numerical list of Archetypes ID that the game uses, credit to Very Tired Anna for a lot of the names-
+
+
+0 Toon 
+1 Archfiend (Daemon) 
+2 Gravekeeper 
+3 Guardian 
+4 Dark Scorpion 
+5 Amazoness 
+6 Ninja 
+7 LV 
+8 Elemental Hero 
+9 Destiny Hero 
+10 Neos 
+11 Elemental Hero Neos as specific fusion material 
+12 Neo or cards that mentions Neos or Neo Spacian 
+13 Ojama 
+14 Batteryman 
+15 Dark World 
+16 BES
+17 Ancient Gear 
+18 Sphinx 
+19 Machina 
+20 Harpie 
+21 Roid 
+22 Vehicroid 
+23 Neo-spacian 
+24 Chrysalis 
+25 Alien 
+26 Phantom Beast 
+27 Hero 
+28 Allure Queen 
+29 Gadget 
+30 Six Samurai 
+31 Crystal Beast 
+32 Volcanic 
+33 Blaze Accelerator 
+34 Venom 
+35 Cloudian 
+36 Gladiator Beast 
+37 Gladiator Beast’s Battle 
+38 Bamboo Sword 
+39 Evil Hero 
+40 Dizzy
+41 Arcana Force 
+42 Fossil 
+43 Skyblaster 
+44 Forbidden One 
+45 Ultimate Crystal God (Rainbow Dragon/Rainbow) 
+46 Fusion that has Cyber Dragon specifically as fusion material 
+47 Ice Barrier 
+48 Ally of Justice 
+49 Saber 
+50 Worm
+51 Lightsworn
+52 Frog 
+53 Synchro that specifically list Nitro Synchron as synchro material 
+54 Genex 
+55 Mist Valley 
+56 Flamvell 
+57 ALL HERO 
+58 Morphtronic
+59 Iron Chain 
+60 Naturia 
+61 Clear 
+62 Red-eyes 
+63 Blackwing 
+64 Assault Mode 
+65 Fabled 
+66 Jurrac 
+67 R-Genex 
+68 Earthbound Immortal 
+69 Koa’ki Meiru 
+70 Infernity 
+71 X-Saber 
+72 Fortune Lady 
+73 Dragunity 
+74 Fortune Fairy 
+75 Synchron 
+76 Majestic 
+77 Reptilianne 
+78 Shien 
+79 Junk
+80 Inmato 
+81 Malefic 
+82 Gem 
+83 Gem-Knight 
+84 Laval 
+85 Vylon 
+86 Scrap 
+87 Watt 
+88 Fusion/Polymerization 
+89 Infinity (Meklord Emperor & Meklord Astro) 
+90 (Meklord Emperor & Meklord Army)
+91 T.G. 
+92 Karakuri 
+93 Ritua (Gishki and some cards that has the word Ritua in japan) 
+94 Gusto 
+95 Steelswarm 
+96 Reactor 
+97 Agent 
+98 Nordic 
+99 Nordic Beast 
+100 Nordic Alfar 
+101 Nordic Ascendant 
+102 Nordic Relic 
+103 Aesir
+104 Symphonic Warrior 
+105 Resonator 
+106 Masked Hero 
+107 Vision Hero 
+108 Meklord Emperor (Kikōtei) 
+109 Meklord Army (Kikōhei) 
+110 Meklord (Kikō)
+111 Wind-up 
+112 Penguin 
+113 Evoltile 
+114 Evolsaur 
+115 Trap Hole  
+116 Timelord 
+117 Constellar 
+118 Lswarm 
+119 Number 
+120 Gagaga
+121 Gogogo 
+122 Photon 
+123 Ninjitsu 
+124 Inzektor 
+125 Infestation 
+126 Bounzer 
+127 Butterspy 
+128 Hieratic 
+129 Djinn 
+130 Heroic 
+131 Chronomaly
+132 Spellbook 
+133 Madolche 
+134 Geargia 
+135 Xyz 
+136 Atlantean 
+137 Mermail
+138 Abyss 
+139 Prophecy 
+140 Nimble
+141 Duston 
+142 Heraldic 
+143 Noble Knight 
+144 Fire King 
+145 Galaxy 
+146 Noble Arms 
+147 Fire Fist 
+148 Fire Formation 
+149 Hazy Flame 
+150 (Hazy Flame again?) I have this listed twice
+151 ZW 
+152 Utopia
+153 Gimmick Puppet 
+154 Dododo 
+155 Battlin’ Boxer 
+156 Mecha Phantom Beast 
+157 Fire King Avatar 
+158 Number C 
+159 CXyz 
+160 Geargiano
+161 Super Defense Robot 
+162 Orbital (Super Defense Robot) 
+163 Umbral Horror 
+164 Star Seraph 
+165 Bujin 
+166 Traptrix 
+167 Trap Hole 
+168 Utopia Ray 
+169 Heroic Challenger 
+170 Malicevorous 
+171 Ghostrick 
+172 Vampire 
+173 Stray Cat
+174 Cyber Dragon 
+175 Cyber (except Cyber Dragon) 
+176 Sylvan 
+177 Necrovalley 
+178 Zubaba 
+179 Fishborg 
+180 Rank-up Magic 
+181 Heraldry 
+182 Artifact 
+183 Evolzar 
+184 Galaxy-eyes 
+185 Galaxy-eyes tachyon 
+186 Number (C)102-107 
+187 (Pendulum) Magician 
+188 Odd-eyes 
+189 Legendary Dragon 
+190 Legendary Knight 
+191 Winged Kuriboh 
+192 Stradust
+193 Sprout 
+194 Artorigus 
+195 Laundsallyn 
+196 Superheavy Samurai 
+197 Melodious 
+198 Tellarknight 
+199 Shaddoll 
+200 Yang Zing 
+201 Performapal
+202 Change 
+203 Burning Abyss 
+204 U.A. 
+205 D/D 
+206 D/D/D (start from Supreme King Kaiser) 
+207 Fluffal 
+208 Frightfur 
+209 Qli 
+210 Deskbot 
+211 Goblin 
+212 Entity 
+213 Dark Contract 
+214 Gottom 
+215 Yosenju 
+216 Nekroz
+217 Ritual Beast 
+218 Ritual Beast Tamer 
+219 Spiritual Beast 
+220 Raidraptor 
+221 Infernoid 
+222 Jinzo 
+223 Gaia the Fierce Knight 
+224 Monarch 
+225 Charmer 
+226 Familiar Possessed 
+227 Crystal 
+228 Warrior 
+229 Power Tool 
+230 Dark Magician Girl 
+231 Edge Imp 
+232 Zefra 
+233 Melodious Maestra 
+234 Ritual Beast Ulti 
+235 Stellarknight 
+236 Void 
+237 Performage 
+238 Dracoslayer 
+239 Igknight 
+240 Aroma 
+241 Empowered Warrior
+242 Empowering 
+243 Prediction Princess 
+244 Aquactress 
+245 Aquarium 
+246 Black Luster Soldier 
+247 Majespecter 
+248 Graydle 
+249 Kozmo 
+250 Kaiju 
+251 Speedroid 
+252 PSY-Frame 
+253 Red Dragon Archfiend 
+254 Paleozoic 
+255 Dante
+256 Buster Blader 
+257 Destruction Sword 
+258 Dinomist 
+259 Shiranui 
+260 Dracoverlord 
+261 Exodia 
+262 The Phantom Knights
+263 The Phantom Knights
+264 Super Quant 
+265 Super Quantum 
+266 Super Quantal Mech Beast 
+267 Blue-eyes 
+268 Utopi 
+269 Lunalight 
+270 Amorphage
+271 Celtic Guard 
+272 Magician Girl 
+273 Spell/trap that mentions Dark Magician 
+274 Metalfoes 
+275 Triamid 
+276 Assault blackwing 
+277 Cubic 
+278 Chaos (Ritual) 
+279 Cyber Angel 
+280 Cipher 
+281 Flower Cardian 
+282 Silent Swordsman 
+283 Silent Magician 
+284 Magnet Warrior 
+285 Everything that mentions Dark Magician 
+286 Kuriboh
+287 Crystron 
+288 Chemicritter 
+289 Apoqli (including Qlimate Change) 
+290 Subterror 
+291 Subterror Behemoth 
+292 SPYRAL 
+293 SPYRAL Gear 
+294 Abyss Actor 
+295 Abyss Script 
+296 Darklord 
+297 Windwitch 
+298 Zoodiac 
+299 Odd-Eyes Pendulum 
+300 SPYRAL MISSION 
+301 Predap 
+302 Predaplant 
+303 Superheavy Samurai Soul 
+304 Invoked 
+305 Dark Rebellion 
+306 Clear Wing 
+307 Starving Venom 
+308 Pendulumgraph 
+309 Skyscraper 
+310 Magician’s 
+311 Lyrilusc 
+312 Supreme King Gate 
+313 Supreme King Dragon 
+314 True Draco (True) 
+315 Phantasm Spiral 
+316 Pendulum 
+317 Gandora
+318 Trickstar 
+319 Gouki 
+320 World Chalice 
+321 World Legacy 
+322 Clear Wing 
+323 Starving Venom 
+324 Cyberdark 
+325 Bonding 
+326 Talker 
+327 Rokket
+328 Altergeist 
+329 Krawler 
+330 Metaphys 
+331 Vendread 
+332 F.A. 
+333 Magical Musket 
+334 The Weather 
+335 Parshath 
+336 Secret Six Samurai 
+337 Tindangle 
+338 Mekk-Knight 
+339 Mythical Beast 
+340 Evolution Pill 
+341 Borrel 
+342 -Eyes Restrict 
+343 Armed Dragon 
+344 Spell/Trap that mentions Ancient Gear Golem 
+345 Knightmare 
+346 Elementsaber 
+347 Elemental Lord
+348 Fur Hire 
+349 Sky Striker Ace 
+350 Sky Striker 
+351 Crusadia 
+352 Impcantation 
+353 Spell/trap cards that mentions Blue-eyes white dragon
+354 Castle of Stromberg 
+355 Cynet 
+356 Salamangreat 
+357 Dinowrestler 
+358 Orcust 
+359 Thunder Dragon 
+360 Forbidden (quickplay Spell) 
+361 Danger!
+362 Photon/Galaxy 
+363 Nephthys 
+364 Prank-kids 
+365 Mayakashi 
+366 Valkyrie
+367 Spectalsword 
+368 Neos? 
+369 Spell/trap that mentions “Harpie Lady” or “Harpie Lady Sisters” 
+370 Machine Angel 
+371 Rose Dragon 
+372 Sanctuary in the Sky 
+373 Bushido counters  
+374 Smile 
+375 Assault Mode Activate
+376 Time Thief 
+377 Infinitrack 
+378 Witchcrafter 
+379 Evil Eye
+380 Endymion 
+381 Marincess 
+382 Tenyi 
+383 Simorgh 
+384 Battlewasp 
+385 Spirit Message 
+386 Evil HERO 
+387 Unchained 
+388 Unchained Soul 
+389 Dream Mirror
+390 Mathmech 
+391 Dragonmaid 
+392 Generaider 
+393 @Ignister 
+394 A.I. 
+395 Ancient Warriors 
+396 Megalith 
+397 Palladium Oracle 
+398 Onomat 
+399 Utopic Future 
+400 Rose 
+401 Rebellion 
+402 Codebreaker
+403 Nemeses
+404 King Barbaros 
+405 Plunder Patrol
+406 Adamancipator
+407 Rikka
+408 Golden Lord
+409 Elidlixir
+410 Golden Land
+411 Phantasm (Sacred Beast’s boss) 
+412 Sacred Beast 
+413 Spiral Spear Strike 
+414 Dogmatika
+415 Melffy
+416 Potan
+417 Roland
+418 Koa'ki Meru
+419 Ra
+420 Meklord Astro
+421 Jinzo
+422 Fossil
+423 Numeron
+424 Numeron Gate
+425 Appliancer
+426 Possessed
+427 Spiritual Earth Art - Kurogane (only card here)
+428 Spiritual Water Art - Aoi
+429 Spiritual Fire Art - Kurenai
+430 Spiritual Wind Art - Miyabi
+431 Toon (again)
+432 Tri-Brigade
+433 Virtual World
+434 Virtual World Gate
+435 Dual Avatar
+436 Magistus
+437 Twin
+438 Twin+ Li La Rap
+439 Live Twin
+440 Evil Twin
+441 Drytron
+442 Myutant
+443 Spriggans
+444 S- Force
+445 Skull Servant
+446 Relinquished/Restrict
+447 Cipher Dragon
+448 Sunavalon
+449 Sunvine
+450 Starry Knight
+451 Amazement
+452 Amaze Attraction
+453 Branded
+454 ZS
+455 Zexal
+456 Rank-Down
+457 War Rock
+458 Materiactor
+459 Doll Monster
+460 Rose Dragon
+461 Ogoadic
+462 Solfachord
+463 Ursarctic
+464 Despia
+465 Mystical Beast of the Forest
+466 Magikey
+467 Stardust
+468 Gunkan
+469 Cyber (All)
+470 Stealth Kragen
+471 c1000
+472 Joker
+473 Alien
+474 Spells of Kuriboh
+475 Number/Numeral
+476 Swordsoul
+477 Icejade
+478 Floowandereeze
+479 Topologic
+480 Branded
+481 Destiny Hero spell/traps
+482 spells/traps for Gemini?
+483 Sunseed
+484 Beetrooper
+485 Hyperion
+486 P.U.N.K
+487 Exosister
+488 Adventure? Not sure
+489 Dinomorphia
+490 Lady of Lament
+491 Blue Eyes
+492 Seventh
+493 Barian's
+494 Kairyu-Shin
+495 Sea Stealth
+496 Umi
+497 Puppet
+498 Libromancer
+499 Therion
+500 Scareclaw
+501 Battleguard
+502 Vaylantz
+503 Labrynth 
+504 Welcome Labrynth 
+505 Runick
+506 
+
