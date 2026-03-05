@@ -1,5 +1,5 @@
 As of March 4th, 2026
-Note- Some cards above 4007 and after 30000 are not obtainable normally.
+Note- Some cards below 4007 and after 30000 are not obtainable normally.
 
 3001- UNKNOWN
 3165- Borrelshroud Dragon
