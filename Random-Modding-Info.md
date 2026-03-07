@@ -1,2 +1,2 @@
-Maximum Mode- 
+-**Maximum Mode** 
 These are like Link monsters that have to have their Maximum attack in their Defense slot in the prop bin. If the value is 0 in the Def value, they are not able to be special summoned/maximum summoned. You can just write the regular maximum attack value in the def slot.
