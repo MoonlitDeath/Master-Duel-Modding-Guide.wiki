@@ -1,0 +1,342 @@
+Cards removed either don't work or have an irl counterpart already in the game. They can still be added into the cardlist.json and card craftable json in ygomaster.
+
+
+3459 - Time Angel 
+3460 - Time Maiden - *Removed*              
+3461 - Lazion, the Timelord - *Removed*        
+3462 - Zaphion, the Timelord - *Removed*       
+3463 - Sadion, the Timelord - *Removed*        
+3464 - Kamion, the Timelord  - *Removed*       
+3465 - Michion, the Timelord - *Removed*       
+3466 - Hailon, the Timelord  - *Removed*       
+3467 - Raphion, the Timelord - *Removed*      
+3468 - Gabrion, the Timelord - *Removed*       
+3469 - Sandaion, the Timelord - *Removed*      
+3470 - Nonexistence
+3471 - Endless Emptiness
+3472 - Infinite Light
+3473 - Empress's Staff
+3474 - Empress's Crown
+3475 - Aurora Draw
+3476 - Chaos Bloom
+3477 - Chaos Blast
+3478 - Future Destruction
+3479 - Afterglow   - *Removed, doesn't work*                    
+3480 - Cursed Synchro
+3481 - High Rate Draw
+3482 - Meklord Emperor Creation
+3483 - Infinite Prison
+3484 - T.G. Metal Skeleton - *Removed*           
+3485 - T.G. Gear Zombie  - *Removed*            
+3486 - T.G. Drill Fish  - *Removed*              
+3489 - Gjallarhorn
+3490 - Hand-Holding Genie  - *Removed*           
+3491 - Zushin the Sleeping Giant   - *Removed*   
+3492 - Scrum Force - *Removed* 
+3493 - Dimension Equilibrium
+3494 - Beast Burial Ritual
+3495 - Tuning Collapse
+3496 - Destruction Trigger
+3497 - Thousand Crisscross
+3498 - Superficial Peace
+3499 - Passion of Baimasse
+3500 - Stray Cat
+3501 - Monster Cat
+3502 - Stray Cat Girl
+3503 - Cat Girl
+3504 - Cat Girl Magician
+3505 - Inviting Cat
+3506 - Cat World 
+3507 - Gold Coins for Cats
+3508 - Antidote Nurse
+3509 - Southern Stars
+3511 - Playmaker
+3512 - Tomato in Tomato
+3513 - Tomato King
+3514 - Tomato Paradise
+3515 - Giant Ushi Oni
+3516 - Tribulldog
+3517 - Sumo King Dog
+3518 - Doubulldog
+3519 - Dogking
+3520 - Fire Lily
+3521 - Ferocious Flora
+3522 - Cosmos
+3523 - Zen Garden
+3524 - Indestructible Airship Hindenkraft
+3525 - Unsinkable Titanica
+3598 - Armored White Bear
+3599 - Synchro Monument
+3600 - Frozen Fitzgerald - *Removed* 
+3601 - Dark Diviner - *Removed* 
+3602 - Hundred Eyes Dragon - *Removed* 
+3603 - Underground Arachnid  - *Removed* 
+3604 - Zeman the Ape King - *Removed* 
+3605 - Dark Tuner Catastrogue - *Removed* 
+3606 - Dark Tuner Chaos Rogue - *Removed* 
+3607 - Dark Tuner Nightmare Hand - *Removed* 
+3608 - Dark Tuner Spider Cocoon - *Removed* 
+3609 - Dark Tuner Dark Ape - *Removed* 
+3610 - Dark Wave
+3611 - Crystal Skull
+3612 - Ashoka Pillar
+3613 - Cabrera Stone
+3614 - Triangle O 
+3616 - Masked Knight LV3
+3617 - Masked Knight LV5
+3618 - Masked Knight LV7
+3619 - Chariot Pile
+3620 - Fortune Fairy Hikari 
+3621 - Fortune Fairy En
+3622 - Fortune Fairy Hu
+3623 - Fortune Fairy Swee
+3624 - Fortune Fairy Ann
+3625 - Fortune Fairy Chee
+3626 - Unacceptable Result
+3627 - Luck Loan
+3628 - Miracle Stone
+3629 - Blizzard Lizard
+3630 - Ice Mirror
+3631 - Gate Defender
+3632 - Defender's Mind
+3634 - Synchro Spirits
+3635 - Trick Battle
+3636 - Synchro Back
+3637 - Double Ripple
+3638 - Power Converter
+3639 - Central Shield
+3640 - Pain to Power
+3641 - Altar of the Bound Deity
+3644 - Discord Counter
+3645 - Terminal Countdown
+3646 - Dark Tuner Doom Submarine - *Removed* 
+3647 - Dark Tuner Dark Goddess Witaka - *Removed* 
+3648 - Dark Flattop - *Removed* 
+3649 - Moon Dragon Quilla - *Removed* 
+3650 - Cursed Prison
+3651 - Dark Matter
+3653 - Loan Token
+3654 - Toichi the Nefarious Debt Collector
+3655 - Endless Loan
+3657 - Wise Core
+3658 - Sky Core
+3659 - Grand Core
+3660 - Meklord Emperor Wisel
+3661 - Wisel Top
+3662 - Wisel Attack
+3663 - Wisel Guard
+3664 - Wisel Carrier
+3665 - Meklord Emperor Skiel
+3666 - Skiel Top
+3667 - Skiel Attack
+3668 - Skiel Guard
+3669 - Skiel Carrier
+3670 - Meklord Emperor Granel 
+3671 - Granel Top
+3672 - Granel Attack
+3673 - Granel Guard
+3674 - Granel Carrier
+3675 - Wisel Top 3
+3676 - Wisel Attack 3
+3677 - Wisel Guard 3
+3678 - Skiel Attack 3
+3679 - Skiel Carrier 3
+3680 - Skiel Attack 5
+3681 - Skiel Carrier 5
+3683 - Infernity Zero
+3684 - Infernity Des Gunman
+3685 - Hook the Hidden Knight
+3694 - Double Type Rescue
+3695 - Twin Vortex
+3696 - Spark Breaker
+3697 - Labyrinth of Kline
+3698 - Battle Return
+3699 - Divergence
+3700 - Absurd Stealer
+3701 - Convert Ghost
+3702 - Infinity Force
+3703 - Jester Queen
+3704 - Card of Distrain
+3705 - Jester's Panic
+3706 - Hidden Passage
+3707 - Late Penalty
+3708 - Tuning Barrier
+3709 - Noble Knight's Spearholder
+3710 - Horse of the Floral Knights
+3711 - Noble Knight's Shield-Bearer
+3712 - Ecole de Zone
+3713 - Soul Binding Gate 
+3714 - Centaur Mina
+3715 - Imitation
+3716 - For Our Dreams
+3717 - Fleur de Vertiges
+3718 - Floral Shield
+3719 - Chain Close
+3720 - Fallen Paradise
+3721 - Slash Draw
+3722 - Load of Darkness
+3723 - Infinite Fiend Mirror
+3724 - Arcana Force XII - The Hanged Man
+3725 - Bond Between Teacher and Student
+3726 - Dark Magic Twin Burst
+3727 - Arcana Force VIII - The Strength
+3728 - Dark Spiral Force
+3729 - Neos Spiral Force
+3730 - The Sky Lord
+3731 - The Material Lord
+3732 - The Spiritual Lord
+3733 - Malefic Divide
+3734 - Suit of Sword X
+3735 - Malefic Force
+3736 - Malefic Selector
+3737 - Jurassic Impact
+3738 - Last Machine Acid Virus
+3739 - Toy Soldier
+3740 - Toy Emperor
+3741 - Crowning of the Emperor
+3742 - White Veil 
+3743 - Scab Scar Knight
+3744 - Efflorescent Knight
+3745 - Cenozoic Fossil Knight - Skullger
+3746 - Mesozoic Fossil Knight - Skullknight
+3747 - Time Stream
+3748 - Fossil Fusion
+3749 - B.E.S. Assault Core
+3750 - Shield Recovery
+3753 - The Rival's Name
+3754 - Burst Impact
+3758 - Crystal Slicer
+3759 - D - Mind
+3760 - Ojamandala
+3761 - Pride Shout
+3762 - Kiteroid
+3763 - Plasma Warrior Eitom
+3764 - Declaration of Rebirth
+3765 - Lord of Dark Summons 
+3766 - Zero Sprite
+3767 - Fog Castle
+3768 - Sacred Protective Barrier
+3769 - Dark Archetype
+3770 - Dark Psycho Eye
+3771 - Flame Wall
+3772 - Volcanic Wall
+3773 - The Unchosen One
+3774 - Clear Cube
+3775 - Clear Phantom
+3776 - Clear Rage Golem
+3777 - Clear Vicious Knight
+3778 - Final Penalty
+3779 - Climactic Barricade
+3780 - Clear Wall 
+3781 - Attribute Mastery
+3782 - Attribute Bomb
+3783 - Attribute Gravity
+3784 - Attribute Chameleon
+3786 - Amphibian Angel - Frog-hael
+3787 - Satellite Laser Balsam
+3788 - Power Zone
+3789 - Toon Kingdom
+3791 - Diving Exploder
+3792 - Basara
+3793 - Contaminated Earth
+3794 - Red Nova
+3795 - Mirror Resonator
+3796 - Chain Resonator
+3797 - Mach Synchron
+3798 - High and Low
+3799 - Converging Wishes
+4344 - Mooyan Curry
+4355 - Spellbinding Circle
+4867 - Polymerization
+5165 - Dark Magician
+5171 - Dizzy Tiger
+5172 - Dizzy Angel
+5173 - Hot Sauce Bottle
+5174 - Flipping the Table - *Removed* 
+5175 - Swordsman Of Doom Lithmus - *Removed* 
+5176 - Ritual of Lithmus - *Removed* 
+5177 - Maiden in Love
+5178 - Cupid Kiss
+5179 - Defense Maiden
+5180 - Happy Marriage
+5181 - Illusion Gate - *Removed* 
+5182 - Amazoness Arena
+5183 - Dark Scorpion Retreat
+5184 - Dark Scorpion - Tragedy of Love
+5185 - Archfiend Matador
+5186 - Ritual of the Matador
+5187 - Dark Arena
+5188 - Chaos Distill
+5189 - Philosopher's Stone - Sabatier - *Removed* 
+5190 - Ayer's Rock Sunrise - *Removed* 
+5275 - Bait Doll
+5280 - Spirit Elimination
+5297 - Card of Last Will - *Removed* 
+5392 - Convulsion of Nature
+5494 - Question
+5629 - Double Spell
+5925 - Ulevo
+5929 - Meteo the Matchless
+6276 - Pole Position
+6459 - Tyler the Great Warrior
+6533 - King of Destruction - Xexex
+6534 - Queen of Fate - Eternia
+6627 - Learning Elf
+6629 - Mirror Barrier
+6649 - Armament Reincarnation
+6715 - Battlefield Tragedy
+6786 - Dragonic Warrior
+6849 - Prima Light
+6958 - Testament of the Arcane Lords
+6959 - Armament of the Lethal Lords
+6989 - Elemental HERO Air Neos
+7055 - Shuttleroid
+7374 - Chimaera, the Master of Beasts
+7375 - Emperor of Lightning
+7513 - Poisonous Viper
+7992 - Tyr, the Vanquishing Warlord
+7993 - Lorelei, the Symphonic Arsenal
+8267 - Shiba-Warrior Taro
+8381 - Fallen Angel in Darkness
+8610 - Aggiba, the Malevolent Sh'nn S'yo
+8611 - Skuna, the Leonine Rakan
+8886 - Nurikabe
+9072 - Masked HERO Dusk Crow
+9247 - Stardust Divinity
+9248 - Grizzly, the Red Star Beast
+9270 - Masked HERO Fountain
+9412 - Einroid
+9850 - King Landia the Goldfang
+9851 - Queen Nereia the Silvercrown
+10112 - Holactie the Creator of Light
+10113 - Magi Magi ☆ Magician Gal
+10321 - Legendary Dragon of White
+10322 - Legendary Magician of Dark
+10685 - Creator of Hope
+10828 - Winning Formula
+10845 - Grandopolis, The Eternal Golden City
+10846 - E☆HERO Pit Boss
+11124 - Creator of Miracles
+11306 - Nanana
+11455 - The Twin Kings, Founders of the Empire
+11456 - Leonardo's Silver Skyship
+11738 - Harmonic Oscillation
+12045 - Kuzunoha, the Onmyojin
+12046 - Sakyo, Swordmaster of the Far East
+12732 - Juno, the Celestial Goddess
+12733 - Shelga, the Tri-Warlord
+13347 - Sanctity of Dragon
+13348 - Iron Knight of Revolution
+14048 - Noritoshi in Darkest Rainment
+14049 - Amatsu-Okami of the Divine Peaks
+14365 - Blue-Eyes Alternative Ultimate Dragon
+14366 - Magician of Black Chaos MAX
+14367 - Exodia, the Legendary Defender
+14368 - Palladium Oracle Mana
+14369 - Red-Eyes Alternative Black Dragon
+14370 - Neo Kaiser Glider
+14384 - Ankuriboh
+14385 - True Exodia
+14529 - Lucifer Light Bringer
+14796 - Kaiser Eagle, the Heavens' Mandate
+14797 - Skyfaring Castle of the Black Forest
