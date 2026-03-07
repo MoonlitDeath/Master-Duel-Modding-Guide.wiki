@@ -177,8 +177,8 @@ Cards removed either don't work or have an irl counterpart already in the game. 
 3722 - Load of Darkness
 3723 - Infinite Fiend Mirror
 3724 - Arcana Force XII - The Hanged Man
-3725 - Bond Between Teacher and Student
-3726 - Dark Magic Twin Burst
+3725 - Bond Between Teacher and Student - *Removed*
+3726 - Dark Magic Twin Burst - *Removed*
 3727 - Arcana Force VIII - The Strength
 3728 - Dark Spiral Force
 3729 - Neos Spiral Force
