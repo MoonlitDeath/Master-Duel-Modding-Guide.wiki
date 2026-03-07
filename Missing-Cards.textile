@@ -77,7 +77,7 @@ Cards removed either don't work or have an irl counterpart already in the game. 
 3607 - Dark Tuner Nightmare Hand - *Removed* 
 3608 - Dark Tuner Spider Cocoon - *Removed* 
 3609 - Dark Tuner Dark Ape - *Removed* 
-3610 - Dark Wave
+3610 - Dark Wave - *Removed*  
 3611 - Crystal Skull
 3612 - Ashoka Pillar
 3613 - Cabrera Stone
@@ -114,7 +114,7 @@ Cards removed either don't work or have an irl counterpart already in the game. 
 3648 - Dark Flattop - *Removed* 
 3649 - Moon Dragon Quilla - *Removed* 
 3650 - Cursed Prison
-3651 - Dark Matter
+3651 - Dark Matter - *Removed* 
 3653 - Loan Token
 3654 - Toichi the Nefarious Debt Collector
 3655 - Endless Loan
