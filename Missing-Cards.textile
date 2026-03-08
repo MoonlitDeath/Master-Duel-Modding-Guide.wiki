@@ -340,3 +340,390 @@ Cards removed either don't work or have an irl counterpart already in the game. 
 14529 - Lucifer Light Bringer
 14796 - Kaiser Eagle, the Heavens' Mandate
 14797 - Skyfaring Castle of the Black Forest
+==============================================
+Start of Rush cards-
+15150 - Sevens Road Magician
+15151 - Torna the Windweaver
+15152 - Ansler the Magical Swordsman
+15153 - Hydro Magician
+15154 - Dark Sorcerer
+15155 - Mystic Dealer
+15156 - Magical Beast Wolfang
+15157 - Spell Archer
+15158 - Shining Shaman
+15159 - Straynge Cat
+15160 - Wind Spirit's Protection
+15161 - Magical Stream
+15162 - Dark Revelation
+15163 - Curtain of Sparks
+15164 - Multistrike Dragon Dragias
+15165 - Gravity Press Dragon
+15166 - Fire Guardian
+15167 - Dragon Knight of Darkness
+15168 - Dragorite
+15169 - Twin Edge Dragon
+15170 - Dragon's Sage
+15171 - Dragon Bat
+15172 - Phoenix Dragon
+15173 - Draco the Tiny
+15174 - Dragonic Pressure
+15175 - Dragon's Inferno
+15176 - Dragon Encounter
+15177 - Vengeful Dragon's Counterattack
+15178 - Sevens Road Witch
+15184 - Blue-Eyes White Dragon
+15185 - Raidacross, Hero of the Dawn
+15186 - Hilt, the Bearer of Noble Arms
+15187 - Fire Golem
+15188 - Whispering Fairy
+15189 - Kuribot
+15190 - Dragonic Slayer
+15191 - Sportsdragon Slugger
+15192 - Sportsdragon Pitcher
+15193 - Prima Guitarna the Shining Superstar
+15194 - Yamiruler the Dark Delayer
+15195 - Ancient Turtle Protector
+15196 - Spice the Elite Noodle Ninja
+15197 - Tang the Noodle Ninja
+15198 - Battle Shark Samegalon
+15199 - Max Raider
+15200 - Diabolic King Beetle
+15201 - Sonic Attacker
+15202 - Thunder the Thunder
+15203 - Defender of Dragon Sorcerers
+15204 - Pierce!
+15205 - Recovery Force
+15206 - Road Magic - Explosion
+15207 - Road Magic - Tempest
+15208 - Hammer Crush
+15209 - One-Side Reverse
+15210 - Counter Cannonball
+15211 - Brutal Retribution
+15212 - 1-Up
+15213 - Crawling Dragon
+15214 - Machine Attacker
+15215 - LaMoon
+15216 - Faith Bird
+15217 - Feral Imp
+15218 - Lesser Dragon
+15219 - Arma Knight
+15220 - Silver Fang
+15221 - Lizard Soldier
+15222 - Little D
+15223 - Binding Chain
+15224 - Petit Moth
+15225 - Skull Servant
+15226 - Seal of the Ancients
+15227 - Sparks
+15228 - Mountain
+15230 - Call of the Earthbound
+15231 - Gust
+15327 - Mask of Volos
+15328 - Gaia The Fierce Knigh
+15351 - Red-Eyes Black Dragon
+15352 - Black Dragon's Chick
+15353 - Inferno Fire Blast
+15404 - Righteous Dragon
+15410 - Dark Magician
+15411 - Sportsdragon Keeper
+15412 - Wattkiss
+15413 - Watangel
+15414 - Mammoth Graveyard
+15415 - Megazowler 
+15416 - Bubbly Elf
+15417 - LaMoon the Party Princess
+15418 - Kanan the Sword Diva
+15419 - Beast Gear Gyro Jackal
+15420 - Beast Gear Buggy Dog
+15421 - Beast Gear Moto Wolf
+15422 - Jet Barracuda
+15423 - Heat Dartfish
+15424 - Harpie Girl
+15425 - Vishwar Randi
+15426 - Sevens Road Mage
+15427 - Lightning Voltcondor
+15428 - Full Meteor Impact
+15429 - Sportsdragon Defender
+15430 - Sportsdragon Striker
+15431 - Shock Dragon
+15432 - Piercing Dragon Bunker Strike
+15433 - Romanpick
+15434 - Romic n' Roller
+15435 - Esperade the Smashing Superstar
+15436 - Nandes the Fire Awakener
+15437 - Dian Keto the Boogie Master
+15438 - Beast Gear Emperor Catapult Kong
+15439 - Super King Rex
+15440 - Wicked Shadow Dark Lurker
+15441 - Royal Rebel's Heavy Metal
+15442 - Hydro Cannon Big Bluefin
+15443 - Archfiend's Summoning Flute
+15444 - Shaman Octopus
+15445 - Innocent Lancer
+15446 - Road Magic - Tectonic Shift
+15447 - Lullabind
+15448 - Party Party Party
+15449 - Apocalypse - Beast Gear World
+15450 - Thousand Knives
+15451 - Dark Magic Attack" (RD)
+15452 - Blades of Divine Wind
+15453 - Attribute Shift Bomb
+15454 - Blue Medicine" (RD)
+15455 - Party Time - Disco Ball
+15456 - Double Block
+15457 - Driving Snow
+15458 - Siesta Hold
+15459 - Rage and Conspiracy
+15460 - Phantom Bind
+15561 - Road Magic - Flowback
+15562 - Silver Wolf
+15581 - Volcano Attack Dragon
+15582 - Burst Breath of Destruction
+15583 - Dragon's Fortitude
+15594 - Sea Dragon King Granganus
+15595 - Light Sorcerer
+15596 - Echeclus the Star Knight
+15597 - Printing Presser
+15598 - The Noodle Art of Roastery
+15599 - Thousand Attack Rocket
+15600 - Wasteland
+15601 - Bait Bite Ball
+15602 - Return
+15603 - Beast Summoner
+15604 - Long Shield Gardna
+15605 - Eldign Patrol Ship
+15606 - Savage Claw Tiger
+15607 - Kuribotriple
+15608 - Triple Threat Thunder
+15609 - Counter Shield
+15610 - Stock the Noodle Ninja
+15611 - The Noodle Art of Savory
+15648 - Kuribot" (2nd artwork)
+15649 - Kimeruler the Dark Raider
+15650 - Umegumi the Ruler's Squad
+15651 - Yurushima Sage
+15652 - Yurushima Warrior
+15653 - Blue Falcon Tengu
+15654 - Yurushima the Hermit
+15655 - Masaki the Legendary Samurai
+15656 - Crying Moon Rabbit
+15657 - Shield & Sword
+15658 - Bonded Bowing
+15659 - Block Attack
+15660 - Powerful Pierce!!
+15661 - Scroll of Salutation
+15662 - Hermit's Soul
+15663 - Royal Rebel's Invasion
+15664 - Royal Rebel's Growl
+15665 - Royal Rebel's Rocker
+15666 - Royal Rebel's Shout
+15667 - Palace Gargoyle
+15668 - Followl of the Dark Wisdom
+15669 - Garmr the Lone Wolf
+15670 - Babysitter Goat
+15671 - Royal Rebel's Fanatic
+15672 - King's Reward
+15673 - Genie's Fire Breath
+15674 - King's Majesty
+15675 - Rebel's Scream
+15676 - Folder Blitz the Infinite Dream
+15677 - Berry Bassist
+15678 - Telepathic Agent
+15679 - Amusi Performer
+15680 - Psy Stage Bouncer
+15681 - Concert Costume Creator
+15682 - Keytar Kid
+15683 - Howlingbird
+15684 - Elepsychic Amp Up
+15685 - Psychic Divergence
+15686 - Climax Finale
+15687 - Psychic Introduction
+15688 - Severing Psychic Wall
+15690 - Royal Rebel's Blues
+15691 - Bascule the Moving Fortress
+15781 - Summoned Skull
+15782 - Scoop Scooter
+15783 - Mushroom Man
+15784 - Niwatori
+15785 - Chu-Ske the Mouse Fighter
+15786 - Baby Dragon
+15787 - Hitotsu-Me Giant
+15788 - Doriado
+15789 - Water Magician
+15790 - Gazelle the King of Mythical Beasts
+15791 - Ojisan
+15792 - Sparkhearts Girl
+15793 - Sieth, the Scabbard of Noble Arms
+15794 - Bendorbreak the Conqueror
+15795 - Treasure Dragon
+15796 - Dragon Merchant
+15797 - Clear Ice Dragon
+15798 - Burning Blaze Dragon
+15799 - Ancient Arise Dragon
+15800 - Illusion Strike Dragon Miragias
+15801 - Kesshin the Dark Decimator
+15802 - Seahorse Server
+15803 - Seahorse Carrier
+15804 - Vishwar Lambadi
+15805 - Beast Gear Trike Fox
+15806 - Beast Gear King Convoy Liogon
+15807 - Extra Spice the Elite Noodle Ninja
+15808 - Anchor Moray
+15809 - Trick Pigeon
+15810 - Luminous Parrot
+15811 - Survival Swordfish
+15812 - Darkness Crested Hawk
+15813 - Rightful Magic
+15814 - Dragon's Return
+15815 - Blazing Chestnut
+15816 - The Noodle Art of Spicery
+15817 - Shining City Nights
+15818 - Aqua Boost
+15819 - Big Umi
+15820 - Umi
+15821 - Forest
+15822 - Soul of a Reporter
+15823 - Counter Pigeons
+15824 - Giant Tortoise of Greed
+15825 - Triple Trio
+15826 - Faulty Fire
+15897 - Supreme Machine Magnum Overlord [L]
+15898 - Supreme Machine Magnum Overlord
+15899 - Supreme Machine Magnum Overlord [R]
+15900 - Silent Learning
+15901 - Cranked to Ten!!
+15902 - Magiquartet Shock
+15903 - Widening Whisper
+15904 - Yggdrago the Sky Emperor [L]
+15905 - Yggdrago the Sky Emperor
+15906 - Yggdrago the Sky Emperor [R]
+15907 - Peacock Picotron
+15908 - Femtron
+15909 - Attron
+15910 - Zeptron
+15911 - Yoctron
+15912 - Pair Production
+15913 - Trap Hole
+15914 - Quantum Hole
+15915 - Clean Beret - Colonel Mop
+15916 - Scrubbing Santa Cloth
+15917 - Washsprayer the Cleansketeer
+15918 - Bleach Mortar
+15919 - Odd-Eyes Twin Tail Cat
+15920 - Red-Eyes Black Cat
+15921 - Blue-Eyes White Cat
+15922 - Cat's Eye
+15923 - Lost Cat
+15924 - Thunderbeetle Bassdrum
+15925 - Thunderbeetle Highhat
+15926 - Thunderbeetle Snare
+15927 - Thunderbeetle Gift
+15928 - Thunderbeetle Storm
+15929 - Thunderbeetle Boost
+15930 - Throne of Darkness
+15931 - Dahut, Dark Ruler of the Chair
+15932 - Scarechair Gear
+15933 - Scarechair Bone
+15934 - Scarechair Saber
+15935 - Collapsing Chairs
+15936 - Cosmic String Noodryad
+15937 - Galaxy Topping Troll
+15938 - Cosmoscallion
+15939 - Big Bang Egger
+15940 - Outer Space
+15941 - Chashooting Star
+15942 - Card Destruction
+15943 - Shrinker Shrimp
+15944 - Heavenly Gift
+16043 - Cosmic String Noodryad
+16044 - Sevens Road Magician" (ice cream artwork)
+16045 - Multistrike Dragon Dragias
+16111 - Celtic Guardian
+16112 - Cyber Falcon
+16113 - Necromaid Nana
+16114 - Psychic Burial
+16115 - Cure Shot
+16116 - Mokey Mokey
+16117 - Shovel Crusher
+16118 - Gokibore
+16119 - Sky Dragon
+16120 - Ancient Telescope
+16121 - Raidacross, Hero of the Dusk
+16123 - Jinzo
+16124 - Constructor Soldier Drillzard
+16125 - Constructor Warrior Shovelon
+16126 - Constructor Battler Big Roller
+16127 - Brassaxophone the Music Princess
+16128 - Flutomahawk the Music Princess
+16129 - Bull Breaker
+16130 - Oppressed Ant
+16131 - United Ants
+16132 - Ants Running About
+16133 - Tsuvolcano
+16134 - Enchanting Mermaid
+16135 - Descendant of Titans
+16136 - Grace Princess Kana
+16137 - Silent Assailant
+16138 - Steel Mech Lord Mirror Innovator
+16139 - Insurrection Dragon
+16140 - Chemical Cure Blue
+16141 - Tama the Mancer Cat
+16142 - Modorina the Light Retriever
+16143 - Semeruler the Dark Summoner
+16144 - Wyrm Excavator the Heavy Cavalry Draco [L]
+16145 - Wyrm Excavator the Heavy Cavalry Draco
+16146 - Wyrm Excavator the Heavy Cavalry Draco [R]
+16147 - Constructor Wyrm Buildragon
+16148 - Nuncharinet the Music Princess
+16149 - Trumpetonfa the Music Princess
+16150 - Digisoon the Music Fiend
+16151 - Gingangel, the Deluxe Sushi Fairy
+16152 - Drilling Mandrill
+16153 - Shield Boring Kong
+16154 - Antrebellion of the Rebellion
+16155 - Anmagmabear
+16156 - Aromagmabear
+16157 - Magmassage
+16158 - Magmax Mantleveda
+16159 - Sakakaze the Talismanic Warrior
+16160 - Type Change Beam
+16161 - Ancient Barrier
+16162 - Evil Star Beacon
+16163 - Peaks of Blisstopia
+16164 - Constructor Sword Foreman
+16165 - Geological Survey
+16166 - Primal Howling
+16167 - Music Princess's Breath
+16168 - Heavy Cavalry Tactics
+16169 - Apocalypse - Legend of the Warrior
+16170 - Apocalypse - The Unstoppable Beast-Warrior
+16171 - Fiery Blaze
+16172 - Grand Extreme
+16173 - Sogen" (RD)
+16174 - Triangle Reborn
+16175 - Sword & Shield
+16176 - Constructor Ambush
+16177 - Constructor Blockade
+16178 - Heavy Cavalry Starter
+16179 - Gi-ant Revolution
+16180 - Antiberty Flag
+16181 - Earth Pressure Explosion
+16182 - Jewelry Trap Hole
+16183 - Beast Gear Secret Art - Primal Fist
+16185 - Amabie" (RD)
+16186 - Picklon the Constructor Fairy
+16187 - Ensembullfighter the Music Fiend
+16285 - Dian Keto the Cure Master" (RD)
+16286 - Yuri the Shadow Flower Fiend
+16287 - Stardom Light
+16288 - Trumpet Charge
+16289 - Volcanic Rat" (RD)
+16290 - Tristegatops
+16291 - Tyhone" (RD)
+16292 - Bean Soldier" (RD)
+16293 - Tyhone #2" (RD)
+16294 - Dian Keto the Security Master
+16302 - Constructor Wyrm Buildragon" (2nd artwork)
+16303 - Sevens Road Warlock
+16304 - Triad Drago
+16305 - Monster Reincarnation
