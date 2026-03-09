@@ -629,10 +629,10 @@ This is the numerical list of Archetypes ID that the game uses, credit to Very T
 625 DoomZ
 626 Radiant Typhoon
 627 D/D/D Doom King
-628 Hecahands 
+628 UNKNOWN/Blank
 629 Koala
 630 Macro Cosmos
-631 UNKNOWN/Blank
+631 Hecahands
 632 UNKNOWN/Blank
 633 UNKNOWN/Blank
 634 Junk Warrior
