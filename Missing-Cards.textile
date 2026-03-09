@@ -727,3 +727,20 @@ Start of Rush cards-
 16303 - Sevens Road Warlock
 16304 - Triad Drago
 16305 - Monster Reincarnation
+
+
+
+21931 - Hecahands Ibtel
+21932 - Hecahands Yadel
+21933 - Hecahands Godos
+21934 - Hecahands Gaigas
+21935 - Hecahands Breus
+21936 - Hecahands Jauzah
+21937 - Hecahands Xeno
+21938 - The Hidden Hecahands
+21939 - Hecahands Tartaros
+21940 - Ib'al-Hecahands
+21941 - Yad'al-Hecahands
+22528 - Hecahands Makibel
+22544 - Hecahands Dandalos
+22584 - Bayt'al-Hecahands
