@@ -1,0 +1,46 @@
+Work in progress.... (I will write this better when I am more awake)
+
+Hello, if you're here, you already know of my Requiem mod (most likely) and I wanted to make a mod that has ALL cards available. Keep in mind these are cards that are already in the game's code but hidden/unused. That means anime/custom cards are not possible, at least not yet. You can find the entire list of cards on another page here- 
+
+"Missing Cards":https://github.com/MoonlitDeath/Master-Duel-Modding-Guide/wiki/Missing-Cards
+
+The link to my 1.1 version of my mod is "Here":https://drive.google.com/file/d/111w2gYLN7jowaEpGdXFE-RFPprZNQm3r/view?usp=drive_link
+
+**NOTE 1**- This mod requires the Steam version of Master Duel to be installed and only works on PC and in English (I don't have access to other language files currently). It also uses the mod of pixeltris called YGOMaster which is included in the download with his permission. 
+
+**NOTE 2** This does NOT affect your official MD account in any way, it's only meant to be played offline, there's no way to get the cards in official MD. If you play official MD, you *must* restore your original container files (included) or the cards in game will be named wrong or possibly have wrong stats. You can switch freely between the mod and default MD by swapping the container files that are included. 
+ 
+**Installing**-
+
+1. Use winrar/7zip to unpack the files. Inside you will find -
+
+- Optional Files- These are a bunch of decks you can play against in solo duel, you don't need this for the mod.
+
+- Original Files- These are the backup/original container files for MD and you can use them to revert the mod changes if you need to play MD officially.
+
+- Requiem- This is slightly modded YGOMaster files that adds the cards to the game and the shop, you can also use an existing save file from your other ygomaster install and copy your player folder over. If installing or using the mod cards in another mod, you need to also copy the card images and add them to cardlist.json, card craft json and possibly the shop if you want them included there in specific packs. 
+
+- Mod Files- These are the 'container files' you need to replace inside your MD folder.
+
+
+2. Installing-
+To install the mod you need to take the Mod Files folder and you will see numbered folders, copy those into your MD install location, usually at - C:\Program Files (x86)\Steam\steamapps\common\Yu-Gi-Oh!  Master Duel\LocalData\User ID #/0000
+Overwrite when asked, they need to be in that specific 0000 folder. Note, if you're playing official MD, you *must* put the Original Files back the same way from the Original Files folder and you can swap between them when needed by copying and pasting into that 0000 folder. If you don't play regular MD, you don't need to worry about the Original Files except backup. *Do NOT put them into the Local/Save folder, that may mess up the mod.*
+
+Next, take the Requiem folder and place it in your C:\Program Files (x86)\Steam\steamapps\common\Yu-Gi-Oh!  Master Duel. 
+
+Run YgoMasterClient.exe to start the game. Note if you get a 'no response from server', this is a ygomaster related issue, not from the mod. Close the game, then open YgoMaster.exe first, then run the Client exe so both open at the same time. 
+
+3. Optional- When the game is closed, I suggest looking through the options in the Data folder and Settings.json to set the game up as needed as far as gems per win and other settings.
+
+Also note, during Duel mode under Duel type, you can set up Rush Duels. Rush cards can be used both in regular and Rush duels. 
+
+To do list- More cards 
+Possibly make an installer.  Fix minor issues with existing cards.
+
+
+Full list of cards currently in the mod-
+https://github.com/MoonlitDeath/Master-Duel-Modding-Guide/wiki/Missing-Cards
+
+If you want to support me-
+https://ko-fi.com/moonlitdeath
