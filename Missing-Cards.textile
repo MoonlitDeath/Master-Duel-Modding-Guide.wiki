@@ -1,4 +1,4 @@
-Cards removed either don't work or have an irl counterpart already in the game. They can still be added into the cardlist.json and card craftable json in ygomaster.
+Cards removed either don't work or have an irl counterpart already in the game. They can still be added into the cardlist.json and card craftable json in ygomaster. Some Tag Force card ID's lost their effects when a real life card was released, so that's why these ones were removed. Other effects like Card of Last Will and Afterglow have no effect at all when used.
 
 
 3459 - Time Angel 
@@ -727,9 +727,6 @@ Start of Rush cards-
 16303 - Sevens Road Warlock
 16304 - Triad Drago
 16305 - Monster Reincarnation
-
-
-
 21931 - Hecahands Ibtel
 21932 - Hecahands Yadel
 21933 - Hecahands Godos
@@ -744,3 +741,388 @@ Start of Rush cards-
 22528 - Hecahands Makibel
 22544 - Hecahands Dandalos
 22584 - Bayt'al-Hecahands
+
+
+**Update 1.1 Cards-**
+16307 - Buster Blader" (RD)
+16308 - The Fire Dragon
+16309 - CAN:D
+16310 - Royal Rebel's No Wave
+16311 - Guarding Mermaid
+16312 - Kanan the Security Guard
+16313 - Kurobana the Shadow Flower Wolf
+16314 - Lindo the Shadow Flower Warrior
+16315 - Bombing Bird
+16316 - Grass
+16317 - Surge Bolt Lizard
+16318 - Baked Bean Soldier
+16319 - Metal Armored Ant
+16320 - Ice Age Catapult
+16321 - Hyper Engine Vast Vulcan [L]
+16322 - Hyper Engine Vast Vulcan
+16323 - Hyper Engine Vast Vulcan [R]
+16324 - Fortitude Dragon
+16325 - Endoll
+16326 - CAN - Re:D
+16327 - Takegumi the Ruler's Squad
+16328 - Wondering Warrior
+16329 - Icezark the Unequaled
+16330 - Royal Rebel's Phaser
+16331 - Royal Rebel's Doom Metal
+16332 - Vice Jacker
+16333 - Acacia the Shadow Flower Priestess
+16334 - Gekka the Shadow Flower Beauty
+16335 - Etraynze the Shadow Flower Ninja
+16336 - Gajumaru the Shadow Flower Lion
+16337 - Garland the True Shadow Flower Ninja
+16338 - Gatling the Shadow Flower Shinobi
+16339 - Blasting Bird
+16340 - Night Vision the Phantom Pigeon
+16341 - Siesta Torero
+16342 - Maginical Miracle
+16343 - Coiled Dragon of Fertility
+16344 - Kheiron the Star Knight
+16345 - JAM:P Up!
+16346 - JAM:P Start!
+16347 - Royal Rebel's Command
+16348 - Royal Rebel's Arena
+16349 - Transmigration of Curiosity
+16350 - Mighty Gaze of the Sky Emperor
+16351 - Prison Island - Cell Block 5 & 6
+16352 - Last Day of the Pretty☆Witch
+16353 - Hydration
+16354 - Shadow Flower Spore
+16355 - Majinrai, the Striking Storm
+16356 - Nature's Invasion
+16357 - Judgment of the Rising Light
+16358 - Avian Spell Tactics
+16359 - Imprisoned Beautiful Witch
+16360 - All For Naught - Bubble Burst
+16361 - Shadow Flower Stance
+16362 - Shadow Flower Return
+16363 - Brocoohearted Pigeon
+16364 - Clowning Cookoo Clock
+16365 - Music Princess's Recital
+16366 - Archfiend's Revival
+16367 - Maraimei, the Igniting Inferno
+16368 - Cheering Grass
+16369 - Acetic Acid Trap Hole
+16370 - Ultimate Flag Mech Ace Breaker
+16371 - Dark Magician Girl" (RD)
+16372 - Pot of Greed" (RD)
+16373 - Kumamon
+16374 - Jasmine the Shadow Flower Festival
+16375 - Dian Keto the Security Master
+16465 - Multistrike Dragon Dragias" (Phantom Luke artwork)
+16476 - Nullstrike Dragon Zerogias
+16569 - Supreme Skystream Magnum Overlord [L]
+16570 - Supreme Skystream Magnum Overlord
+16571 - Supreme Skystream Magnum Overlord [R]
+16572 - Emergency Return
+16573 - Dynamic Dino Dynamix [L]
+16574 - Dynamic Dino Dynamix
+16575 - Dynamic Dino Dynamix [R]
+16576 - Sneezing Greedizauls
+16577 - Mech Therizinoraptor
+16578 - Ritzy King Rex
+16579 - Supressaurus Sternptera
+16580 - Uraby" (RD)
+16581 - Celebrontosaurus
+16582 - Platnidon
+16583 - Jurassic World" (RD)
+16584 - Coevolutionary Miracle
+16585 - Dinosaur Crush
+16586 - Upstart Goblin" (RD)
+16587 - Ascending Evolution
+16588 - Dinomic Pressure
+16589 - Seedchrotron Brusselun
+16590 - Cycliptron
+16591 - Tribute to The Doomed" (RD)
+16592 - Dahut Abyss, Dark Mirror Ruler of the Chair
+16593 - Scarechair Relaxer
+16594 - Scarechair Scale
+16595 - Darkness Ri-chair-al
+16596 - Joining Chairs
+16597 - Constructor Demolisher Wyrm Drake Crush
+16598 - Silvermountain of Blisstopia
+16599 - Constructor Art - Buildestruction
+16600 - Constructor Resurrection
+16601 - Clubinet the Music Princess
+16602 - Horn Knives the Music Princess
+16603 - Straight Pierce
+16604 - Music Princess's Whirling Wind
+16605 - Music Princess Art - Triplet
+16606 - Agariel, the Finest Sushi Fairy
+16607 - Dragon Roll the Sushi Fairy
+16608 - Tiger Roll the Sushi Fairy
+16609 - Monkey Roll the Sushi Fairy
+16610 - Spider Roll the Sushi Fairy
+16611 - Inside Out Roll
+16612 - Angel Judge
+16613 - Rolled Sticky Save
+16614 - Rolled Hot Arrow
+16615 - Startup Goblin
+16616 - Heavenly Revelation
+16617 - Turnback Shot
+16618 - Hammer Crush" (2nd artwork)
+16635 - Kuribot" (3rd artwork)
+16637 - Sevens Road Magician" (7-Eleven artwork)
+16638 - Sevens Road Witch" (7-Eleven artwork)
+16639 - Sevens Road Mage" (7-Eleven artwork)
+16640 - Sevens Road Warlock" (7-Eleven artwork)
+16641 - Kuribot" (7-Eleven blue artwork)
+16642 - Kuribot" (7-Eleven purple artwork)
+16643 - Kuribot" (7-Eleven green artwork)
+16644 - CAN:D" (2nd artwork)
+16657 - Cyber-Tech Alligator" (RD)
+16658 - Sunny Fairy Spinangel
+16659 - Worker Warrior - New Recruit
+16660 - Worker Warrior - Bad Boss
+16661 - Barbeque Ox
+16662 - Mystic Roastman
+16663 - Archfiend Marmot of Deliciousness
+16664 - Hampering Hippo
+16665 - Dogulce Jomont Blanc
+16666 - Pangoflame
+16667 - Flying Kamakiri #2" (RD)
+16668 - Northern Dumplina
+16669 - Fazuzu the King of Mythical Wind Beasts
+16670 - Handy Lady
+16671 - Sevens Road Wiz
+16672 - Thunderbold, the Blazing Thunder
+16673 - Stock Buster Dragon
+16674 - Steel Strike Dragon Metagias
+16675 - Speedy Performer
+16676 - Future Diviner
+16677 - Betrayer of Peace
+16678 - Karchizark the Unequaled
+16679 - Air Formula Eagle
+16680 - Secret Service Shine Guard
+16681 - Worker Warrior - Sinister CEO
+16682 - Shichirin Samurai - Kushiro the Skewer Master
+16683 - Beast Drive Mega Elephant
+16684 - Dogulce Langue De Shakoki
+16685 - Doki Doki Hexenhaus
+16686 - Crafter Drone
+16687 - Assault Cannon
+16688 - Heat Hyena
+16689 - Reset Runner
+16690 - Rindrmuhle
+16691 - Gate Gargoyle
+16692 - Vietor the Prevailing Wind
+16693 - Bladesaurus
+16694 - Arzareth the Sweeping Wind
+16695 - Road Magic - Uplifter
+16696 - Hypernova
+16697 - JAM:P Set!
+16698 - Ruler's Current
+16699 - Against Buster
+16700 - Storm Sonic
+16701 - Following World
+16702 - Business Card Barrage
+16703 - Nutrient Zero
+16704 - Best Bite
+16705 - B・B・Q
+16706 - Wild Kitchen
+16707 - Beast Battlefield Barrier
+16708 - Dekorelic Dessert
+16709 - Talismanic Seal Array
+16710 - Berserker Colosseum
+16711 - Rage of the Beasts
+16712 - Barrage of Steel
+16713 - Mismatched Rivalry
+16714 - 7 Chance
+16715 - Psychicounter
+16716 - Dark Ruler Battle Slash
+16717 - Covering Barrage
+16718 - Salary Slash
+16719 - Battle Demotion
+16720 - Forever Freeze
+16721 - Scaredy Cats
+16722 - Nightbringer Dragon
+16761 - Ultimate Flag Mech Tough Striker
+16762 - Ultimate Flag Beast Avant Wolf
+16763 - Ultimate Flag Beast Aim Eagle
+16764 - Millennium Shield" (RD)
+16765 - Vorse Raider" (RD)
+16766 - Mystical Elf" (RD)
+16767 - Monster Reborn" (RD)
+16768 - Sakuretsu Armor" (RD)
+16769 - Accel Wonder Splat
+16770 - Accel Wonder Flare
+16771 - Aqua Sorcerer
+16772 - Amazing Dealer
+16773 - Mystery Handcuffs
+16774 - Sportsdragon Closer
+16775 - Sylphidra
+16776 - Stop Defense" (RD)
+16777 - Sportsdragon Connection
+16778 - Dragonic Disorder
+16779 - Matsugumi the Ruler's Squad
+16780 - Hero of the Yeast
+16781 - Bowing Brotherhood
+16782 - Ruler's Dance
+16783 - Giftarist
+16784 - Peace Holder
+16785 - Dream Drummer
+16786 - Psychic Trap Hole
+16787 - Asbolus the Star Knight
+16788 - Followl of the Fornether
+16789 - Nessus the Star Knight
+16790 - King's Right
+16791 - Sigurstate Sol
+16792 - Belsectacle Mani
+16793 - Connector Dog
+16794 - Particle Acceleration
+16795 - Constructor Fighter Mixer
+16796 - Coil Dragon of Desolation
+16797 - Constructor Sapper Draftannin
+16798 - Barrier Armordillo
+16799 - Vegetation of Blisstopia
+16800 - Ultimate Flag Beast Surge Bicorn
+16803 - Sevens Road Witch" (ice cream artwork)
+16804 - Illusion Strike Dragon Miragias" (ice cream artwork)
+16805 - Ultimate Flag Beast Cannon Rhino
+16886 - Metarion Ashurastar
+16887 - Metarion Vritrastar
+16888 - Metarion Herculestar
+16889 - Metarion Ladonstar
+16890 - Fire Jester
+16891 - Imaginary Actor
+16892 - Glaciasaurus
+16893 - Serpainter
+16894 - Sword Dancer
+16895 - Magic Juggler
+16896 - Imaginary Arc Turbo
+16897 - Imaginary Arc Tower
+16898 - Imaginary Arc Turbulence
+16899 - Imaginary Arc Turnback
+16900 - Sevens Paladin
+16901 - Whispark Fairy Girl
+16902 - Straynge Clowder
+16903 - Kuribotorero
+16904 - Mr. Alchemy
+16905 - Swordsman of Roadstar
+16906 - Hyperstrike Dragon Dragiastar F
+16907 - Full Moon Dragon Umbralancer F
+16908 - Sportsdragon Kickbase Master
+16909 - The Wyvern
+16910 - The Dragon
+16911 - The Power Up
+16912 - The Barrier
+16913 - Amusi Howling Performer
+16914 - Chemical Cure Purple
+16915 - Chemical Cure Red
+16916 - Red Medicine
+16917 - Crescent Moon Swordmaster
+16918 - Fearstute Followl
+16919 - Permilind Hicrotron
+16920 - Winged Celestial Dragon of Weal and Woe
+16921 - Hyper Upstart King Rex
+16922 - Worker Warrior - Sinister Chairman
+16923 - Worker Warrior - Overhauled Organizer
+16924 - Labyrinth Tank
+16925 - Cannon Soldier
+16926 - Giga-Tech Wolf
+16927 - Ether Seeker
+16928 - Priestess of Star Salvation
+16929 - Star Restart
+16930 - Yami
+16931 - Spectral Swords of the Everloyal Guard
+16932 - The Warrior Returning Alive
+16933 - Graceful Charity
+16934 - Fusion
+16950 - Donpen & Donko
+16951 - The Star Dragon
+16953 - Sevens Road Enchanter
+16954 - Mirror Force" (RD)
+16955 - Fusion" (purple swirl artwork)
+16956 - Flame Swordsman" (RD)
+16957 - Cyber Soldier of Darkworld" (RD)
+16958 - Heavy Roller
+16959 - Haniwaffle
+16960 - Flame Manipulator" (RD)
+16961 - The All-Seeing White Tiger" (RD)
+16962 - Masaki the Legendary Swordsman" (RD)
+16963 - Spike Seadra" (RD)
+16964 - Monster Reborn" (RD golden artwork)
+16965 - Blue-Eyes White Dragon" (RD attack artwork)
+16966 - Levia-Dragon - Daedalus" (RD)
+16967 - Needlkyrie the Celestial Seamstress
+16968 - Takriminos" (RD)
+16969 - Dolphin King Iruqua
+16970 - Gagaga Outfielder
+16971 - Achacha Catcher
+16972 - Zubaba Batter
+16973 - ExPress Train
+16974 - Flavor Inspector
+16975 - Cross Promotion the Elite Noodle Ninja
+16976 - Unidentified Mysterious Urchin
+16977 - Necroman the Third
+16978 - Daybreak Warrior
+16979 - Porcupine Dragon
+16980 - Psypickupper
+16981 - Mezame the Ringing Alarm
+16982 - Piercing Samurai
+16983 - Kimeluna the Dark Shifter
+16984 - Royal Rebel's Break
+16985 - Viscom Nanotron
+16986 - Constructor Sky Wyrm Gantry Dragon
+16987 - Light Dolphin
+16988 - Sea Star Trooper
+16989 - Kataomoiruka
+16990 - Head Bad Cachalot
+16991 - Gogogo Umpire
+16992 - Dododo Second
+16993 - Player #39: Home Run Hitter
+16994 - Player #99: Grand Slam Dragon
+16995 - Reporter Raccoon
+16996 - Clean Machine Newsweeper
+16997 - Sea Dragon Kleindros
+16998 - Sea Dragon Knight
+16999 - Dosodon
+17000 - Raidacross Ash, Hero of Chaos
+17001 - CAN:D LIVE
+17002 - Yamiterasu the Divine Ruler
+17003 - Newsflash the Journalistic Juggernaut
+17004 - Miso Instant the Special Noodle Ninja
+17005 - Meat Spice the Special Noodle Ninja
+17006 - Hunter of Titans
+17007 - Fenriritter Sol
+17008 - Supreme Marine Fortress Magnum Overbase
+17009 - Five Types of Assistance
+17010 - Bizarrmor
+17011 - Shape of Aqua
+17012 - Stream of Elimination
+17013 - Feverous Spirit Stadium
+17014 - Hot Off the Press
+17015 - Reprinter
+17016 - The Noodle Art of Saucery
+17017 - Ship of Seven Treasures
+17018 - Back Beat
+17019 - Stream
+17020 - Card Revitalization
+17021 - Shocking Comeback!!
+17022 - Pair Collision
+17023 - Seastorm of Iruqua
+17024 - Dolphin Counterattack
+17025 - Gagaga Guts
+17026 - Requesting 9
+17027 - Reporting from the Scene!
+17028 - Breaking News!
+17029 - Spiral Geyser
+17030 - Hardefense Mission
+21953 - Kewl Tune Mix
+21954 - Kewl Tune Clip
+21955 - Kewl Tune Reco
+21956 - Kewl Tune Cue
+21957 - Kewl Tune Track Maker
+21958 - Kewl Tune Remix
+21959 - Kewl Tune RS
+21960 - Kewl Tune Loudness War
+21961 - Kewl Tune Synchro
+21962 - JJ "Kewl Tune
+21963 - Kewl Tune Playlist
+22551 - Kewl Tune Back 2 Back
+22550 - Kewl Tune Crackle
+22531 - Kewl Tune Rotary
