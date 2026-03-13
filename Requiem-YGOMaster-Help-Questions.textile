@@ -1,0 +1,113 @@
+So I will write some basic help and instructions here for both my Requiem mod and the mod of pixeltris, YGOMaster. Also I need to remember how to format stuff on Github itself lol, make this page look a little cleaner 😂 
+
+If you need help specifically, I suggest finding me (Death) on the Requiem server here- https://discord.gg/XTt3WabQ9r
+
+My mod is built on top of YGOMaster, so you will need that mod to use mine of course, and I included it in my uploads with permission, but if you have specific questions about cards, you can ask me, but if you have specific questions regarding YGOMaster help, you may be better off asking on Pixel's page. Huge credit to him as well for his amazing mod that you can find here- https://github.com/pixeltris/YgoMaster
+
+Also the longer this page gets, CTRL+F is your friend lol, if you need to search specific topics. 
+
+Quick search-
+1. Requiem basic info
+2. Requirements
+3. How are you adding these cards anyways?
+4. Removing or adding cards listed on my Missing ID page
+5. Adapting Requiem to other mods
+6. This specific card art is not good
+7. Transferring Save Files between mods.
+8. YGOMaster related info
+
+---
+
+*1. Requiem basic info*
+If you're here, I assume you already know what it is lol, I made this mod to add cards from older games and newer ones, basically trying to bring all cards into the same game. I am NOT adding custom cards or anime specific ones, I am adding cards that already exist in the game's code and making them available. I admit, a lot of early Rush cards are not very useful, but I like to include them all for collection's sake, having all cards available and to be able to get them all normally from solo playthroughs or even random packs for a bit of a challenge run and so on. Honestly, I miss the older GBA or DS games, especially the World Championship or 5D's games like Stardust Accelerator, Tag Force and others and loved to collect the new cards and see ones I never saw before, test them out and so on. I am way behind on newer cards honestly, but that's what the mod aims to be in a way, gathering old and new cards that either were left out, or just not available like the Rush cards. 
+
+---
+
+*2. Requirements*
+To use my mod, you need YGOMaster obviously, which is included. you also need the official Master Duel installed via Steam. Unfortunately, the mods will not work on mobile. If Pixel or anyone else is able to port YGOMaster somehow to mobile devices, I could adapt my own mod to it too, but I don't even know if that's possible yet. Also for now, the Requiem mod is only in English. I can inject it into other languages but I don't have access to the files and obviously my card names will be in English unless someone translates them as well. 
+
+---
+
+*3. How are you adding these cards anyways?*
+I use a custom made UI tool built for editing the files. It remakes the files entirely rather than editing them directly or accounting for changed offsets. Once my mod is finished adding all the cards, I will release the editors freely on my page to be used by others. 
+
+---
+*4. Removing or adding cards listed on my Missing ID page*
+The cards I am talking about that are available or removed in my mod are listed here- https://github.com/MoonlitDeath/Master-Duel-Modding-Guide/wiki/Missing-Cards
+
+If for some reason you need to remove any cards, either because you don't want them or they do not work at all, that's possible and rather easy. At the time of this writing, I already added over 1000 cards and can't possibly be expected to test them all lol, it's possible some cards may not have an effect at all, most of which I already removed as listed on my missing ID list on another page here. If you need to remove a card, you need to navigate to your mod folder or YGOMaster folder you are using and open these files in any text editor- 
+
+CardCraftableList.json= This is a basic list of cards available in game. You can search my modded list on the Missing ID page, search for ID (I add my cards at the very end of the file) and simply delete the row for it. Don't leave a space between entries. It might be fine, but better to remove it. Same process if you want to add a card
+
+
+CardList.json= This file lists cards and the rarity of each card. If you need to change the rarity of any card, this is also where you would do it. 
+1= Normal
+2= Rare
+3= Super Rare
+4= Ultra Rare
+If you need to edit rarity, just change a number value after finding the ID. You can also do this with normal cards that you can find on my regular ID list for cards already in game from another page here, check the side bar. To remove card, simply find the ID and remove the row/entry. You also need to add the card ID here if you are adding a removed card.
+
+Shop.json= The shop list. This file is ugly honestly, my edits made it a bit uglier too lol, but search for ID here if you want to remove a card and make sure it doesn't appear or that you accidentally get it from pack opening, thus getting an empty card.
+
+Player.json= Optional but if you already have the card and need to remove it, you should search this file in 
+C:\Program Files (x86)\Steam\steamapps\common\Yu-Gi-Oh!  Master Duel\Requiem\Data\Players\Local
+Search for the ID and delete the entire entry for it (keep a backup of this file before editing just in case). It should look like brackets with the ID in between, you need to delete that whole section between brackets to get rid of the card.
+
+You want to delete all that, making sure the opening and starting brackets are there properly for the next card, just look at ones above and below to see how the format is.
+
+---
+
+*5. Adapting Requiem to other mods*
+This is possible yes, I only ask that you give me credit for the actual cards and link back to either my page here or the Discord thread for it. Main reason honestly is because there probably will be problems with some cards you can't fix lol. Basically what you would need to do is simply do what I said above about removing cards from the various json files to be how you want them, and you also need to copy the contents of my image folder which is located- C:\Program Files (x86)\Steam\steamapps\common\Yu-Gi-Oh!  Master Duel\Requiem\Data\ClientData\Card\Images\Illust\tcg
+
+---
+
+*6. This specific card art is not good*
+Yes yes I know some of the arts get squashed in game for the very obscure cards and some might be low-res or blurry. From what I understand, the Rush cards were never released outside of Japan and may not always have the art available without the actual card frame so I had to crop them quickly for the mod. There's not a lot of them like that honestly, a lot of good quality ones were from the Rush games specifically but sometimes a bad art gets in the mix (looking at you 7-11 Seven Roads...). By all means, if you have a better art for a specific card, share it or use it, just find the ID in question of the card in this folder-
+
+C:\Program Files (x86)\Steam\steamapps\common\Yu-Gi-Oh!  Master Duel\Requiem\Data\ClientData\Card\Images\Illust\tcg 
+
+---
+
+*7. Transferring Save Files between mods.*
+
+This is straight forward and easy enough, just take your Player folder from your mod folder and place it in- 
+C:\Program Files (x86)\Steam\steamapps\common\Yu-Gi-Oh!  Master Duel\Requiem\Data\Players\Local 
+You can find your save files in the same Data/Players/Local folder in other mods, copy your Deck folder and Replay folder as well when needed. 
+
+*8. YGOMaster related info*
+
+This will be a long section probably but will explain some interesting info. If you already were using YGOMaster, you probably know all this but in case there's some newcomers here, I will explain some very basic settings you might want to test out. 
+
+* If you get an error about server related issues when opening the game, close the YgoMasterClient.exe entirely, then run YgoMaster.exe first, then the Client.exe second so both are open. Your pc might just block both of them opening on the first startup. After you close the game, running the Client.exe next time should be enough. 
+
+* Editing starting .json files
+These are in your YGOMaster/Requiem Data folder.
+You definitely want to edit some files before you start, either to customize your experience or set up your game for different things like removing the banlist, increasing the gem drop rate and so on. 
+
+First let's look in the- Settings.json file
+Here you can look through various settings. Read through carefully and set values to True or False depending on what you want to do, like enabling all cards and so on. I never used some settings so can't help fully through some as they are questions for YGOMaster itself not my mod.
+
+- "CardCraftableAll": false, lets you craft even banned cards, might want this if you turn the banlist off.
+- "DisableBanList": false, set this to True if you want to disable the banlist, this is a must change for me personally, I need all cards lol
+- Scrolling further down, you can find various settings related to card crafting point values and so on.
+- "DefaultGems": 2000, This is how many gems you start the game with, has no effect on existing saves.
+
+-"DuelRewards" This is absolutely a section you should get familiar with. It's laid out pretty simple, shows the rates for each item (100 means its guaranteed) and rates. Setting a value to 20 basically means 20% chance to get it on winning, 100 means 100%. Keep in mind the game might get janky if getting more than 12-13 rewards at once, so don't go too crazy lol. Some values are set up as ranges. This for instance
+
+                "type": "Gem",
+                "min": 5,
+                "max": 20,
+                "rate": 100
+
+It means you have a 100% rate to get a value between 5 or 20 gems. This is crazy low honestly, we have collecting to do! Just change the values here as needed, giving yourself the balance you want, like if you want a range between 200 minimum or 1000 max, just make sure the max number is higher than the min number of course.
+
+the "type" card value is something I turn off entirely honestly, you can set that how you need it. You can also add duplicate entries to add different rates or values as 'rare' rewards for winning and such, just copy a full entry like the one I posted above and adjust it as needed. As always, make sure you save a backup before editing any files just in case. 
+
+* ClientSettings.json 
+This is inside your ClientData folder and has some more settings you might want to change. Look carefully through it and see what values you want to switch. 
+- "DeckEditorShowStats": false, lets you see the stat numbers in your deck edit screen so you can see how many cards you have for example.
+
+* Player.json
+This is inside- C:\Program Files (x86)\Steam\steamapps\common\Yu-Gi-Oh!  Master Duel\Requiem\Data\Players\Local
+Here you can set different things if you need to, like gems or whatever else you want. Absolutely make a backup of this file before editing just in case. 
