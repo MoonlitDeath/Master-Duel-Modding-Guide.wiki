@@ -634,22 +634,24 @@ This is the numerical list of Archetypes ID that the game uses, credit to Very T
 630 Macro Cosmos
 631 Hecahands
 632 UNKNOWN/Blank
-633 UNKNOWN/Blank
+633 Kewl Tune
 634 Junk Warrior
 635 Boss Rush/BES
 636 Ecclesia, the Virtuous
-637 UNKNOWN/Blank
+637 Elven Notes
 638 Magnet spells
-639 UNKNOWN/Blank
-640 UNKNOWN/Blank
+639 Regulus
+640 GMX
 641 Call of the Haunted
-642 UNKNOWN/Blank
+642 Clown
 643 Fairy Tail
 644 Heroic Champion
-645 UNKNOWN/Blank 
-646 UNKNOWN/Blank
-647 UNKNOWN/Blank
-648 UNKNOWN/Blank
+645 DT
+646 Chaos Ritual
+647 Phantasm
+648 Blitzkrieg
 649 Aleister the Invoker
 650 Invoke
+651 Theorealize
+652 Max
 
