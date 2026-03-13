@@ -15,6 +15,7 @@ Quick search-
 6. This specific card art is not good
 7. Transferring Save Files between mods.
 8. YGOMaster related info
+9. Duel Settings
 
 ---
 
@@ -75,6 +76,8 @@ This is straight forward and easy enough, just take your Player folder from your
 C:\Program Files (x86)\Steam\steamapps\common\Yu-Gi-Oh!  Master Duel\Requiem\Data\Players\Local 
 You can find your save files in the same Data/Players/Local folder in other mods, copy your Deck folder and Replay folder as well when needed. 
 
+---
+
 *8. YGOMaster related info*
 
 This will be a long section probably but will explain some interesting info. If you already were using YGOMaster, you probably know all this but in case there's some newcomers here, I will explain some very basic settings you might want to test out. 
@@ -111,3 +114,19 @@ This is inside your ClientData folder and has some more settings you might want 
 * Player.json
 This is inside- C:\Program Files (x86)\Steam\steamapps\common\Yu-Gi-Oh!  Master Duel\Requiem\Data\Players\Local
 Here you can set different things if you need to, like gems or whatever else you want. Absolutely make a backup of this file before editing just in case. 
+
+---
+
+*9. Duel Settings*
+One cool thing you can try out now that you have Rush cards is actual Rush duels. Master Duel does actually have support for this mode, you can enable it like this under Duel in game-
+
+
+
+<img width="908" height="750" alt="Screenshot 2026-03-12 234618" src="https://github.com/user-attachments/assets/dcc7d797-4cba-4f6d-9ae6-26701c55746b" />
+
+Under the very last option, check Duel Type and you will see this-
+
+<img width="692" height="527" alt="Screenshot 2026-03-12 234650" src="https://github.com/user-attachments/assets/505c71dd-7863-49d7-a39a-3ccbcab3f386" />
+
+Set it to Rush and we are ready to go. This is where you also can set up the optional deck files I included in my mod to play against older decks, your own custom decks or even random decks. 
+
