@@ -1282,17 +1282,4 @@ Start of Rush cards-
 22089 - The Fallen & The Virtuous
 22127 - Fallen of the White Dragon
 22144 - Ecclesia and the Dark Dragon
-21942 - Proto Enneacraft - "orgIA
-21943 - Deftero Enneacraft - "alazoneIA
-21944 - Ekto Enneacraft - "tromarIA
-21945 - Enato Enneacraft - "oknirIA
-21946 - Enneacraft - Aiza.LEON
-21947 - Enneacraft - Asta.PIXEA
-21948 - Enneacraft - Atori.MAR
-21949 - Enneacraft - Archa.TAIL
-21950 - Enneapolis
-21951 - Enneacraft Release
-21952 - Enneacraft Reverth
-22529 - Trito Enneacraft - "exapatisIA
-22530 - Enneacraft - Atil.SPIA
-22574 - Enneacraft Reset‎
+
