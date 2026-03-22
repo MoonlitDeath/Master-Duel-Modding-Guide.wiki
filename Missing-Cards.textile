@@ -1283,3 +1283,672 @@ Start of Rush cards-
 22127 - Fallen of the White Dragon
 22144 - Ecclesia and the Dark Dragon
 
+---
+
+*Update 1.3*
+Alternate art-
+3400,Chaos Dragon Levianeer
+3402,Red-Eyes Darkness Metal Dragon
+3403,Familiar-Possessed - Aussa
+3404,Familiar-Possessed - Eria
+3405,Familiar-Possessed - Hiita
+3406,Familiar-Possessed - Wynn
+3407,Elemental HERO Stratos
+3408,Droll & Lock Bird
+3413,Destiny HERO - Plasma
+3414,Familiar-Possessed - Lyna
+3417,Borrelsword Dragon
+3418,Number 39: Utopia
+3424,Dark Magician
+3425,Blue-Eyes White Dragon
+3426,Red-Eyes Black Dragon
+3430,Superdreadnought Rail Cannon Juggernaut Liebe
+3800,Blue-Eyes White Dragon
+3801,Blue-Eyes White Dragon
+3802,Blue-Eyes White Dragon,
+3803,Flame Swordsman
+3806,Dark Magician
+3808,Dark Magician
+3810,Celtic Guardian
+3812,Kuriboh
+3813,Tiger Axe
+3815,Red-Eyes Black Dragon
+3817,Red-Eyes Black Dragon
+3819,La Jinn the Mystical Genie of the Lamp
+3825,Metalmorph
+3832,Dark Magician Girl
+3833,Dark Magician Girl
+3834,Toon World
+3841,Dark Paladin
+3842,Dark Paladin
+3843,Elemental HERO Avian
+3844,Elemental HERO Burstinatrix
+3845,Elemental HERO Sparkman
+3846,Winged Kuriboh
+3847,Cyber Dragon
+3863,Dark Magician
+3864,Dark Magician Girl
+3866,Blue-Eyes White Dragon
+3867,Dark Magician
+3870,Arcana Knight Joker
+3875,Firewall Dragon
+3876,Firewall Dragon
+3877,Trickstar Holly Angel
+3878,Gouki The Great Ogre
+3879,Borreload Dragon
+3883,Number 39: Utopia
+3884,Odd-Eyes Pendulum Dragon
+3885,Decode Talker
+3886,Salamangreat Heatleo
+3896,Tour Guide From the Underworld
+3897,Dark Magician Girl the Dragon Knight
+
+17483 - Transam Linac
+17484 - Stone Dragon" (RD)
+17485 - Accel Wonder Pebble
+17486 - Barrel Dragon" (RD)
+17487 - Milky Wave Neo
+17488 - Galactica Oblivion
+17489 - Wooly Wonderland Ground Mouton
+17490 - Wooly Wonderland Pyro Wool
+17491 - Wooly Wonderland Night Mutton
+17492 - Princess of the Flock - Miss Mutton
+17493 - One Year Broom
+17494 - Decennium Mystic Sword
+17495 - Centennial Wooden Blade
+17496 - Atlas Combat Beetle
+17497 - Protector of the Throne" (RD)
+17498 - Griffore" (RD)
+17499 - Dark Handshaker
+17500 - Astro Rescue
+17501 - Ozone Slayer
+17502 - Transam Ephyrai
+17503 - Satellite Pegasus
+17504 - Great Cosmonarch
+17505 - Jointech Rex
+17506 - Wooly Wonderland Planewe
+17507 - Poet Fairy
+17508 - Swordfish Vanguard Gaju
+17509 - Princess Ladybug White
+17510 - Pakupakuchu
+17511 - Swapling Silkworm Fibron
+17512 - Therappi
+17513 - Rapid Carriearth
+17514 - Dramoth Caterpillar
+17515 - Shitotsu the Talismanic Warrior
+17516 - Bio Mechmantis
+17517 - Crusher Drone
+17518 - Ravenous Matiless
+17519 - Executie Phermi
+17520 - Ungrad Diggra
+17521 - Grand Cerberus
+17522 - Dynas Dorcus the Beetle King
+17523 - Sevensgias the Magical Dragon Knight
+17524 - Constructor Chief Wyrm Handtoolon
+17525 - Meika Etraynzeyes the Shadow Flower Lunatic
+17526 - Hero of the Sweep
+17527 - Samurai of the Wooden Sword
+17528 - Surge Vortex Dragoon
+17529 - Meteor Charge
+17530 - Meet and Greed
+17531 - Future Mining
+17532 - Sword Skill - Ruler's Slash
+17533 - Defense Destroying Sword
+17534 - Telegraphed Strike
+17535 - Sunny Forest
+17536 - Insect Rampage
+17537 - Intruding Beetles
+17538 - Executie Up!
+17539 - Ghost Cyclone
+17540 - Strange Wall
+17541 - Wooly Wonderland - Graveyard Grudge
+17542 - Lucky Mask of Omens
+17543 - Card Restoration
+17544 - Security Hole
+17545 - Demolisher Wyrm Roar
+17546 - Climax Clash
+17547 - Engage and Strike!
+17548 - Anciant Barrier
+17549 - Ignoring Insect
+17550 - Hunting Strawberries
+17551 - Crisis at the Sacred Tower
+17554 - Delight of the Mighty
+17555 - Fancy Ladybug Pastel
+17556 - Archfiend Marmot of Nefariousness" (RD)
+17557 - Dream Ladybug Rainbow
+17558 - Hero of the East" (RD)
+17559 - Frenzied Panda" (RD)
+17560 - Alien Shocktrooper" (RD)
+17561 - Pitch-Black Warwolf" (RD)
+17562 - Dark Factory of Mass Production" (RD)
+17563 - Ancient Rules" (RD)
+17564 - Tribute Doll" (RD)
+17565 - Cosmo Titan
+17566 - Universe Dea
+17567 - Celestial Ganzel
+17568 - Silver Seyfert
+17569 - Cyclinne
+17570 - Galactica Amnesia
+17571 - Meteorhino
+17572 - Bright Sentinel
+17573 - Shadow Sentinel
+17574 - Vortex Shooter
+17575 - Galactic Enforcer
+17576 - Strange Traveler
+17577 - Orbit Skater
+17578 - Transam Kleine
+17579 - Sora Puyo
+17580 - Interstellime
+17581 - Astroeva
+17582 - Universal Storm
+17583 - Galactica Force
+17584 - Nebula Power
+17585 - Vacua Annihilation
+17586 - Transam Alive
+17587 - Gadget Soldier" (RD)
+17588 - Coilephant
+17589 - Jointech Ace
+17590 - Flare Sorcerer
+17591 - Cliptera
+17592 - Lightning Braver
+17593 - Tamabot
+17594 - Tribute Lock
+17595 - Jointech Bumper
+17617 - Direct Dive Dragon
+17618 - Void Strike Dragon Zerogaigias
+17619 - Strong Boy Sevens Road
+17665 - Supreme Beasteam Magnum Overlord [L]
+17666 - Supreme Beasteam Magnum Overlord
+17667 - Supreme Beasteam Magnum Overlord [R]
+17668 - Solid Strike Dragon Metagiastar F
+17669 - Magician of Dark Sevens
+17670 - Darkness Zerorogue
+17671 - Darkness Fource Seeker
+17672 - Darkness Rogue
+17673 - Magic Curtain
+17674 - Road Magic - Dark Twilight
+17675 - Darkness Lode
+17676 - Sevens Road Protection
+17677 - Magic Fire Guard
+17678 - Omega Guitarna the Shining Megastar
+17679 - Princess Omega the Shining Megastar
+17680 - CAN:D ALL
+17681 - CAN - Sp:D
+17682 - Progress Potter
+17683 - Ice Pop Bear
+17684 - Ama Lilith
+17685 - Psychic Omega Blast
+17686 - Cross Target
+17687 - Featuring Omega
+17688 - Dian Keto the Cooking Master
+17689 - Brick Phone Nyan Nyan
+17690 - Fashion of Faith
+17691 - Tiramisu Dark Witch
+17692 - Frenzied Panda Cotta
+17693 - Change of Dessert
+17694 - Mother's Storm
+17695 - Bubbleburst Shock!
+17696 - Party Up
+17697 - Master's Cure
+17698 - Dark Doom Dread Ruler
+17699 - Crawling Torso
+17700 - Cyber-Stein Frankenshrine
+17701 - Ghoulish Gal
+17702 - The Thing In the Purple Mirror
+17703 - Doll of Dread
+17704 - Samba Zombie Rio
+17705 - Nightmare Knock
+17706 - Frightening Fan Mail
+17707 - Zombie Carnival
+17708 - Zombie Fireworks
+17709 - Surprising Zomvictory
+17710 - It's Right Behind You!
+17711 - I Hear Footsteps
+17712 - The Cursed Cat Counting Dishes
+17713 - Terrorphone Number
+17714 - Oriental Tiger
+17715 - Shadow Ghoul" (RD)
+17716 - Cursed Skeletal Dragon Diarga
+17717 - Peeking Magician
+17718 - Specter of Heaven's End
+17719 - Magical Ghost" (RD)
+17720 - Sacrificial Summon
+17721 - Trade-In" (RD)
+17722 - Combustion Crisis
+17723 - Recurring Nightmare" (RD)
+17724 - Pot of Avarice" (RD)
+17739 - Sevens Road Magician" (Otes artwork)
+17740 - Sevens Road Witch" (Otes artwork)
+17744 - Rice Terrace Secure
+17838 - Curse of Dragon" (RD)
+17839 - Mystical Sandbox
+17840 - Kanan the Beautiful Swordmistress
+17841 - Spirit of the Mini Harp
+17842 - Mean Mutt Chihuahua Warrior
+17843 - Psychic Kappa" (RD)
+17844 - Kappa Rapper
+17845 - Kappa Avenger" (RD)
+17846 - Headhunters' Jaguar
+17847 - Luster Dragon" (RD)
+17848 - Abyss Soldier" (RD)
+17849 - Wooly Wonderland Aqua Sheep
+17850 - Wooly Wonderland Thunder Rambda
+17851 - Wooly Wonderland Air Aries
+17852 - Hyosube" (RD)
+17853 - Tutumes Dark Witch
+17854 - Mean Mutt Blasting Bowwow
+17855 - Mean Mutt Bullblade
+17856 - Heartless Hound Striking Kai Ken Knuckle
+17857 - Mean Mutt Blasting Chow Chow
+17858 - Heartless Hound Apex Katana Danbiramatian
+17859 - Golden Statue MK-III
+17860 - Aliyen 33
+17861 - Three Warping Witches
+17862 - Count of the White Dwarf, St. Tremain
+17863 - Ichtyosterguard
+17864 - Nekogal #2" (RD)
+17865 - Blue-Fang Burst Dragon
+17866 - Nitro Hound
+17867 - Dynamo Might
+17868 - Chemicalized Salamander
+17869 - Parafungus Colony
+17870 - Burst Ray Blaster
+17871 - Star Trancer
+17872 - Ultra Violady
+17873 - Voidvelg Requiem
+17874 - Wooly Wonderland Wave Schaf
+17875 - Pandemonium Kappa Dive Wet
+17876 - Kappa Emperor River Slider
+17877 - Nuvia the Mischievous
+17878 - Dian Keto the Cure Prodigy
+17879 - Mean Mutt Duke Doberguardian
+17880 - Mean Mutt Sacred Shiba
+17881 - Beast Gear Sage Roller Stag
+17882 - Freshberry Happiness
+17883 - Delirium Papillon
+17884 - Splitter Slime
+17885 - Miginagi the Talismanic Warrior
+17886 - Rice Terrace Ripple
+17887 - Headhunters' Digmole
+17888 - Thunder Gazelle
+17889 - Man-Thro' Tro'" (RD)
+17890 - Abare Ushioni" (RD)
+17891 - Amabear Lilith
+17892 - Splendid Floor Master
+17893 - Eclipse
+17894 - Beaming Bell Beam
+17895 - Embracing the Rain
+17896 - Rainapolis
+17897 - Kingdom of Bubbles
+17898 - Wolftastic Mean Mutt
+17899 - 300 Light Year Red Cape
+17900 - Triumphant Arrival
+17901 - Area 33
+17902 - Dolphin's Treasure Chest
+17903 - Strange Seas
+17904 - Yamata no Tsurugi
+17905 - Yokai Tiger Orient Strike
+17906 - Power Shock
+17907 - Packet Cylinder
+17908 - Kappa's River Flow
+17909 - Sunbathing Kappa
+17910 - Kappa's Blast
+17911 - Three Lunar Legends
+17912 - Trap Lid
+17913 - Boost Rescue
+17914 - Sevens Road Witch" (tongue-out Otes artwork)
+17917 - Transam Linac" (7-Eleven artwork)
+17918 - Galactica Oblivion" (7-Eleven artwork)
+17919 - Jointech Rex" (7-Eleven artwork)
+17920 - Blue-Fang Burst Dragon" (7-Eleven artwork)
+17921 - Chemicalized Salamander" (7-Eleven artwork)
+17922 - Voidvelg Requiem" (7-Eleven artwork)
+17923 - Princess of the Flock - Miss Mutton" (7-Eleven artwork)
+17924 - Twin-Barrel Dragon" (RD)
+17925 - Mirage Dragon" (RD)
+17926 - Flame Ruler" (RD)
+17927 - Archfiend Soldier" (RD)
+17928 - Torrential Tribute" (RD)
+17929 - Vanishing Heliacal Riser
+17930 - Cosmo Aurorizer
+17931 - Transam Jelai
+17932 - Galactica Jamaisvu
+17933 - Confeitrion
+17934 - Galactica Repulsion
+17935 - Galactica Lattice
+17936 - Nova Spark
+17937 - Jointech Tosceratops
+17938 - Tapanchula
+17939 - Corktrooper
+17940 - Carpendra
+17941 - Forkhawk
+17942 - Craftroll
+17943 - Nail Hedgehog
+17944 - Screwmadillo
+17945 - Thunder Spark
+17946 - Red-Boot Boost Dragon
+17947 - Dual Coratlus
+17948 - Beta Burn Dragon
+17949 - Applizard
+17950 - SSD Drake
+17951 - Dragosite
+17952 - Alpha Burn Drake
+17953 - Dragon's Peak
+17954 - RB Dragophone
+17955 - Analyze Phlogiston
+17956 - Flame Cerebrus" (RD)
+17957 - Flame Champion" (RD)
+17958 - Barrier Statue of the Inferno" (RD)
+17959 - Dr. Red Robe
+17960 - Flame Seeker
+17961 - Methyl the Fire Genie of the Lamp
+17962 - Ethyl the Fire Genie of the Lamp
+17963 - Ember the Super Assistant
+17964 - Scale of Flames
+17965 - Fire Fall Blaze Barrier
+17966 - Voidvelg Elysium
+17967 - Voidvelg Hecatoncheir
+17968 - Voidvelg Palerider
+17969 - Voidvelg Hoplites
+17970 - Dimension Azarth
+17971 - Voidvelg Globule
+17972 - Voidvelg Meteon
+17973 - Meteor Larva
+17974 - Voidvelg Peltast
+17975 - Void Corridor
+17976 - Void Intercept
+17977 - Void Veil
+17978 - Gray Storm Reverie
+17979 - Magician's Valkyria" (RD)
+17980 - Heavy Storm" (RD)
+17981 - Cosmo Predictor
+17990 - Voidvelg Transi
+18028 - Drilling Tractiger
+18145 - Anotherverse Dragon" CHECK
+18226 - Graceful Charity" (RD golden artwork)
+18232 - Darklord Zerato" (RD)
+18233 - Poliscoop
+18234 - Art Angel Sonicguardian
+18235 - Art Angel Equilaser
+18236 - Art Angel CD Fender
+18237 - Bean Soljersey
+18238 - Black Luster Soljersey
+18239 - Blanc the Snowing Shadow Flower
+18240 - Robbolin
+18241 - Acoustiglee
+18242 - Astrosoldier
+18243 - Galactica Tabula Rasa
+18244 - Alkyl the Flame Emperor of the Lamp
+18245 - Art Angel Diamond Needle
+18246 - Art Angel Metal Position
+18247 - Penguin Soljersey
+18248 - Cannon Soljersey
+18249 - Black Luster Soljersey - Envoy of the Drying
+18250 - Iris the Hopeful Shadow Flower
+18251 - Sowing Alpiris
+18252 - Mel the Radrogue
+18253 - Axe Shredder
+18254 - Bluegrass Stealer
+18255 - Heel Healer
+18256 - Prophecy Phrase the Colors of the Wind
+18257 - Asport Pirate the Wind Crusher
+18258 - Bandijo the Battle Ballad
+18259 - Beast Gear Side Fennec
+18260 - Shariel, the Novice Sushi Fairy
+18261 - Brain Harvester
+18262 - Seraph of Darkness
+18263 - Philan Dwarf
+18264 - Shadow Buyer
+18265 - Ghost Vicious
+18266 - Watchman of the Apocalypse
+18267 - Neo Plandish
+18268 - Salvage Wolfish
+18269 - Doushin Kaika the Shadow Flower Full Moon
+18270 - Javelin Dux the Shadow Flower Piercer
+18271 - Kuzuha the Talismanic Master
+18272 - Galactica Xiphos
+18273 - Jointech Rush Horn
+18274 - QWERTY Keyblade
+18275 - Chemicalizer Red
+18276 - Voidvelg Tyrfing
+18277 - Auto Reverse
+18278 - Black Luster Jersitual
+18279 - Preparation of Jersey Rites
+18280 - Shadow Flower Sewing
+18281 - Shadow Flower Clone
+18282 - Road Arms - Sevens Lance
+18283 - Fiery Arms - Fretberge
+18284 - Heavy Arms - Double Nexcalibur
+18285 - Sacred Arms - Stratosmasher
+18286 - JAM:P Check!
+18287 - Music Princess's Prelude
+18288 - Atrium's Wind
+18289 - Descent of the Sweeping Spirit
+18290 - Equipment of Ascension
+18291 - Beast Swords - Tiger Sabre
+18292 - Slash Halo
+18293 - Back Jersey
+18294 - Looter Force
+18295 - Indigo Prison
+18296 - Site Preview
+18297 - Revenge MAX
+18298 - Gaia the Dragon Champion" (RD)
+18299 - Blast Examiner
+18300 - Update Wyvern
+18301 - Begonia the Supportive Shadow Flower
+18302 - Dahlia the Sprouting Shadow Flower
+18303 - Kudzu the Shy Shadow Flower
+18304 - Quadcropter GA84
+18305 - Full Jersey
+18306 - Combustion Oni Bunsel
+18307 - Galactica Reminiscence
+18316 - Princess of the Flock - Miss Mutton" (Yuamu cosplay artwork)
+18333 - Jointech Raptor
+18334 - Blue-Eyes White Dragon" (RD 2nd artwork)
+18335 - Sevens Road Magician" (flaming artwork)
+18336 - Doomblaze Fiend Overlord Despairacion [L]
+18337 - Doomblaze Fiend Overlord Despairacion
+18338 - Doomblaze Fiend Overlord Despairacion [R]
+18339 - Blaze Fiend Overlords Beelucitaroth [L]
+18340 - Blaze Fiend Overlords Beelucitaroth
+18341 - Blaze Fiend Overlords Beelucitaroth [R]
+18342 - Guide of the Blaze Fiends
+18343 - Rage Serpent of the Blaze Fiends
+18344 - Return of the Blaze Fiends
+18345 - Corruption of the Blaze Fiends
+18346 - Resurrection of the Blaze Fiends
+18347 - Doomblaze Despair
+18348 - Cyber End Dragon" (RD)
+18349 - Cyber Twin Dragon" (RD)
+18350 - Cyber Rush Dragon
+18351 - Cyber Assault Dragon
+18352 - Cyber Stealth Dragon
+18353 - Cyber Dragon" (RD)
+18354 - Cyber Gryphon
+18355 - Proto-Cyber Dragon" (RD)
+18356 - Cyber Serpent
+18357 - Evolution Rush Burst
+18358 - Cyber Entry
+18359 - Multiple Adapter Unit
+18360 - Executie Lumiere
+18361 - Executie Leir
+18362 - Executie Floa
+18363 - Executie Lilius
+18364 - Executie Lucy
+18365 - Executie Ram
+18366 - Executie Prouty
+18367 - Executie Scout!
+18368 - Executie Scramble!
+18369 - Executie Emergency!
+18370 - Executie Catch!
+18371 - Executie Break!
+18372 - Galactiara Eve
+18373 - Jointech Stegosilos
+18374 - Hundred Divine Dragon
+18375 - Finalize Phoenix
+18376 - Voidvelg Apocalypse
+18377 - Dark Prophet
+18378 - Destroyer of Dragon Sorcerers
+18379 - Ultimate Flag Beast Lead Unicorn
+18380 - Double Twin Dragon
+18381 - Yamiruler the Dark Delayer - Supreme Soldier Spear
+18382 - CAN - I:D
+18383 - Future Aeromancer
+18384 - Beast Gear Emperor Glider Fox
+18385 - Rage Wrecker Dragon Angerogue
+18386 - Almastra XI - Aquarius
+18387 - Magic Mirror Youth
+18388 - Rising Soldier
+18389 - Cobalt Cobolt
+18390 - Delirium Lampyris
+18391 - Lovely Angel
+18392 - Valkyrian Call
+18393 - Saturnius' Orb
+18394 - Heavenly Selection
+18395 - Valkyrian Guard
+18396 - Word Working
+18397 - Dragonlion Pit Trap
+18398 - Dark Hole" (RD)
+18399 - Power Bond" (RD)
+18400 - Transam Linac - Fight for the Light!
+18401 - Jointech Leo
+18402 - Lightwave Dragon
+18403 - Magic Cylinder" (RD)
+18404 - Dark Magician Girl" (RD Duel 174 artwork)
+18446 - Star Traleo
+18463 - Cyber Search Dragon
+18574 - Hacking Dragon
+18577 - Garnecia Elefantis" (RD)
+18578 - Wave Crest Madoor
+18579 - Tamainabot
+18580 - Silent Doom" (RD)
+18581 - Widespread Ruin" (RD)
+18582 - Gilford the Lightning" (RD)
+18583 - Chromatographagas
+18584 - Chill Dragon
+18585 - The Dragias
+18586 - Silver-Eyes Star Cat
+18587 - Golden-Eyes Star Cat
+18588 - Jointech Tinosaurus
+18589 - Red Riser
+18590 - Voidvelg Cataphract
+18591 - Voidvelg Black Dwarf
+18592 - Mahavaio the Melody Maker
+18593 - Double Curse Dragon
+18594 - The Clone
+18595 - Mirroring Wyvern
+18596 - Purple-Eyes Star Cat
+18597 - Green-Eyes Star Cat
+18598 - Cat Claw Girl
+18599 - Dark-Eyes Breakstar Cat
+18600 - Cyber Coatl
+18601 - Executie Flame
+18602 - Soleil the Skysavior Angel
+18603 - Lua the Skysavior Angel
+18604 - Ranga the Skysavior Knight
+18605 - Seir the Skysavior Knight
+18606 - Ciela the Skysavior Knight
+18607 - Dunkes the Skysavior Knight
+18608 - Astrobio Drake
+18609 - Engine Reviver
+18610 - Gilford the Rising
+18611 - Gilford the Legend" (RD)
+18612 - Transam Road Linac
+18613 - Melel the Beautiful Flame Spirit of the Lamp
+18614 - Alchemicalize Salamandra
+18615 - Voidvelg Protostar
+18616 - Double Ray Dragons
+18617 - The Dragiastar
+18618 - Star Cat Straynya
+18619 - Star Cat Destronya
+18620 - Solcier the Skysavior Lightflash
+18621 - Altierra the Skysavior Transience
+18622 - Digrace the Skysavior Radiance
+18623 - Drukmoor the Skysavior Phantom
+18624 - Stealthagic
+18625 - Cracking Claw
+18626 - Voidvelg Phalanx
+18627 - Road Arms - Sword Breaker
+18628 - The Copy
+18629 - Fusion Flashback
+18630 - Bislasher
+18631 - Nyanderful Rush
+18632 - Rising Luna Radiant Luster
+18633 - Blaze Fiend Assault
+18634 - Skysavior Prayer
+18635 - Skysavior Watch
+18636 - Skysavior Symbol
+18637 - Ring of Storms
+18638 - Transam Lightning
+18639 - Jointech Great Wall
+18640 - Advance Block
+18641 - Dark Nebula
+18642 - Dragon of Double Curse
+18643 - Meower Force
+18644 - Ether Escape
+18645 - Traditional Tax
+18646 - Buffered Slime
+18647 - Phantom Roar
+18649 - Digger Skipper
+18650 - Princessleon
+18651 - Fairy Dragon" (RD)
+18652 - Aitsu" (RD)
+18653 - Level Blast
+21170	Brain Controller
+21218	Dragon Master Lords
+21439	WAKE CUP! Mocha
+21484	Spring
+21620	Sandwich Day
+21750	Maiden in Love
+21753	Matador Archfiend
+21754	Illusion Gate
+21967	Light Leading the Valiant
+21968	The Lady's Protectors
+22124   Darklord Gulgolet
+22125	Darklord Djehuty
+22128	Tri-Brigade Springans Kitt
+22138	Artmage Non-Finito
+22140	Dracotail Shaulas
+22145	Zalen the Shackled Dragon
+22146	K9-X "Ripper/M"
+22147	Exosister Karmael
+22166	Darklord Dance
+22168	Exosister Betrayal
+22169	Forbidden Crown
+22170	Nightmare Hands
+22171	Riot's Reason
+22206	Tohushaddoll Grysta
+22207	El Shaddoll Meshahrail
+22208   Reeshaddoll Wendikurhu
+22209	Lev Shaddoll Fusion
+22212	Nightmare-Eyes Restrict
+22319	Sky Striker Mecha - Adil Saber
+22320	Genni, the Maid of Endymion
+22344	Pumpking the King of Grave Ghosts
+22345	Army of the Haunted
+22346	Stare of the Snake Hair
+22347	Great Mammoth of the Netherworld
+22348	Pumpking the Great Ghost King
+22349	The Undying Legion
+22350	Call of the Forgotten
+22351	Ectoplasmic Fortification
+22352	Vortex of Time
+22353	Deadly Zombie Breath
+22354	Spellbook of the Grand Circle
+22355	Charmers of the Grand Circle
+22356	The Three Brave Swordsouls
+22525	Fairy Tail - Matchlille
+22526	Familiars of the Spiritual Arts
+22532	Transient Masquerader of Illusion
+22533	Fidraulis Harmonia
+22536	Draselea the Blood Tree Dragon Princess‎‎
+22542	Weaver of Fairy Tail Tales
+22543	Chronicler of Fairy Tail Tales
+22556	Fairy Tail - Wickat
+22557	Cherubidamn Irisfiel
+22559	Charmer Quartet in Bloom
+22571	Fairy Tail Long Long Ago
+22572	Fairy Tail Ball
+22573	Tales of Fairy Tail
+22575	Possessed Resonance
+22586   Dominus Spark
