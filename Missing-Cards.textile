@@ -1952,3 +1952,95 @@ Alternate art-
 22573	Tales of Fairy Tail
 22575	Possessed Resonance
 22586   Dominus Spark
+
+---
+
+*Update 1.4*-
+
+22950 Black Chaos the Ultimate Magical Swordsman
+22951 Skull Archfiend of Chaos
+22952 Mystical Celtic Sage
+22953 Gurifoh
+22954 Uria, Lord of Searing Flames - Sacred Beast of Cataclysmic Fire
+22955 Hamon, Lord of Striking Thunder - Sacred Beast of Sinful Catastrophe
+22956 Raviel, Lord of Phantasms - Sacred Beast of Endless Eternity
+22957 The Orchestrator of the Sacred Beasts
+22958 Martyr of the Sacred Beasts
+22959 Wisca Blitzclique
+22960 Surge Blitzclique
+22961 Crack Blitzclique
+22962 Grain Blitzclique
+22963 Emi Blitzclique
+22967 The Phantom Knights of Decayed Cloak
+22968 The Phantom Knights of Doomed Solleret
+22972 Astrolasma Urania
+22976 Black Chaos the Dark Chaos Magician
+22977 Black Luster Soldier - Soldier of Light and Darkness
+22978 Phantasmal Sacred Beasts of Chaos
+22986 The Phantom Knights of Malevolent Scythe
+22991 Clown Clan Drish
+22992 Zenna-no-Tsuinagihime
+22993 Ritual of Light and Darkness
+22994 Mystic Box of Chaos
+22995 Chaos Hats
+22996 Unleashing the Sacred Beasts
+22997 Fallen Paradise of the Sacred Beasts
+22998 Skyfire of the Sacred Beast
+22999 Kowloon, Citadel of the Sky
+23000 Blitzclique - Breakaway 
+23001 Blitzclique - Stepped Leader
+23006 The Phantom Knights' Rank-Up-Magic Requiem
+23009 Spiritual Power Recovery Potion
+23014 Mind Shuffle
+23015 Destruction Chant of the Sacred Beast
+23016 Divine Abyss of the Sacred Beast
+23017 Blitzclique - Return Stroke
+23018 Blitzclique - Alternator
+23022 The Phantom Knights of Umbrage Veil
+23025 Clown Clan "Finale
+22690 Dark Magician, the Pharaoh's Servant
+22691 Multiplying Kuriboh!
+22692 Dark Magical Curtain
+22693 Favorite HERO Shining Flare Wingman
+22694 Favorite HERO Flame Wingman
+22695 Winged Kuriboh Sabatiel LV10
+22696 Stardust Dragon - Victim Sanctuary
+22697 Starjunk Synchron
+22698 Synchro Emergency‎‎
+22699 Number 39: Utopia the Envoy of Light
+22700 Gagaga Magician - Gagaga Magic
+22701 Gagaga Girl - Cell Phone Subtraction
+22702 Odd-Eyes Pendulum Dragon of the Four Heavenly Dragons‎‎
+22703 Horoscope Sorcerer, the Stargazer Magician
+22704 Astrograph Sorcerer, the Star Magician
+22705 Decode Talker Integration
+22706 Cyberse Code Magician
+22707 Cyberse Contract Witch
+22708 Underworld Circle
+22709 Orichalcos Sword of Sealing
+21576 - Darkuriboh
+21613 - Masked HERO Furnace
+21614 - Masked HERO Atomic
+21620 - Sandwich Day
+21621 - Elemental HERO Thunder Giant - Voltic Thunder
+21622 - Drill Armed Dragon
+21623 - Light Water Dragon
+21730 - Masked HERO Dark Law
+21731 - Mask Change
+21751 - Conduction Warrior Linear Magnum Plus Minus
+21752 - Eucalyptus Mole
+21756 - Chaos Distill
+21757 - Hero's Rule 1: Five Freedoms
+21758 - Soul Union
+21835 - Infernal Punisher
+22110 - Tellusion the Magna Warrior
+22111 - Magnet Warrior Sigma Plus
+22112 - Magnet Warrior Sigma Minus
+22131 - Fist Armed Dragon
+22137 - Conduction Warrior Plasma Magnum
+22156 - Magnet Bonding
+22301 - Magnet Warrior Omega Plus
+22333 - Flux Ochsenfeld
+22593 - Miracle Ejector
+29999 - (Custom ID) Diabellstar the Black Witch
+
