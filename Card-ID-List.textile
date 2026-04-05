@@ -1,5 +1,4 @@
-As of March 4th, 2026
-Note- Some cards below 4007 and after 30000 are not obtainable normally.
+As of April 4th 2026
 
 3001- UNKNOWN
 3165- Borrelshroud Dragon
@@ -30,6 +29,7 @@ Note- Some cards below 4007 and after 30000 are not obtainable normally.
 3401- The Winged Dragon of Ra
 3409- Aleister the Invoker
 3411- Apollousa, Bow of the Goddess
+3413 - Destiny HERO - Plasma
 3415- I:P Masquerena
 3420- Black Rose Dragon
 3421- Knightmare Unicorn
@@ -2631,6 +2631,7 @@ Note- Some cards below 4007 and after 30000 are not obtainable normally.
 6783- Overload Fusion
 6784- Elemental HERO Stratos
 6785- HERO's Bond
+6786 - Dragonic Warrior
 6788- Armed Dragon, the Armored Dragon
 6790- Dragonic Knight
 6791- Toy Soldier
@@ -2681,6 +2682,7 @@ Note- Some cards below 4007 and after 30000 are not obtainable normally.
 6846- Cyber Angel Idaten
 6847- Cyber Angel Dakini
 6848- Cyber Petit Angel
+6849 - Prima Light
 6850- Machine Angel Ritual
 6854- Cyber Ogre
 6855- Cyber Esper
@@ -4507,6 +4509,7 @@ Note- Some cards below 4007 and after 30000 are not obtainable normally.
 8878- Daidara-Bocchi
 8881- Rose Papillon
 8885- Ice Barrier
+8886 - Nurikabe
 8889- Ice Doll Mirror
 8891- Blizzard Princess
 8892- Malefic Red-Eyes Black Dragon
@@ -4663,6 +4666,7 @@ Note- Some cards below 4007 and after 30000 are not obtainable normally.
 9069- Masked HERO Vapor
 9070- Vision Fusion
 9071- Vision HERO Poisoner
+9072 - Masked HERO Dusk Crow
 9074- Vision HERO Witch Raider
 9075- Vision Release
 9076- Vision HERO Adoration
@@ -4830,6 +4834,7 @@ Note- Some cards below 4007 and after 30000 are not obtainable normally.
 9265- Meklord Emperor Granel
 9266- Meklord Emperor Skiel
 9267- Meklord Fortress
+9270 - Masked HERO Fountain
 9271- Mask Change II
 9272- Masked HERO Acid
 9274- The Despair Uranus
@@ -4962,6 +4967,7 @@ Note- Some cards below 4007 and after 30000 are not obtainable normally.
 9403- Rose Bell of Revelation
 9406- Burgundy the Magic Elf
 9409- Rose Lover
+9412 - Einroid
 9416- Queen Butterfly Danaus
 9420- Fallen Angel of Roses
 9430- The Tripper Mercury
@@ -13677,14 +13683,21 @@ Note- Some cards below 4007 and after 30000 are not obtainable normally.
 21490- Shipping Error
 21491- Spirit Poacher
 21493- Stinger the Electric Expeller
+21576 - Darkuriboh
 21577- Invoked Magistus Omega
 21600- Prototype Sky Striker Ace - Amatsu
 21610- Dark Magician of Destruction
 21611- Timaeus the United Magical Dragon
 21612- The Gaze of Timaeus
+21613 - Masked HERO Furnace
+21614 - Masked HERO Atomic
 21615- Sanaki the Mikanko Devotee
 21616- Uzuhime the Manifested Mikanko
 21617- Mikanko Shinbu - Noble Twins
+21620 - Sandwich Day
+21621 - Elemental HERO Thunder Giant - Voltic Thunder
+21622 - Drill Armed Dragon
+21623 - Light Water Dragon
 21624- Buio the Dawn's Light
 21625- Luce the Dusk's Dark
 21626- Mutiny in the Sky
@@ -13696,13 +13709,38 @@ Note- Some cards below 4007 and after 30000 are not obtainable normally.
 21640- Sacrificial Offering Token
 21728- Secrets of Dark Magic
 21729- Dark Magical Circle
+21730 - Masked HERO Dark Law
+21731 - Mask Change
 21732- Hu-Li the Jewel Mikanko
 21733- Ohime the Manifested Mikanko
+21746 - Queen of the Blazing Domain
+21747 - Dragon Gate
+21748 - Bot Herder
 21749- Dark Magic Talisman
+21750 - Maiden in Love
+21751 - Conduction Warrior Linear Magnum Plus Minus
+21752 - Eucalyptus Mole
+21753 - Matador Archfiend
+21754 - Illusion Gate
+21755 - Ritual of the Matador
+21756 - Chaos Distill
+21757 - Hero's Rule 1: Five Freedoms
+21758 - Soul Union
 21767- D/D Lance Soldier
 21768- D/D Defense Soldier
 21769- D/D/D Zero Doom Queen Machinex
+21772 - Gouki Machine Suprex
 21773- Onomatokage
+21774 - DoomZ XII Zero - Drastea
+21775 - DoomZ V Five - Amalthe
+21776 - DoomZ VII Seven - Elara
+21777 - Power Patron DoomZ
+21778 - Radiant Typhoon Meghala
+21779 - Radiant Typhoon Eldam
+21780 - Radiant Typhoon Swen
+21781 - Radiant Typhoon Krosea
+21782 - Radiant Typhoon Varuroon, the Vibrant Vortex
+21783 - Radiant Typhoon Fonix, the Great Flame
 21786- Solfachord Solfegia
 21787- Solfachord Primoa
 21789- Dracotail Phryxul
@@ -13711,21 +13749,40 @@ Note- Some cards below 4007 and after 30000 are not obtainable normally.
 21799- Megalith Phuloch
 21800- Megalith Notrah Plura
 21801- D/D/D/D Dimensional King Arc Crisis
+21802 - Gouki The Tyrant Ogre
 21803- Axon Kicker Oracle
 21804- D/D/D First King Clovis
+21807 - Gouki Dragon Ogre
 21808- Serene Psychic Sorceress
 21809- D/D/D Wise King Solomon
+21810 - Jupiter the Power Patron of Destruction
+21811 - DoomZ XII End - Drastrius
+21812 - DoomZ Break - Diactorus
 21813- K9-66X "Jacks"
+21814 - Kerzebs, the Gaoled Glutton
 21815- D/D/D Sky King Zeus Ragnarok
+21816 - Gouki Sheik Ogre
 21818- Miasma Necromancer
 21820- Dark Contract with the Zero King
+21822 - Gouki Gameface
+21823 - DoomZ Raiders
+21824 - DoomZ Command "D.O.O.M.D.U.R.G."
 21825- Theorealize Overdrive
 21826- Artmage Movement -Pedigree-
+21827 - Radiant Typhoon Chant
+21828 - Radiant Typhoon Manifestation
+21829 - Radiant Typhoon Vision
 21831- Solfachord Happiness
 21832- Megalith Anastasis
 21833- Yum☆Yum☆Yummys
+21835 - Infernal Punisher
+21837 - Tragic Twin Twined Jewels
 21839- Dark Contract with the Different Dimension
+21840 - DoomZ Destruction
+21841 - Artmage Peripeteia -Turmoil-
+21842 - Radiant Typhoon Mandate
 21843- Dracotail Sting
+21845 - Dominus Spiral
 21901- Full-Speed Warrior
 21902- Anchorbolt Hedgehog
 21903- Crossroad Sonic Chick
@@ -13735,6 +13792,7 @@ Note- Some cards below 4007 and after 30000 are not obtainable normally.
 21907- Junk Warrior Extreme
 21908- Scrap Warrior
 21965- Rescue Rabbit
+21966 - Arequus the Shining Mars Saint
 22081- Breaker the Magical Warrior
 22082- B.E.S. Derringer Core
 22083- Super B.E.S. Metal Slave
@@ -13743,16 +13801,36 @@ Note- Some cards below 4007 and after 30000 are not obtainable normally.
 22107- Rokket Loader
 22108- Hollowrokket Dragon
 22109- Rokket Detonator
+22110 - Tellusion the Magna Warrior
+22111 - Magnet Warrior Sigma Plus
+22112 - Magnet Warrior Sigma Minus
+22113 - Junk Warrior/Assault Mode
+22114 - Crimson Blader/Assault Mode
+22115 - Assault Lich
+22130 - Shiina, Twin Tempests of Celestial Thunder
+22131 - Fist Armed Dragon
 22135- Borreload Fatalflare Dragon
 22136- D/D/D Alfred the Divine Sage King
+22137 - Conduction Warrior Plasma Magnum
+22141 - Nightwinged Cleric
 22149- Topologic Blaster Dragon
 22150- Borrelshroud Dragon
 22151- Trisborrel Dragon
+22152 - Radiant Typhoon Varuroon, the Marine Eidolon
 22155- Double Interlock
+22156 - Magnet Bonding
+22157 - Duel Evolution - Assault Zone
+22158 - DoomZ Change
+22167 - Radiant Typhoon Ascendance
 22172- Borrel Reboot
+22301 - Magnet Warrior Omega Plus
+22302 - Stardust Dragon/Assault Mode
 22310- Junk Meister
+22333 - Flux Ochsenfeld
+22514 - Assault Sonic Warrior
 22558- Breachborrel Dragon
 22562- Junk Signal
+22593 - Miracle Ejector
 22715- W:P Fancy Ball
 22746- I:P Masquerena
 22747- S:P Little Knight
