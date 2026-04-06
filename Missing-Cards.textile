@@ -2075,7 +2075,7 @@ Alternate art-
 5157	Millennium Shield (ritual)
 5158	Gate Guardian (ritual)
 7496	Frost Tiger
-7793	Guivre ur
+7793	Guivre 
 8767	Long-Tailed Black Horse
 14235	Potato & Chips
 14236	Soul Unseal
@@ -2139,13 +2139,13 @@ Alternate art-
 22561    Crimson Call
 22580   The Ruler's Rumbling
 22716	Blue-Eyes White Dragon, the White Phantom Beast
-22717	Deep-Eyes White Dragon, the Blue Abyss"  UR
+22717	Deep-Eyes White Dragon, the Blue Abyss"  
 22718	The Flute of Guiding Dragon
-22719	Cyber End Dragon the Decisive Strike Dragon SR
+22719	Cyber End Dragon the Decisive Strike Dragon 
 22720	Revolution Cyber Dragon
 22721	Future Fusion Nova
-22722	Crimson Dragon Quetzacoatl" ur
-22723	Red Nova Dragon - Burning Soul" ur
+22722	Crimson Dragon Quetzacoatl" 
+22723	Red Nova Dragon - Burning Soul" 
 22724	Red Dragon Archfiend's Chain
 22725	Neo Galaxy-Eyes Photon Dragon - Photon Howling
 22726	Galaxy-Eyes Photon Change Dragon
