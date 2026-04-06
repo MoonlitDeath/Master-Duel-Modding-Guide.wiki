@@ -2044,3 +2044,343 @@ Alternate art-
 22593 - Miracle Ejector
 29999 - (Custom ID) Diabellstar the Black Witch
 
+*Update 1.5*
+
+3447	Magicians of Bonds and Unity 18868
+3448	Magicians of Bonds and Unity 18868
+3449	Magicians of Bonds and Unity 18868
+4671	Curse of Millennium Shield
+4673	Gate Guardian Ritual
+4681	Ultimate Dragon
+4699	Contract of Mask" (DM2)
+4701	Puppet Ritual" (DM2)
+4704	Cosmo Queen's Pray
+4721	Psycho-Puppet" (DM2)
+4726	Mask of Shine & Da" (DM2)
+4730	Space Megatron" (manga)
+4765	Doll of Demise
+4782	Gate Sword
+4783	Steel Fan Fighter
+4784	Leopard Girl
+5039	Carat Idol" (DOR)
+5064	Ruklamba the Spirit King
+5068	Sea Snake" (manga)
+5070	Soldier Ari
+5071	nightmare penguin
+5074	Aeris
+5075	Last Tusk Mammoth
+5076	Command Angel
+5155	Blue Eyes Ultimate Dragon (ritual)
+5156	Cosmo Queen (ritual)
+5157	Millennium Shield (ritual)
+5158	Gate Guardian (ritual)
+7496	Frost Tiger
+7793	Guivre ur
+8767	Long-Tailed Black Horse
+14235	Potato & Chips
+14236	Soul Unseal
+14237	Farm Delivery
+18959	Mad Rare Aquila
+19096	Harpie Lady Sisters [L]
+19097	Harpie Lady Sisters
+19098	Harpie Lady Sisters [R]
+19099	Harpie Lady 1
+19100	Harpie Lady 2
+19101	Harpie Lady 3
+19102	Harpie Regina
+19103	Harpie Cara
+19104	Harpie's Pet Dragon
+19105	Harpie's Electro Shield
+19106	Triangle Ecstasy Spark
+19107	Elegant Egotist
+19108	Harpie's Feather Tempest
+19138	Raiza the Storm Monarch
+19139	Icarus Attack
+19314	Rising Light Angel Essel
+19437	Harpie Cielo
+19737   Genex Ally Birdman 8709
+19738   Void Imagination" (alternate artwork)
+19739	Ritual Beast Ulti-Cannahawk" (alternate artwork)
+19762	Pet Master Harpie Lady
+19789	Splendid Slash
+19944	Raigeki" ("Slifer" artwork)
+19945	Limiter Removal Limiter Removal 5129
+19946	Red-Eyes Black Dragon" (25th anniversary artwork)
+19947	Harpie's Feather Duster 4678
+20263	Aussa the Earth Charmer 6335
+20264	Eria the Water Charmer 6336
+20265	Hiita the Fire Charmer 6337
+20266	Wynn the Wind Charmer 6338
+20267	Dharc the Dark Charmer 7664
+20268	Lyna the Light Charmer 8800
+21229	 Nibiru, the Primal Being 14741
+21232	 Divine Arsenal AA-ZEUS - Sky Thunder" (alternate artwork)
+21235	 Lightning Storm" (alternate artwork)
+21395	Harpie Lady Sisters Triangle Beauty
+21396	Harpie Lady Feather Duster
+21397	Harpie Lady 2 & 3
+21398	Harpie Regina Splendid Armor
+21399	Harpie Cara Charming Dress
+21400	Harpie Signora
+21401	Harpie Belle
+21402	Hysteric Party
+21792	Dogmatika Fleurdelis, the Thunderbolt
+21793	VARefar, the Judge of Ball
+21794	Sphinx of the Cycle
+22311	 Over Tuning
+22312	 Champion's Pulse
+22510	 Darkness Resonator
+22511	 Power Vice Dragon
+22512	 Fiend Piece Golem
+22513    Red Nova Dragon/Assault Mode
+22545   The Crimson King
+22546	Crimson Blade Dragon
+22547	Red Hypernova Dragon
+22561    Crimson Call
+22580   The Ruler's Rumbling
+22716	Blue-Eyes White Dragon, the White Phantom Beast
+22717	Deep-Eyes White Dragon, the Blue Abyss"  UR
+22718	The Flute of Guiding Dragon
+22719	Cyber End Dragon the Decisive Strike Dragon SR
+22720	Revolution Cyber Dragon
+22721	Future Fusion Nova
+22722	Crimson Dragon Quetzacoatl" ur
+22723	Red Nova Dragon - Burning Soul" ur
+22724	Red Dragon Archfiend's Chain
+22725	Neo Galaxy-Eyes Photon Dragon - Photon Howling
+22726	Galaxy-Eyes Photon Change Dragon
+22727	Galaxy Defense Robot Orbital 7
+22728	Starving Venom Fusion Dragon of the Four Heavenly Dragons
+22729	Clear Wing Synchro Dragon of the Four Heavenly Dragons
+22730	Dark Rebellion Xyz Dragon of the Four Heavenly Dragons
+22731	Borreload Liberator Dragon
+22732	Rokket Barrage
+22733	Triple Borrel Launch
+22734	Demiurge Ema
+22735	Dark Creator
+22736	Lightning Crash
+22737	Dark Tuner Catastrogue
+22738	Dark Tuner Nightmare Hand
+22739	Gatling Ogre
+22740	Infernity Doom Slinger
+22741	Chaos End Ruler - Ruler of the Beginning and the End
+22742	Hyper-Rank-Up-Magic Ultimate Force
+22743	Perfectron Hydradrive Dragon
+22974	Rayrage, the Twilight Fiend
+22985	Glitch Clutch Nullgainer
+23027	Lane Restriction
+23128	Breeze the Electrovore of Rkunas
+29785	Summoned Skull 4028
+29786	Celtic Guardian 4047
+29787	Dark Magician 4041
+29788	Dark Magician 4041
+29789	Elemental HERO Neos 6653
+29790	Elemental HERO Sparkman 6313
+29791	Gaia The Fierce Knight 4044
+29792	Gemini Elf 4538
+29793	Gyakutenno Megami 4096
+29794	Launcher Spider 4396
+29795	Millennium Shield 4368
+29796	Pendulum Machine 4394
+29797	Red-Eyes Black Dragon 4088
+29798	Skull Servant 4030
+29799	Summoned Skull 4028
+29800	Summoned Skull 4028
+29801	Summoned Skull 4028
+29802   Vorse Raider 5004
+29803	Aussa the Earth Charmer
+29804	Judge Man 4039
+29805	Five-Headed Dragon 5502
+29806	Deepsea Warrior 4776
+29807	Apoqliphort Towers 11358
+29808	Tour Guide From the Underworld 9702
+29809	Stellarknight Delteros 11262
+29810	Saggi the Dark Clown 4040
+29811	Saffira Queen of Dragons 11259
+29812	Rocket Warrior 5067
+29813	Odd-Eyes Pendulum Dragon 11213
+29814	Number 11 Big Eye 9861
+29815	Noble Knight Artorigus 10115
+29816	El Shaddoll Construct 11258
+29817	Contrast HERO Chaos 11310
+29818	Baxia Brightness of the Yang Zing 11260
+29819	Vampire Lord 5410
+29820	Tin Goldfish 9979
+29821	Rescue Rabbit 9755
+29822	Number12 Crimson Shadow Armor Ninja 9916
+29823	Mermail Abysslinde 10236
+29824	Melomelody the Brass Djinn 10127
+29825	Kurivolt 9875
+29826	Goyo Guardian 7736
+29827	Gaia 4044
+29828	Gagaga Girl 9877
+29829	Exodia Necross 5701
+29830	Bujintei Susanowo 10660
+29831	Brotherhood of the Fire Fist Tiger King 10407
+29832	D.D. Crow 6980
+29833	Zubaba Knight 9563
+29834	Witch of the Black Rose 8623
+29835	Sunny Pixie 8293
+29836	Road Warrior 7679
+29837	Neo-Spacian Grand Mole 6770
+29838	Naturia Beetle 7944
+29839	Morphtronic Remoten 8166
+29840	Morphtronic Celfon 7874
+29841	Magicat 8322
+29842	Junk Synchron 7687
+29843	Gogogo Golem 9619
+29844	Debris Dragon 8005
+29845	Dark Resonator 7708
+29846	Dandylion 6654
+29847	White Magician Pikeru 5975
+29848	VWXYZ-Dragon Catapult Cannon 6484
+29849	Mobius the Frost Monarch 6114
+29850	Mokey Mokey 6018
+29851	Nightmare Penguin 5803
+29852	Jerry Beans Man 6413
+29853	Insect Queen 4768
+29854	Harpie Girl 6175
+29855	Green Gadget 6151
+29856	Elemental HERO Shining Flare Wingman 6467
+29857	Elemental HERO Flame Wingman 6344
+29858	Elemental HERO Bubbleman 6393
+29859	Ebon Magician Curran 6429
+29860	The Agent of Mystery Earth 9288
+29861	T.G. Wonder Magician 9511
+29862	Summoned Skull 4028
+29863	Phoenixian Cluster Amaryllis 8159
+29864	Penguin Soldier 4608
+29865	Number 39 Utopia 9575
+29866	Number 17 Leviathan Dragon 9656
+29867	Madolche Puddingcess 10156
+29868	Inzektor Giga-Mantis 9895
+29869	High Priestess of Prophecy 10150
+29870	Gagaga Magician 9618
+29871	Celtic Guardian 4047
+29872	Black Winged Dragon 8815
+29873	Ancient Sacred Wyvern 8333
+29874	X-Saber Urbellum 7551
+29875	Super Vehicroid Jumbo Drill 6739
+29876	Ryko, Lightsworn Hunter 7595
+29877	Reign-Beaux Overlord of Dark World 6973
+29878	Gilford the Lightning 5451
+29879	Dark Simorgh 7770
+29880	Cyber dragon  6390
+29881	Blackwing Armor Master 8036
+29882	Arcana Knight Joker 6454
+29883	Ancient Gear Golem 6315
+29884	Wind-Up Soldier 9630
+29885	Stardust Dragon 7734
+29886	Red-Eyes Black Dragon 4088
+29887	Red Dragon Archfiend 7735
+29888	Legendary Six Samurai - Shi En 9332
+29889	Jinzo 4758
+29890	Hieratic Sun Dragon Overlord of Heliopolis 10071
+29891	Exodia 4027
+29892	Evilswarm Ouroboros 10007
+29893	Eclipse Wyvern 9957
+29894	Constellar Ptolemy M7 10004
+29895	Robotic Knight 5027
+29896	Wynn the Wind Charmer 6338
+29897	Winged Kuriboh 6314
+29898	The Winged Dragon of Ra 5000 new
+29899	The Winged Dragon of Ra 5000
+29900	Viser Des 5292
+29901	Uria, Lord of Searing Flames 6563
+29902	Uria, Lord of Searing Flames 6563
+29903	Triple Tactics Thrust 18214
+29904	Time Wizard 4022
+29905	Thunder King Rai-Oh 7397
+29906	Starving Venom Fusion Dragon 12628
+29907	Slifer the Sky Dragon 4999 new text
+29908	Slifer the Sky Dragon 4999
+29909	Sky Striker Ace - Roze 14829
+29910	Silent Magician LV8 6170
+29911	XYZ-Dragon Cannon 5556
+29912	XYZ-Dragon Cannon 5556
+29913	Rescue Cat 6262
+29914	Reinforcement of the Army 5328
+29915	Pumpking the King of Ghosts 4105
+29916	Polymerization 4837
+29917	Phantom Knights' Fog Blade 12205
+29918	Panther Warrior 4751
+29919	One for One 8197
+29920	Ojama Trio 5738
+29921	Obelisk the Tormentor 4998 new text
+29922	Obelisk the Tormentor 4998
+29923	Number 34: Terror-Byte 9658
+29924	Number 32: Shark Drake 10065
+29925	Gimmick Puppet Fantasix Machinix
+29926	Nekroz of Trishula 11485
+29927	Monster Reborn 4842
+29928	Marshmallon 6000
+29929	Maliss P White Rabbit 20582
+29930	Red Nova Dragon 9119
+29931	Kuriboh 4064
+29932	Kuriboh 4064
+29933	Kunai with Chain 4657
+29934	Jurrac Meteor 8577
+29935	Junk Warrior 7696
+29936	Jinzo 4758
+29937	Honest 7574
+29938	Hiita the Fire Charmer 6337
+29939	Harpie's Feather Duster 4678
+29940	Red-Eyes Black Metal Dragon 4748
+29941	Gorz the Emissary of Darkness 6558
+29942	Ghost Sister & Spooky Dogwood 14275
+29943	Ghost Reaper & Winter Cherries 12312
+29944	Ghost Mourner & Moonlit Chill 15022
+29945	Widespread Ruin 4692
+29946	Gem-Knight Fusion 8918
+29947	Gearfried the Iron Knight 5059
+29948	Garden Rose Maiden  14175
+29949	Galaxy-Eyes Photon Dragon 9729
+29950	Gagaga Girl 9877
+29951	Fusion Deployment 15057
+29952	Flying Pegasus Railroad Stampede 14182
+29953	Five-Headed Dragon 5502
+29954	Fantastical Dragon Phantazmay 14097
+29955	Fabled Lurrie 8092
+29956	Eria the Water Charmer 6336
+29957	Des Koala 5661
+29958	Dark Rebellion Xyz Dragon 11385
+29959	Dark Paladin 5628
+29960	Dark Magician Girl
+29961	Dark Magician Girl 4766
+29962	Danger! Bigfoot! 13978
+29963	Cyber Dragon Infinity 11765
+29964	Crush Card Virus 4667
+29965	Compulsory Evacuation Device 5914
+29966	Buster Blader 4983
+29967	Buster Blader 4983
+29968	Blue-Eyes White Dragon 4007
+29969	Blue-Eyes Ultimate Dragon 4386
+29970	Blue-Eyes Ultimate Dragon 4386
+29971	Blue-Eyes Chaos MAX Dragon 12487
+29972	Black Rose Dragon 7898
+29973	Black Luster Soldier 4370
+29974	Blue-Eyes Ultimate Dragon 4386
+29975	Astellar of the White Forest 20192
+29976	Armed Dragon LV3 6105
+29977	Armed Dragon LV10 6540
+29978	Archfiend Heiress 10632
+29979	Acid Trap Hole 4691
+29980	Maliss in Underground
+29981	Ultimate Slayer
+29982	Dingirsu, the Orcust of the Evening Star
+29983	Super Starslayer TY-PHON - Sky Crisis
+29984	Incredible Ecclesia, the Virtuous
+29985	Fallen of Albaz
+29986	Diabellze the Original Sinkeeper
+29987	Lovely Labrynth of the Silver Castle
+29988	Rescue-ACE Turbulence
+29989	Thunder King, the Lightningstrike Kaiju
+29990	Dark Ruler No More
+29991	Sky Striker Mobilize - Engage!
+29992	A Bao A Qu, the Lightless Shadow
+29993	Mekk-Knight Crusadia Avramax
+29994	Exosisters Magnifica
+29995	Divine Arsenal AA-ZEUS - Sky Thunder
+29996	Visas Samsara
+29997	Ib the World Chalice Justiciar
+29998	Witchcrafter Madame Verre
