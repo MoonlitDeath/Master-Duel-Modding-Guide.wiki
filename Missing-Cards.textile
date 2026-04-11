@@ -2044,7 +2044,7 @@ Alternate art-
 22593 - Miracle Ejector
 29999 - (Custom ID) Diabellstar the Black Witch
 
-*Update 1.5*
+*Update 1.5 part 1 and 2*
 
 3447	Magicians of Bonds and Unity 18868
 3448	Magicians of Bonds and Unity 18868
@@ -2384,3 +2384,95 @@ Alternate art-
 29996	Visas Samsara
 29997	Ib the World Chalice Justiciar
 29998	Witchcrafter Madame Verre
+Overframes-
+Black Chaos the Dark Chaos Magician
+Black Luster Soldier - Soldier of Light and Darkness
+Phantasmal Sacred Beasts of Chaos
+
+
+18785 Abysskite Protection
+19303 Abysskite Karen
+21977 - OuTerverSe Acid Blob
+21978 - OuTerverSe Bug Fungus
+21979 - OuTerverSe Anubistar
+21980 - OuTerverSe Rainpale
+21981 - OuTerverSe Needle Maker
+21982 - OuTerverSe Byugyuwazzo
+21983 - OuTerverSe Sylphy Seyfert
+21984 - OuTerverSe Burst Oblivion
+21985 - Botonaginata the Music Princess
+21986 - Commanding Ritzy King Rex
+21987 - Abysskite Kaleido-Karen
+21988 - Handy Girl
+21989 - Vivid Head
+21990 - Phantom Float
+21991 - Under Dealer
+21992 - Cheerful Waitress
+21993 - Freewind
+21994 - Hungry Shake
+21995 - Hungry Softserve
+21996 - Hungry Donut
+21997 - Hungry Nuggets
+21998 - Hungry Fries
+21999 - The Swordsman Who Doles Out Victory
+22000 - Red-Eyes Pluto Wyvern
+22001 - Bat of the Twin Blaze Fiends
+22002 - Driving Cattle Healer
+22003 - Marvalus the Skilled
+22004 - OuTerverSe Toxic Blob
+22005 - OuTerverSe Endless Doom Oblivion
+22006 - Tune Cornetlass the Music Princess
+22007 - Tune Ophiclaymore the Music Princess
+22008 - Handy Partners
+22009 - Hungreed Burger
+22010 - Plasmatic Model Another Rising Lystella
+22011 - Zerato, Angel of the Sanctuary
+22012 - Mazera, Devil of the Den
+22013 - Ever-Grace Princess Kana
+22014 - Ever-Grace Princess Hina
+22015 - Rabbewel Ivory
+22016 - OuTerverSe Jumble Recovery
+22017 - OuTerverSe Flare Flux
+22018 - OuTerverSe Reverse Domain
+22019 - Music Princess's Substitute
+22020 - Celeb Blouse - Death One Shoulder
+22021 - Piping Hot Delivery
+22022 - First Cat Search
+22023 - Hamburger Recipe" (RD)
+22024 - Hamburger Fast Recipe
+22025 - Hungry Coupon
+22026 - Hungry Greeting
+22027 - Plasmatic Model Another Docking
+22028 - Crossroads of Zera
+22029 - Grace Kamioki
+22030 - Miracle Secret Arts
+22031 - Rocket Salvation
+22032 - Jeweled Tusk Ritual
+22033 - OuTerverSe Diversity Scream
+22034 - OuTerverSe Detonation Fusion
+22035 - Hack for the Intel
+22036 - Takeout Attack
+22037 - Abysskite Kaleido-Dress
+22038 - Cage of the Blaze Fiends
+22039 - Evolution Result Flash
+22040 - Partial Destruction of the Sacred Tower
+22041 - Guardian Eatos" (RD)
+22042 - Hungry Burger" (RD)
+22043 - Abad the Negahell Emperor
+22964 Aleister the Reminiscent
+22965 Aiwass the Spirit of the Law
+22966 Virakam the Artificial Spirit
+22973 Magical King of the Swamp
+22979 Invoked Sorath
+22980 Invoked Babalon
+22981 Invoked Okeanos
+22982 Invoked Transcendence Aeon
+23002 Invocation "Sword"
+23019 Magical Name - "Rosa Mundi"
+23012 Plasma Blast
+23029 Protective Stone Gardenscaping
+18939 Celeb Rose Sorcerer
+18982 Charis Magic Scepter - Death Wand
+19333 Psymprinting
+19659 Meteor Dragon's Chick
+19660 Red-Eyes Moon Dragon
