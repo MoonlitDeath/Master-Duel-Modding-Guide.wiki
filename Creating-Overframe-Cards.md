@@ -98,7 +98,7 @@ If you already used my Requiem mod, you already know about replacing files here.
 4. Art-
 Now we need an actual image for the card. In general, you want to use an art that has no text on it but has the full art and overframe. You can use the modding tool listed above if you want to overwrite MD's actual files, but for YGOMaster it's far easier, just put an image freely in the card file. The directory should be-
 
-C:\Program Files (x86)\Steam\steamapps\common\Yu-Gi-Oh!  Master Duel\Requiem/YGOMaster\Data\ClientData\Card\Images\Illust\tcg
+C:\Program Files (x86)\Steam\steamapps\common\Yu-Gi-Oh!  Master Duel\Requiem or YGOMaster\Data\ClientData\Card\Images\Illust\tcg
 
 If you have no folders there in ClientData, you need to make them yourself, but my Requiem mod already has them of course. You need to number the image exactly as the card ID like this-
 
