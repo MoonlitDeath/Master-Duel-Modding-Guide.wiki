@@ -1,4 +1,4 @@
-As of April 4th 2026
+As of April 9th 2026
 
 3001- UNKNOWN
 3165- Borrelshroud Dragon
@@ -26,6 +26,11 @@ As of April 4th 2026
 3187- Wynn the Wind Charmer
 3188- Aussa the Earth Charmer
 3189- Charmers of the Grand Circle
+3190 - Magician of Dark Chaos - Black Chaos
+3191 - Black Luster Soldier - Soldier of Light and Darkness
+3192 - The Chaotic Sacred Beasts
+3193 - Whisker Blitzclique
+3194 - Aleister the Reminiscent
 3401- The Winged Dragon of Ra
 3409- Aleister the Invoker
 3411- Apollousa, Bow of the Goddess
@@ -13604,6 +13609,8 @@ As of April 4th 2026
 21406- Moon Magician
 21407- Moon Gardna
 21408- Starship Adjust Plane
+21409 - Heart of Gaia
+21410 - Veiss Shark
 21411- Saiba the Soldier Swordsmith
 21412- Zubababa Knight
 21413- Gagaga Ganbara Knight
@@ -13675,6 +13682,7 @@ As of April 4th 2026
 21481- Guilt-Gripping Morganite
 21482- Return of the Duelist
 21483- Sudden Thunder Swamp
+21484 - Spring
 21485- Unbreakable Xyz Barrier
 21486- Artmage Pact -Awakening-
 21487- Monarchic Perfection
@@ -13704,8 +13712,16 @@ As of April 4th 2026
 21627- Miracle Raven
 21628- ASHLAN U1000
 21629- Readying of Rites
+21630 - Steel-Stringed Sacrifice
 21631- Xyz Lay
 21632- Psychic Omnibuster
+21633 - R.B. Ga10 Driller
+21634 - R.B. Ga10 Cutter
+21635 - R.B. VALCan Rocket
+21636 - R.B. VALCan Booster
+21637 - R.B. The Brute Blues
+21638 - R.B. Funk Dock
+21639 - R.B. Stage Landing
 21640- Sacrificial Offering Token
 21728- Secrets of Dark Magic
 21729- Dark Magical Circle
@@ -13726,9 +13742,12 @@ As of April 4th 2026
 21756 - Chaos Distill
 21757 - Hero's Rule 1: Five Freedoms
 21758 - Soul Union
+21760 - Gallugallud the Endless Enigma
 21767- D/D Lance Soldier
 21768- D/D Defense Soldier
 21769- D/D/D Zero Doom Queen Machinex
+21770 - Vengeful Witch
+21771 - Twilight Rose Black Knight
 21772 - Gouki Machine Suprex
 21773- Onomatokage
 21774 - DoomZ XII Zero - Drastea
@@ -13741,6 +13760,8 @@ As of April 4th 2026
 21781 - Radiant Typhoon Krosea
 21782 - Radiant Typhoon Varuroon, the Vibrant Vortex
 21783 - Radiant Typhoon Fonix, the Great Flame
+21784 - Master Peace, the True Dracoverlord
+21785 - Mariamne Paradox, the True Dracophoenix Knight
 21786- Solfachord Solfegia
 21787- Solfachord Primoa
 21789- Dracotail Phryxul
@@ -13752,6 +13773,8 @@ As of April 4th 2026
 21802 - Gouki The Tyrant Ogre
 21803- Axon Kicker Oracle
 21804- D/D/D First King Clovis
+21805 - Bramble Rose Dragon
+21806 - Rage Rose Witch
 21807 - Gouki Dragon Ogre
 21808- Serene Psychic Sorceress
 21809- D/D/D Wise King Solomon
@@ -13764,6 +13787,7 @@ As of April 4th 2026
 21816 - Gouki Sheik Ogre
 21818- Miasma Necromancer
 21820- Dark Contract with the Zero King
+21821 - Black Rose Garden
 21822 - Gouki Gameface
 21823 - DoomZ Raiders
 21824 - DoomZ Command "D.O.O.M.D.U.R.G."
@@ -13772,6 +13796,7 @@ As of April 4th 2026
 21827 - Radiant Typhoon Chant
 21828 - Radiant Typhoon Manifestation
 21829 - Radiant Typhoon Vision
+21830 - Draco Awakening
 21831- Solfachord Happiness
 21832- Megalith Anastasis
 21833- Yum☆Yum☆Yummys
@@ -13791,8 +13816,26 @@ As of April 4th 2026
 21906- One-Way Synchro
 21907- Junk Warrior Extreme
 21908- Scrap Warrior
+21953 - Kewl Tune Mix
+21954 - Kewl Tune Clip
+21955 - Kewl Tune Reco
+21956 - Kewl Tune Cue
+21957 - Kewl Tune Track Maker
+21958 - Kewl Tune Remix
+21959 - Kewl Tune RS
+21960 - Kewl Tune Loudness War
+21961 - Kewl Tune Synchro
+21962 - JJ "Kewl Tune"
+21963 - Kewl Tune Playlist
 21965- Rescue Rabbit
 21966 - Arequus the Shining Mars Saint
+22072 - R.B. Lambda Cannon
+22073 - R.B. Lambda Blade
+22074 - R.B. Ga10 Pile Bunker
+22075 - R.B. Shepherd's Crook
+22076 - R.B. Operation Test
+22077 - R.B. Last Stand
+22078 - R.B. Next Phase
 22081- Breaker the Magical Warrior
 22082- B.E.S. Derringer Core
 22083- Super B.E.S. Metal Slave
@@ -13813,6 +13856,7 @@ As of April 4th 2026
 22136- D/D/D Alfred the Divine Sage King
 22137 - Conduction Warrior Plasma Magnum
 22141 - Nightwinged Cleric
+22145 - Zalen the Shackled Dragon
 22149- Topologic Blaster Dragon
 22150- Borrelshroud Dragon
 22151- Trisborrel Dragon
@@ -13826,8 +13870,12 @@ As of April 4th 2026
 22301 - Magnet Warrior Omega Plus
 22302 - Stardust Dragon/Assault Mode
 22310- Junk Meister
+22311 - Over Tuning
 22333 - Flux Ochsenfeld
 22514 - Assault Sonic Warrior
+22531 - Kewl Tune Rotary
+22550 - Kewl Tune Crackle
+22551 - Kewl Tune B2B
 22558- Breachborrel Dragon
 22562- Junk Signal
 22593 - Miracle Ejector
