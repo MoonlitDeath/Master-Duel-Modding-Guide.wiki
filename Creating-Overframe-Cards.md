@@ -1,3 +1,6 @@
+**Currently Outdated** Will update when releasing my Editors.
+
+
 So in the April 2026 update, Master Duel actually included two Overframe cards in the files but they are currently not used. They have 3191 (Black Luster Soldier - Soldier of Light and Darkness) and 3192 (Phantasmal Sacred Beasts of Chaos), but there's also support for 3190 (Black Chaos the Dark Chaos Magician) even though these regular cards are not in the game regularly. Since these cards are not available without modding further, we will focus on turning regular cards into Overframes for now. Using one of the files, you can turn any card into an overframe just putting the art into the game. It's possible to put them into the game otherwise for any card.
 
 *Requirements*
