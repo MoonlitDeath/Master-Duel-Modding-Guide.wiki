@@ -2,6 +2,8 @@ This is a deck UI editor for creating quick .json files from a list of cards.
 
 Deck UI Editor download- https://drive.google.com/file/d/1_ddmRJoGDoIjWzs55bgMj9V0AO2SJ9TJ/view?usp=drive_link
 
+Version 2, has some format options for mass editing lists for the cardlist and cardcraftable json if you're editing- https://drive.google.com/file/d/1sD0Z6EeA1es9UxIeX8vHRP1xeG88pzFj/view?usp=drive_link
+
 You need a csv/spreadsheet or text of card names to load to find the ID's, you can find the last update here-
 
 https://drive.google.com/file/d/1PlDE_ye-qF1226ziFpW-u1B136ODec3x/view?usp=drive_link
