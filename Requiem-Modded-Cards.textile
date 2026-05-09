@@ -4233,3 +4233,103 @@ Bonus-
 29778 S:P Little Knight
 29779 I:P Masquerena
 29780 W:P Fancy Ball
+22794  Red Dragon Archfiend's Chain
+20883  Graceful Charity
+29775  Sky Striker Ace - Kagari
+22288  Princess Cosmos the Cosmic Trickster
+22289  Princess Cosmos the Trickster
+22290  Princess Cosmos Stirs
+22291  Princess Cosmos' Astronomical Observation
+20379  Jest of the Cosmos Princess
+22292  Princess Cosmos' Beauty Sleep
+22916  Post-Stellar Shower Princess Cosmos
+29774  Diabellstar the Black Witch
+29773  Kewl Tune Mix
+29772  Witchcrafter Vice-Madame
+29771  Veidos the Dragon of Endless Darkness
+29770  Darklord Eveningstar
+23037  Painful Choice
+23156  Funny Dark Rabbit
+23157  Comic Cat
+23158  Evil Box
+23159  Dark-Eyes Illusionist Faceless Mage
+23160  Blue-Eyes Toon Ultimate Dragon
+23161  Toon World the Perfect World
+23162  Mind Scan
+23163  Witchcrafter Terracottan
+23164  Witchcrafter Marka
+23165  Witchcrafter Madame Rilliona
+23166  Witchcrafter Pupils
+23167  Witchcrafter Celebration
+23168  Witchcrafter Walpurgis
+23169  Witchcrafter Distortion
+23170  Unchained Ogre Shara
+23171  Unchained Ogre Shma
+23172  Unchained Enma Lord Yama
+23173  Unchained Soul Rage Abominator
+23174  Unchained Syncretism
+23037  Painful Choice
+23038  Aussa the Earth Charmer
+23039  Eria the Water Charmer
+23040  Hiita the Fire Charmer
+23041  Wynn the Wind Charmer
+23042  Aussa the Earth Spiritualist
+23043  Eria the Water Spiritualist
+23044  Hiita the Fire Spiritualist
+23045  Wynn the Wind Spiritualist
+23046  Familiar of the Earth Spiritualist
+23047  Familiar of the Water Spiritualist
+23048  Familiar of the Fire Spiritualist
+23049  Familiar of the Wind Spiritualist
+23050  Spiritual Coven
+23051  Spiritual Refinement
+23052  Handbook to the Spiritual Arts
+23053  Spiritualization Training
+23054  Home of the Charmers
+23055  The End the Mad Fiend Deity of Despair
+23056  Lock Core the Mad Fiend of Despair
+23057  Heat Core the Mad Fiend of Despair
+23058  Dead Core the Mad Fiend of Despair
+23059  Bad End the Mad Fiend of Despair
+23060  Dead Lock the Mad Fiend of Despair
+23061  Dead Heat the Mad Fiend of Despair
+23062  Peace Core the Mad Fiend of Despair
+23063  Rite of Despair
+23064  Root of Despair
+23065  Despair and Desire
+23066  Encounter with Despair
+23067  Digracheon the Skysavior Radiaknight
+23068  Chartres the Skysavior Shining Light
+23069  Cuilades the Skysavior Dismal Dark
+23070  Sanmarth the Skysavior Bright Brilliance
+23071  Limlith the Skysavior Princess
+23072  Claymont the Skysavior Advisor
+23073  Soul of the Skysavior Angel
+23074  Skysavior Oath
+23075  Skysavior Aspiration
+23076  Skysavior Defense
+23077  Soul Flip
+23078  Speed Officer
+23079  Speed Major
+23080  Speed Commander
+23081  Speed Carrier
+23082  Speed Sniper
+23083  Speed Trooper
+23084  Speed Up
+23085  Speed Roll
+23086  Speed Turn
+23087  Miraculous Swordsman - Buster Blader
+23088  Beacon of Dragon Destroyer
+23089  Draco the Palm Greaser
+23090  Plasmatic Model Another Rising Blau
+23091  Plasmatic Model Tool Ceto
+23092  Plasmatic Model Another Play
+23093  Freshberry Collaboration
+23094  Brassdes of the Diabolic Duds
+23095  Light of Bewitchment
+23096  Departure Zone
+23097  Over Rush Volcano
+23128  Breeze the Electrovore of Rkunas
+23141  Ilios the Black Sun Dragon
+23152  Gladiness, the Flagbearer of Victory
+23183  Pair Cycroid
