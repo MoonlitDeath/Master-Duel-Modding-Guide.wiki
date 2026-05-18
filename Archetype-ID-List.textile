@@ -658,7 +658,7 @@ This is the numerical list of Archetypes ID that the game uses, credit to Very T
 
 Official list from the GameAssembly.dll-
 
-public const Content.NameType Null = 0;
+Null = 0;
 Toon = 1;
 Demon = 2;
 GraveKeeper = 3;
