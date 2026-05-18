@@ -32,7 +32,9 @@ The first ID MUST be the secondary card, then the card on the right is the base 
 Values go like-
 
 0 Card acts as the second card, like Harpy Lady, can not have more than 3x of the card.
+
 1+ Card acts as the second card and is an alternate art. This value must not be the same for any card pointing to the original card. Doesn't allow more than 3x of the card.
+
 256- regular modifier to show the card acts as the second card somewhere, whether in hand or graveyard, these cards act as the second card only in certain situations and can have 3x along with 3x of the second card.
 
 Important, if you want a custom card to copy the effect of a base default card, this is where to set it as an alternate art. The secondary card will copy the effect of the original card ID, thus creating custom cards, however, during duels, it takes the name and description of the base card, so be aware of that.
