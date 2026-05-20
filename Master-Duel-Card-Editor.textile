@@ -1,8 +1,12 @@
 Work in progress, will update when the other pages are written.
 
+
+
 ---
 
-So my card editor is a powerful tool to add, edit or create new cards in Master Duel, make sure to read through the different sections properly to know what each tab does. Check the bottom for a quick info of what each tab does. 
+So my card editor is a powerful tool to add, edit or create new cards in Master Duel, make sure to read through the different sections properly to know what each tab does. Check the bottom for a quick info of what each tab does. The card editor may be confusing at first, if you have any questions, the quickest place to reach me directly is on Discord (Death/Moonlit Death), my modding discord is here- https://discord.gg/XTt3WabQ9r
+
+
 
 
 *Requirements* Asset Studio is only needed for default files or if you are playing in a different language. You don't need it if using my mod files to add onto it.
