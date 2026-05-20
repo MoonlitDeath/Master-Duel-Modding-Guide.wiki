@@ -1,0 +1,79 @@
+Work in progress, will update when the other pages are written.
+
+---
+
+So my card editor is a powerful tool to add, edit or create new cards in Master Duel, make sure to read through the different sections properly to know what each tab does. Check the bottom for a quick info of what each tab does. 
+
+
+*Requirements* Asset Studio is only needed for default files or if you are playing in a different language. You don't need it if using my mod files to add onto it.
+
+Python- "Python":https://www.python.org/downloads/
+
+You also will need UABEA here- "UABEA":https://github.com/nesrak1/UABEA
+
+In order to use the editor in a different language, you need the bytes files from Asset Studio, if you're creating a new mod, you need to open Asset Studio. The version I use is this one- "Asset Studio":https://github.com/aelurum/AssetStudio
+
+
+In Asset Studio, you need to load the C:\Program Files (x86)\Steam\steamapps\common\Yu-Gi-Oh!  Master Duel\LocalData\YourID\0000 folder. 
+Once Asset Studio loads, you need the .bytes files. Search in asset studio for bytes and export them. You need these depending on what you want to do-
+
+Card_Name- contains all the card names in the game.
+Card_Desc- contains all the card descriptions in the game.
+Card_Indx- offset markers to both the name and descriptions files.
+Card_Prop- contains all stats of cards like ID number, atk/def, type and so on.
+Card_Same- handles alternate arts or linking custom cards to existing effects, as well as cards that act as another such as Harpy Lady 1-3.
+Card_Link- links cards together for effects or in the Deck Editor Related Cards section.
+Card_Named- the archetypes file.
+Card_Part/Pidx files- handles the highlight text
+Card_IntID- an index of all cards in the game, very important if you're adding cards. 
+of_card_asset.bytes- handles the overframe cards.
+WORD_Text/Indx- Handles names like types, indx points to the word file offsets. 
+
+
+Once you have all the files, you will want to use the decrypt_all script to extract them to .dec files so we can edit. Some files like the of_card file don't need to be decrypted and can be edited like that. The rest need to be decrypted. Once the files are decrypted, you can freely edit them with the editor. Make sure to save all tabs upon edits. Also make sure you use the encrypt_all script to turn them back into bytes files. 
+
+---
+
+Now the tedious part, once you have your new saved bytes files, you need to pack them back into the Unity Asset containers. These are the numbered container files. If you're playing in English, you can use my files, if not, you need to find them in Asset Studio by highlighting a bytes file and Show Original File. These all go into their own folders and must be in the right folders, always the first 2 letters of the file name. A file named 9890215 will go in the 98 folder. A file named f6783301 will go in the f6 folder in the 0000 folder. 
+
+
+Using UABEA, you need to open your container files, in the first window, it may say file is compressed, select Memory if prompted. Then select Info on it to open a new window. You want to highlight the bytes file the container points to, then Plugins, Import.txt, then select the bytes files that is listed in UABEA and it will import it into the container. Press Save in that window and you will get a warning of needing to save again in the first window. Close the 2nd window, then save in the smaller window. This saves your container file. Do this for all edited files. After you are done saving, you can drag your edited files into the 0000 folder listed above to replace your existing files with your edited ones. 
+
+
+
+
+
+---
+
+Read the various pages for full info. Basically the layout is like-
+
+Card_Same tab info- "Card Same":https://github.com/MoonlitDeath/Master-Duel-Modding-Guide/wiki/Master-Duel-Card-Editor-Card_Same-Tab
+
+Card Same file is for alternate arts (ones with a number not 0 or 256), cards that have the same name (with 0), or cards that act like the base card under certain conditions like in the graveyard, field or hand. 
+
+Card Link tab info- "Card Links":https://github.com/MoonlitDeath/Master-Duel-Modding-Guide/wiki/Master-Duel-Card-Editor-Card-Link-Tab
+
+Card Link basically links cards to effects that can target them but mostly to the deck editor 'related cards section as well.
+
+Card Archetype tab- "Archetypes":https://github.com/MoonlitDeath/Master-Duel-Modding-Guide/wiki/Master-Duel-Card-Editor-Archetype-Tab
+
+Basically the full list of archetypes and card ID's that belong to each. Some cards belong to none, some belong to several.
+
+Unified Card Editor- "Card Editor":https://github.com/MoonlitDeath/Master-Duel-Modding-Guide/wiki/Master-Duel-Card-Editor-Unified-Card-Editor
+
+This is the main editor where all card stats, names and other data and the bulk of your editing will take place.
+
+Card IntID tab- "IntID":https://github.com/MoonlitDeath/Master-Duel-Modding-Guide/wiki/Master-Duel-Card-Editor-IntID-tab
+
+This file is very important, think of an index list of all cards, unmodded cards are marked with 00 00, will be filled in when box is checked for ID.
+
+Overframe Tab- "Overframes":https://github.com/MoonlitDeath/Master-Duel-Modding-Guide/wiki/Creating-Overframe-Cards
+
+Cards that have extended art or overframes. Also possible to use to make custom frames such as Dark Synchro monsters or colored frame cards.
+
+Utilities Tab-
+This tab checks for errors that may exist in your other tabs such as duplicate entries, wrong numbering, possible text errors and some other minor stuf, useful for checking for errors. 
+
+Effect Editor tab- https://github.com/MoonlitDeath/Master-Duel-Modding-Guide/wiki/Master-Duel-Card-Editor-Effect-Editor-Tab
+
+The most annoying tab, handles the blue text highlight for cards inside a duel. 
