@@ -8,6 +8,10 @@ Let's break down each section then-
 
 The top part is self explanatory, the search bar is not the greatest but can search card names, also click the Desc button if you want to search only by card descriptions instead. When adding cards, you can copy an entire entry for stuff like alternate arts of individual Overframe cards. To do this, you want to put the base card ID into the Base ID box on top left corner, then the new Card ID in the box next to it. Copy Row copies ALL data from the base ID to the new ID, including names and stats. The highlighted boxes next to it such as Card Same, Card Link, and Archetypes copy everything about the base ID to the new ID making sure it has all attributes and linked cards the base ID has. If you select Overframe as well, it will add an Overframe ID into the Overframe tab.
 
+The inject Update file reads from extracted card_name, card_desc, card_indx and card_prop files and basically looks for newly updated cards that are not in your loaded files so it can safely import them, make sure to also check the IntID file as well. 
+
+The Inject Language button is similar but it imports different language files and overwrites what matches. Basically if you wanted to translate my Requiem mod for instance, the Inject button will inject your language files and overwrite the default files, replacing the names so you only have to translate my English cards. This is untested, but should work, can also edit into a spreadsheet (csv) or which way is easiest for you. 
+
 For creating cards or editing, there's a lot to get to here-
 
 ID must be unique, and in the proper numerical order.
