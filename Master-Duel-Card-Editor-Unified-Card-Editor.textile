@@ -159,6 +159,6 @@ Monster types go like, leave at 0 for spells/traps-
 
 ---
 
-Levels go from 1-12, Attack can go from 0 to 5000, 5110 is the default value for monsters with ? attack or defense. Note, Link monsters have their defense, you can use this quick tool made by Andres to determine link arrows- https://drive.google.com/file/d/16puf5olNf4M9FZ36YQMandmB-06qBLGc/view?usp=drive_link
+Levels go from 1-12, Attack can go from 0 to 5000, 5110 is the default value for monsters with ? attack or defense. Note, Link monsters have their defense, you can use this quick tool made by Andres to determine link arrows- "Link Calculator ":https://drive.google.com/file/d/16puf5olNf4M9FZ36YQMandmB-06qBLGc/view?usp=drive_link
 
 Also Maximum monsters have their Maximum Attack value inside the Defense slot.
