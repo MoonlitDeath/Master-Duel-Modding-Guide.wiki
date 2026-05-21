@@ -1,6 +1,6 @@
-This page is for releases and updates for my Requiem mod. Right now the main goal is adding as many cards as are there lol, but later I might look into solo duels and other things. For now though, Requiem is at 1.5 and is here-
+This page is for releases and updates for my Requiem mod. Right now the main goal is adding as many cards as are there lol, but later I might look into solo duels and other things. For now though, Requiem is at 1.6 and is here-
 
-https://drive.google.com/file/d/1kPaw8ALidBn3uqC7MFIOkC2GuVvyp3vB/view?usp=drive_link
+https://www.patreon.com/posts/yu-gi-oh-master-158192939
 
 You can find the list of cards under my Missing Cards list on another page on this wiki. 
 
