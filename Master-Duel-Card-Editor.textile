@@ -1,8 +1,6 @@
-Work in progress, will update when the other pages are written.
+My Master Duel Card Editor allows to edit existing cards, add new ones or some basic allowing of new cards to copy function of older effects. 
 
-
-
----
+You can find it here along with some other files- "Card Editor":https://drive.google.com/file/d/1cUkgR3tLWGFVPNCAfzVMPYLc7IOYYmEk/view?usp=drive_link 
 
 So my card editor is a powerful tool to add, edit or create new cards in Master Duel, make sure to read through the different sections properly to know what each tab does. Check the bottom for a quick info of what each tab does. Keep in mind this is for offline use only and for the ygomaster mod of Pixeltris here- https://github.com/pixeltris/YgoMaster
 
@@ -16,6 +14,12 @@ Have the decrypted files listed below, edit freely in the card editor UI, encryp
 *Requirements* Asset Studio is only needed for default files or if you are playing in a different language. You don't need it if using my mod files to add onto it.
 
 Python- "Python":https://www.python.org/downloads/
+
+First install python, then in your working folder, can open a cmd window using Shift and Right Click, then open command window or powershell, then put the command- 
+
+pip install PySide6
+python YGO_Editor_Suite_41.py
+
 
 You also will need UABEA here- "UABEA":https://github.com/nesrak1/UABEA
 
