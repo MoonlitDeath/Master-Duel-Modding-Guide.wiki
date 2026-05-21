@@ -41,8 +41,23 @@ Card_IntID- an index of all cards in the game, very important if you're adding c
 of_card_asset.bytes- handles the overframe cards.
 WORD_Text/Indx- Handles names like types, indx points to the word file offsets. 
 
+---
 
-Once you have all the files, you will want to use the decrypt_all script to extract them to .dec files so we can edit. Some files like the of_card file don't need to be decrypted and can be edited like that. The rest need to be decrypted. Once the files are decrypted, you can freely edit them with the editor. Make sure to save all tabs upon edits. Also make sure you use the encrypt_all script to turn them back into bytes files. 
+If you're playing in English or adding onto my Requiem mod, you can use the included files and not need to search for files in Asset Studio.
+
+The format is the game reads all the bytes files that we are going to edit, but they are all encrypted, which is what the decrypt files are for. I suggest making a new folder with the files you need. The numbered Files like 30970e63 are Unity Containers that store the bytes files. Currently for English, the main files are like-
+
+card_desc 30970e63
+indx 414e7425
+intid 328d54f5
+link 1 449f9488
+name 6501dc31
+named c9664b2a
+prop 944c67dd
+same 8e63fc3d
+
+
+Once you have all the bytes files you want to edit, you will want to use the decrypt_all script to extract them to .dec files so we can edit. Some files like the of_card file don't need to be decrypted and can be edited like that. The rest need to be decrypted. Once the files are decrypted, you can freely edit them with the editor. Make sure to save all tabs upon edits. Also make sure you use the encrypt_all script to turn them back into bytes files. 
 
 ---
 
