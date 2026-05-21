@@ -2,7 +2,7 @@ My Master Duel Card Editor allows to edit existing cards, add new ones or some b
 
 You can find it here along with some other files- "Card Editor":https://drive.google.com/file/d/1cUkgR3tLWGFVPNCAfzVMPYLc7IOYYmEk/view?usp=drive_link 
 
-So my card editor is a powerful tool to add, edit or create new cards in Master Duel, make sure to read through the different sections properly to know what each tab does. Check the bottom for a quick info of what each tab does. Keep in mind this is for offline use only and for the ygomaster mod of Pixeltris here- https://github.com/pixeltris/YgoMaster
+So my card editor is a powerful tool to add, edit or create new cards in Master Duel, make sure to read through the different sections properly to know what each tab does. For the actual card editing, you can export and import a csv file (spreadsheet), so can export it and edit the sheet in Google if that's easier to edit. Check the bottom for a quick info of what each tab does. Keep in mind this is for offline use only and for the ygomaster mod of Pixeltris here- https://github.com/pixeltris/YgoMaster
 
 The card editor may be confusing at first, if you have any questions, the quickest place to reach me directly is on Discord (Death/Moonlit Death), my modding discord is here- https://discord.gg/XTt3WabQ9r
 
@@ -101,6 +101,6 @@ Cards that have extended art or overframes. Also possible to use to make custom 
 Utilities Tab-
 This tab checks for errors that may exist in your other tabs such as duplicate entries, wrong numbering, possible text errors and some other minor stuf, useful for checking for errors. 
 
-Effect Editor tab- https://github.com/MoonlitDeath/Master-Duel-Modding-Guide/wiki/Master-Duel-Card-Editor-Effect-Editor-Tab
+Effect Editor tab- "Effect Editor":https://github.com/MoonlitDeath/Master-Duel-Modding-Guide/wiki/Master-Duel-Card-Editor-Effect-Editor-Tab
 
 The most annoying tab, handles the blue text highlight for cards inside a duel. 
