@@ -1,3 +1,7 @@
+Updated page on my Patreon page, my modding stuff is always free, its just easier to organize things on there-
+https://www.patreon.com/MoonlitDeath/posts/master-duel-item-160933033
+
+
 This is a deck UI editor for creating quick .json files from a list of cards. 
 
 Deck UI Editor download- https://drive.google.com/file/d/1_ddmRJoGDoIjWzs55bgMj9V0AO2SJ9TJ/view?usp=drive_link
