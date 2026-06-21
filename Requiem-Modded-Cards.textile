@@ -4233,6 +4233,848 @@ Cards removed either don't work or have an irl counterpart already in the game. 
 29893	Eclipse Wyvern 9957
 29894	Constellar Ptolemy M7 10004
 29895	Robotic Knight 5027
+
+After 1.7-
+18547  Blue-Eyes White Dragon
+18548  Galactica Oblivion
+18549  Sevens Road Magician
+18550  Supreme Machine Magnum Overlord [L]
+18551  Supreme Machine Magnum Overlord
+18552  Supreme Machine Magnum Overlord [R]
+18553  Doomblaze Fiend Overlord Despairacion [L]
+18554  Doomblaze Fiend Overlord Despairacion
+18555  Doomblaze Fiend Overlord Despairacion [R]
+18556  Cyber End Dragon
+18557  Cyber Twin Dragon
+18558  Cyber Rush Dragon
+18559  Excutie Lumiere
+18560  Excutie Leir
+18561  Excutie Floa
+18562  Galactiara Eve
+18563  Jointech Stegosilos
+18564  Hundred Divine Dragon
+18565  Finalize Phoenix
+18566  Voidvelg Apocalypse
+18567  Destroyer of Dragon Sorcerers
+18568  Double Twin Dragon
+18569  Yamiruler the Dark Delayer - Supreme Soldier Spear
+18570  CAN - I:D
+18571  Almastra XI - Aquarius
+18572  Rising Soldier
+18573  Red-Eyes Black Dragon
+18656  Multistrike Dragon Dragias
+18752  Meteor Black Dragon
+18872  Supreme Railartillery Magnum Overlord [L]
+18873  Supreme Railartillery Magnum Overlord
+18874  Supreme Railartillery Magnum Overlord [R]
+18875  Supreme Beasteam Magnum Overlord [L]
+18876  Supreme Beasteam Magnum Overlord
+18877  Supreme Beasteam Magnum Overlord [R]
+18878  Supreme Skystream Magnum Overlord [L]
+18879  Supreme Skystream Magnum Overlord
+18880  Supreme Skystream Magnum Overlord [R]
+18881  Abyssal Dragon Lord Abyss Poseidra [L]
+18882  Abyssal Dragon Lord Abyss Poseidra
+18883  Abyssal Dragon Lord Abyss Poseidra [R]
+18884  Abyssal Sea Dragon Abyss Kraken [L]
+18885  Abyssal Sea Dragon Abyss Kraken
+18886  Abyssal Sea Dragon Abyss Kraken [R]
+18887  Shinesteel Ultra Dragon Devastar Okeabyss [L]
+18888  Shinesteel Ultra Dragon Devastar Okeabyss
+18889  Shinesteel Ultra Dragon Devastar Okeabyss [R]
+18890  Steel Mech Lord Mirror Innovator
+18891  Levia-Dragon - Daedalus
+18997  Sevens Road Witch
+18998  Wilhel the Mega Monarch
+18999  Mega Star Monarch Estrome
+19000  Pulglace Spierce
+19001  Eternal Galactica Oblivion
+19002  Voidvelg Gigantomachia
+19003  Celeb Rose Luxury Magicians
+19004  Charis Magic - Elegant Change
+19005  Nobody Phantom Thief
+19224  Harpie Lady Sisters [L]
+19225  Harpie Lady Sisters
+19226  Harpie Lady Sisters [R]
+19227  Divinebreath the Orchestral Music Fiend
+19228  Axtion Melody the Music Princess
+19229  Music Princess's Battle Ballet
+19230  Demolition Charge Dragon Dangerous Blasthamut
+19231  Destructor Wyrm Bakhamut
+19232  Constructor Wyrm Buildragon
+19349  Gaia The Fierce Knight
+19350  Roaring Firestorm Volcalize Phoenix [L]
+19351  Roaring Firestorm Volcalize Phoenix
+19352  Roaring Firestorm Volcalize Phoenix [R]
+19353  Abysslayer Leviaknight
+19354  All-Seeing Harvey
+19355  Snake Princess of Purity
+19356  Legend Strike
+19357  Excutie Riding!
+19604  Yamiruler the Dark Delayer
+19605  Prima Guitarna the Shining Superstar
+19606  Lightning Volteagle
+19607  Dragonic Demolisher
+19611  Vi-FRND
+19737  Genex Ally Birdman
+19738  Void Imagination
+19739  Ritual Beast Ulti-Cannahawk
+19805  Dark Magician
+19806  Royal Rebel's Heavy Metal
+19807  Charis Magic Scepter - Death Wand
+19808  Legendary Magician
+19809  Dark Magician
+19810  Royal Rebel's Heavy Metal
+19811  Royal Rebel's Progressive
+19812  Harpie Lady Pet Master
+19813  Voidvelg Chaosmachia
+19814  Black Dragon Skull Archfiend
+19815  Engine of Destruction
+19816  Celeb Revelation
+19817  Dark Executor Warlock
+19818  Blaze Fiend Overlord Luciless
+19819  Super Galaxy King Lord of Galactica [L]
+19820  Super Galaxy King Lord of Galactica
+19821  Super Galaxy King Lord of Galactica [R]
+19822  Abysskite Miracle Girls
+19823  Etraynze the Shadow Flower Restricter
+19824  Conduction Warrior Alchemicalizer Suirai
+20019  Black Skull Dragon
+20020  Abysslayer Quintiamat
+20021  CAN - St:D
+20022  Deity of Seven Treasures - Ryozai
+20023  Transam Praime Full Armor Nova
+20024  Celeb Rose Influencers
+20025  The Secret of Manifestation
+20026  Royal Rebel's King's Return
+20027  Sunset Rebirth
+20154  Dark Magician Girl
+20155  Excutie Lilius
+20156  Raiza the Storm Monarch
+20157  Yggdrago the Sky Emperor [L]
+20158  Yggdrago the Sky Emperor
+20159  Yggdrago the Sky Emperor [R]
+20160  Deep Space Yggdrago
+20161  Dual Space Yggdrago
+20162  Space Yggdrago
+20163  Valkyrion the Magna Wings
+20164  Valkyrion the Unity Warrior
+20165  Magnet Thunder Charge
+20166  All Love Goddess
+20167  Peace Lovely Ángel
+20168  Cute Lovely Anela
+20169  Pure Lovely Angel
+20170  Sevens Road Charmy Witch
+20171  Dicemite Girl Laps
+20172  Supreme Machine Burning Overlord
+20173  Trombow the Music Princess of Melodic Crown
+20174  Tribute Kaiser
+20175  Animagica Leader
+20176  Over Rush Storm
+20177  Shiny Shady
+20371  Five-Headed Dragon
+20372  Hybridrive Screwdriver
+20373  Fadronir the Pure
+20374  Deity of Seven Treasures - Beidai
+20375  Bluetech Burst Rex
+20376  Sevens Road Ultima Witch
+20377  Sevens Road Ultima Witch
+20378  Blue-Eyes Blazing Bright Dragon
+20380  Invitation to a Delirious Dream
+20474  Elemental HERO Flame Wingman
+20475  Elemental HERO Burst Wingman
+20561  Ultimate Flag Mech Gold Rush
+20681  Elemental HERO Shining Flare Wingman
+20682  Dark Matter Dragon
+20683  Infinite Heavy Cavalry Buildragoon
+20684  Freshberry Happiness Harvest
+20685  Gaigust the Defiant Soul
+20686  Dentacle the Parasitic Extraterrestrial
+20687  Dark Matter Emperor Dragon
+20688  Excutie Lumière Frontier
+20689  Excutie Lumière Frontier
+20690  Intentional Draw
+20733  Buster Blader
+20734  Wyrm Excavator the Heavy Cavalry Draco [L]
+20735  Wyrm Excavator the Heavy Cavalry Draco
+20736  Wyrm Excavator the Heavy Cavalry Draco [R]
+20737  Hyper Engine Vast Vulcan [L]
+20738  Hyper Engine Vast Vulcan
+20739  Hyper Engine Vast Vulcan [R]
+20820  Illusion Strike Dragon Miragias
+20884  Pot of Duality
+20885  Mobius the Frost Monarch
+20886  Ancient Gear Golem
+20887  Ancient Gear Tyranno
+20888  Ancient Gear Powered Soldier
+20889  Gear Section
+20890  Fullmetarion Ashurastar
+20891  Fullmetarion Vritrastar
+20892  Imaginary Leading Actor
+20893  Imaginary Arc Surge
+20894  Grand Legend Saber
+20895  Grand Legend Magician
+20896  Grand Legend Priest
+20897  Legend Priest
+20898  Legend Slash
+20899  Fate of the World
+20900  Star of the Beginning
+20939  Fabled Lurrie
+20940  Jurrac Meteor
+20941  Gem-Knight Fusion
+20942  Nekroz of Trishula
+21023  Injection Fairy Lily
+21024  Dancing Lightning Bringer Spirit
+21025  I'll Love Ange
+21026  Justiciar of the Dragon Stream
+21027  Transam Buster Linac
+21028  Volcalizing Salamandeus
+21029  Dark Matter Transcend Dragon
+21030  Dark Matter Galaxy Dragon
+21031  Curse of the Rising Light
+21032  Curse of the Rising Light
+21034  Steel Strike Dragon Metagias
+21122  Red-Eyes Maxi-Flare Dragon [L]
+21123  Red-Eyes Maxi-Flare Dragon
+21124  Red-Eyes Maxi-Flare Dragon [R]
+21125  Red-Eyes Pluto Dragon
+21126  Calling Dark Meteor
+21127  Dynamight Dino Dynamix [L]
+21128  Dynamic Dino Dynamix
+21129  Dynamail Dino Dynamix [R]
+21130  Oneirophrenia Delirium Silbyx
+21131  Fleeting Delirium Silbyx
+21132  Delirium Silbyx
+21133  Delirium Embrace
+21134  Delirium Rebirth
+21135  Pliage the Sacred Shooting Star
+21136  Pliage the Sacred Shooting Star
+21137  Red-Eyes Black Dragon
+21223  Blue-Eyes Chaos MAX Dragon
+21224  Effect Veiler
+21225  Galaxy-Eyes Photon Dragon
+21236  Dark Magician
+21237  Blue-Eyes White Dragon
+21324  Summoned Skull
+21325  Dynamajesty Dino Dynakaiser
+21326  Animagica Shooter
+21327  Balloon Bahtia
+21328  Galactica Lost Oblivion
+21329  Galactica Chaos Oblivion
+21330  Voidvelg Forbidden Requiem
+21331  Quixotic Love
+21332  New Start
+21333  New Start
+21334  Voidvelg Requiem
+21335  CAN:D LIVE
+21336  Infinite Constructor Wyrm Buildream
+21578  Chemicalized Salamander
+21605  Master of the Sevens Road
+21606  Blue-Fang Burst Dragon
+21607  Red-Boot Boost Dragon
+21717  Sworn Supporter of the Celestial Saint
+21718  Dark Magician the Dragon Knight
+21719  Etraynze the Sprinting Shadow Flower Ninja
+21720  Plasmatic Model Lenoir
+21721  Plasmatic Model Lenoir
+21722  Einvy the Irreverent
+21723  Majesty of the Sevens Road
+21724  Violet-Scale Enhanced Blast Dragon
+21725  Plasmatic Model Rising Lenoir
+21726  Legend Lineage Saber
+21727  Triggered Lightning
+21925  Blue-Fang Enhanced Burst Dragon
+21926  Red-Boot Enhanced Boost Dragon
+22052  Handy Lady
+22053  Abysskite Kaleido-Karen
+22054  Red-Eyes Pluto Wyvern
+22055  Driving Cattle Healer
+22056  OuTerverSe Endless Doom Oblivion
+22057  Handy Partners
+22058  Zerato, Angel of the Sanctuary
+22059  Rabbewel Ivory
+22060  Rabbewel Ivory
+22061  Partial Destruction of the Sacred Tower
+22062  Abad the Negahell Emperor
+22274  Black Luster Soldier
+22275  Legendary Magician
+22276  Legend Priest
+22277  Excutie Scramble!
+22278  Dark Hole
+22279  Super Princess of the Flock - Max Mutton [L]
+22280  Super Princess of the Flock - Max Mutton
+22281  Super Princess of the Flock - Max Mutton [R]
+22282  Royal Princess of the Wooly Wunderworld - Miss Mutton
+22283  Miss Mutton's Flocking Fanmail
+22284  Dedicated Gaia The Fierce Knight
+22285  Black Luster Ritual
+22286  Super Soldier Strike
+22287  Super Soldier Radiance
+22293  Wish of OuTerverSe the World-Shattering Emperor [L]
+22294  Wish of OuTerverSe the World-Shattering Emperor
+22295  Wish of OuTerverSe the World-Shattering Emperor [R]
+22296  Condurglar the Assisting Anthem
+22297  Legend Lineage Magician
+22298  Legend Necromancer
+22299  Excutie Leir Frontiere
+22300  Cattle Healer Amore
+22620  Dimension Linker
+22662  Gaigustvelgr the Defiant Soulclad Sword
+22663  Souffraruda the Defiant Soulclad Scripture
+22664  Sparkhearts Passion Girl
+22665  Leave it to the Sparkhearts!
+22666  Sparkhearts Anesh
+22667  Perfectly Ultimate Great Moth
+22668  Great Moth
+22669  Lana the Holy Wind of Healing
+22670  Yabume the Frost-Purifying Purebreed
+22671  Monster Reborn
+22672  Curtain of Sparks
+22775  Starjunk Synchron
+22778  Gagaga Magician - Gagaga Magic
+22781  Horoscope Sorcerer, the Stargazer Magician
+22788  The Flute of Guiding Dragon
+22804  Red-Eyes Dark Dragoon
+22805  Wake Up Your Elemental HERO
+22806  Shooting Quasar Dragon
+22807  Number 99: Utopia Dragonar
+22808  Odd-Eyes Arcray Dragon
+22809  Firewall Dragon Singularity
+22811  Mirrorjade the Iceblade Dragon
+22812  Super Polymerization
+22813  Dominus Purge
+22815  Chimeratech Megafleet Dragon
+22816  Red Supernova Dragon
+22817  Number 62: Galaxy-Eyes Prime Photon Dragon
+22818  Supreme King Z-ARC
+22819  Borrelend Dragon
+22821  Underworld Goddess of the Closed World
+22822  Spirit Charmers
+22823  Dominus Impulse
+22902  Luna Moonforce Dralia
+22906  Beast King Barbaros
+22909  Emir of the Monumenthes
+22911  Mad Rare Amelo
+22912  Mad Rare Amelo
+22913  Monsterlode Rumble Pile
+22914  Eternum Voidvelg Requiem
+22915  Post-Stellar Shower Princess Cosmos
+22917  Dust Tornado
+22918  Lastcal Chainverse
+23176  Unchained Syncretism
+23200  Enceladustellime
+23201  Civil Twirider
+23202  Vanishing Solitius
+23203  Vanishing Sopdet
+23204  Reporter Wars Scoopies [L]
+23205  Reporter Wars Scoopies
+23206  Reporter Wars Scoopies [R]
+23207  Reporter Recorder
+23208  Reporter Lilim
+23209  High-Speed Machine ENG
+23210  Rampaging Machine Headhorn
+23211  Premium Printing Presser
+23212  Lightclad Dragon - Llates
+23213  Stella the Clad Dragon Researcher
+23214  Shannah the Clad Dragon Researcher
+23215  Astel the Clad Dragon Researcher
+23216  Infernoclad Dragon - Flagal
+23217  Verdantclad Dragon - Greeray
+23218  Magiclad Dragon - Vezzal the Star Eater
+23219  Rise Motor Emergent
+23220  Rise Motor Keelcopper
+23221  Rising HERO Reglam
+23222  Rising HERO Argent
+23223  Rising Unit
+23224  Ice Age Pounder
+23225  Worker Warrior - Multitasking Manager
+23226  Hydrangea the Shadow Flower Tea Master
+23227  Tour Guide From the Underworld
+23228  Fiend's Mirage
+23229  Fiend's Absoluter
+23230  Brassdes of the Wicked Wheels
+23231  Prey Archfiend
+23232  Prey Dullahan
+23233  Soen the Molten Martial Machine
+23234  Mässig Anglurr
+23235  Galactica Rising Oblivion
+23236  Resurrection Heliacal Riser
+23237  Interscrime
+23238  Lightclad Dragon Egg
+23239  Rising HERO Argent O
+23240  Rising HERO Argent F
+23241  Familiar-Possessed - Wynn
+23242  Absorbing Fiend's Mirror
+23243  Vanishing Attack
+23244  Galactica Fusion Space
+23245  Happy Journal
+23246  Extra! Extra! Hot Off the Press
+23247  Clad Dragon Tome - Chapter on Curse Breaking
+23248  Loot from the Clad Dragondom
+23249  Researching the Clad Dragondom
+23250  Rising License
+23251  Rising Search
+23252  Rising Protect
+23253  Beastly Mirror Ritual
+23254  Beastly Mirror Calling
+23255  The Journeying Three Magi
+23256  Planet Survey
+23257  Major Breaking News!
+23258  Curse of the Magiclad Dragon
+23259  Rising Equip
+23260  Hysteric Eyes
+23261  Brassdes Trap Hole
+23262  Beacon of the Dark Titan
+23263  Weaksauce Brassdes
+23264  Harpie Raffinato
+23265  Twilight Companion - Dralia
+23266  Fiend's Mirror
+23267  Exalted Celestial Custodian of the Sacred Summit
+23316  Stage of Destiny
+23317  Archfiend's Origin
+23318  Makourai, the Lightning Strike
+30456  Dragon Master Magia
+30457  Fusion Deployment
+30458  Triple Tactics Talent
+30459  Promethean Princess, Bestower of Flames
+30460  Drytron Meteonis Draconids
+30461  Sangenpai Transcendent Dragion
+30462  Super Starslayer TY-PHON - Sky Crisis
+30463  Allied Code Talker @Ignister
+30464  The Bystial Lubellion
+30465  Ib the World Chalice Justiciar
+30466  Gold Pride - Eradicator
+30467  Ancient Gear Megaton Golem
+30468  Madolche Fresh Sistart
+30469  Artmage Graflare
+30470  Artmage Litera
+30471  A Bao A Qu, the Lightless Shadow
+30472  Absolute Axon Kicker
+30473  Alba-Lenatus the Abyss Dragon
+30474  Albion the Branded Dragon
+30475  Albion the Sanctifire Dragon
+30476  Ame no Habakiri no Mitsurugi
+30477  Ame no Murakumo no Mitsurugi
+30478  Abysskite Ulti-Ange
+30479  Ancient Fairy Life Dragon
+30480  Ancient Gear Reactor Dragon
+30481  Ancient Pixie Dragon
+30482  Apollousa, Bow of the Goddess
+30483  Arahime the Manifested Mikanko
+30484  Arcana Force EX - The Chaos Ruler
+30485  Ariane the Labrynth Servant
+30486  Arianna the Labrynth Servant
+30487  Arias the Labrynth Butler
+30488  Aromalilith Magnolia
+30489  Aromalilith Rosemary
+30490  Artmage Finmel
+30491  Artmage Non-Finito
+30492  Aussa the Earth Charmer
+30493  Aussa the Earth Spiritualist
+30494  Azamina
+30495  Azamina Ilia Silvia
+30496  Azamina Moa Regina
+30497  Azamina Mu Rcielago
+30498  Bacha the Melodious Maestra
+30499  Backup @Ignister
+30500  Bad End the Mad Fiend of Despair
+30501  Battlewasp - Grand Partisan the Revolution
+30502  Battlewasp - Sachi the Ceremonial Bow
+30503  Berfomet the Mythical King of Phantom Beasts
+30504  Black Rose Dragon
+30505  Black Rose Moonlight Dragon
+30506  Black-Winged Assault Dragon
+30507  Blackfeather Darkrage Dragon
+30508  Blackwing - Boreastorm the Wicked Wind
+30509  Bloom Diva the Melodious Choir
+30510  Blue-Eyes Toon Ultimate Dragon
+30511  Blue-Eyes Tyrant Dragon
+30512  Blue-Eyes Ultimate Spirit Dragon
+30513  Borrelcode Dragon
+30514  Witness of the Ancient
+30515  Borreload Savage Dragon
+30516  Bramble Rose Dragon
+30517  Brassdes of the Diabolic Duds
+30518  Brionac, the Magical Ice Dragon
+30519  Bystial Dis Pater
+30520  Caius the Shadow Monarch
+30521  CAN - Eb:D
+30522  Uria, Lord of Searing Flames
+30523  CAN - Melo:D
+30524  Centur-Ion Atrii
+30525  Centur-Ion Auxila
+30526  Centur-Ion Chimerea
+30527  Centur-Ion Emeth VI
+30528  Centur-Ion Gargoyle II
+30529  Centur-Ion Primera
+30530  Centur-Ion Primera Primus
+30531  Centur-Ion Trudea
+30532  Chamber Dragonmaid
+30533  Chimera the King of Phantom Beasts
+30534  Chronicle Sorceress
+30535  Clear Wing Fast Dragon
+30536  Clear Wing Synchro Dragon
+30537  Couplet the Melodious Songstress
+30538  Conductor of Nephthys
+30539  Cosmic Blazar Dragon
+30540  Cosmic Quasar Dragon
+30541  Crimson Blade Dragon
+30542  Crimson Dragon
+30543  Crystal Clear Wing Over Synchro Dragon
+30544  Crystron Eleskeletus
+30545  Cyber Angel Benten
+30546  Cyber Angel Dakini
+30547  Cyber Angel Idaten
+30548  Cyber Angel Izana
+30549  Cyber Angel Natasha
+30550  Cyber Angel Vrash
+30551  Dark Magician the Knight of Dragon Magic
+30552  D/D/D Deviser King Deus Machinex
+30553  D/D/D Super Doom King Purple Armageddon
+30554  D/D/D Zero Doom Queen Machinex
+30555  Hamon, Lord of Striking Thunder
+30556  Despian Luluwalilith
+30557  Despian Quaeritis
+30558  Destiny HERO - Destroyer Phoenix Enforcer
+30559  Destiny HERO - Plasma
+30560  Destiny HERO - Plasma
+30561  Diabell, Queen of the White Forest
+30562  Diabell, Queen of the White Forest
+30563  Diabellze the Original Sinkeeper
+30564  Raviel, Lord of Phantasms
+30565  Dingirsu, the Orcust of the Evening Star
+30566  Dinomorphia Rexterm
+30567  Grace Happiness Diary
+30568  Grace Princess Mai
+30569  The Winged Dragon of Ra
+30570  Fiendsmith's Rextremende
+30571  Lightclad Dragon Egg
+30572  Hysteric Eyes
+30573  DoomZ V Five - Amalthe
+30574  DoomZ VII Seven - Elara
+30575  DoomZ XII Zero - Drastea
+30576  DoomZ XII End - Drastrius
+30577  DoSolfachord Coolia
+30578  Dracotail Faimena
+30579  Dracotail Arthalion
+30580  Dracotail Gulamel
+30581  Dragon Master Magia
+30582  Dragonmaid Cehrmba
+30583  Dragonmaid Ernus
+30584  Dragonmaid Lorpar
+30585  Dragonmaid Nudyarl
+30586  Dragonmaid Sheou
+30587  Dragonmaid Tinkhec
+30588  Dragunity Knight - Areadbhair
+30589  Dragunity Knight - Areus
+30590  Dragunity Knight - Ascalon
+30591  Drytron Meteonis DA Draconids
+30592  Drytron Mu Beta Fafnir
+30593  Ecclesia and the Dark Dragon
+30594  Elemental HERO Absolute Zero
+30595  Elemental HERO Sunrise
+30596  Elfnote Seraphim Strelitzia
+30597  Emetaire the Flame Spirit
+30598  Emetaire the Flame Spirit
+30599  Emi Blitzclique
+30600  Enigmaster Packbit
+30601  Galatea, the Orcust Automaton
+30602  Enlilgirsu, the Orcust Mekk-Knight
+30603  Galatea-I, the Orcust Automaton
+30604  Eria the Water Charmer
+30605  Eria the Water Spiritualist
+30606  Eternity Aether Dragon
+30607  Eternity Aether Dragon
+30608  Evil HERO Darkest Knight
+30609  Evil HERO Inferno Wing - Backfire
+30610  Exalted Celestial Custodian of the Sacred Summit
+30611  Exosister Asophiel
+30612  Exosister Gibrine
+30613  Exosister Kaspitell
+30614  Exosister Mikailis
+30615  Exosisters Magnifica
+30616  Exosisters Magnifica
+30617  Eldlich the Golden Lord
+30618  First of the Dragonlords
+30619  Flowering Etoile the Melodious Magnificat
+30620  Full Armored Dark Knight Lancer
+30621  Gagagaga Magician
+30622  Galactica Oblivion
+30623  Gem-Knight Lady Rose Diamond
+30624  Girsu, the Orcust Mekk-Knight
+30625  GranSolfachord Coolia
+30626  Ha-Re the Sword Mikanko
+30627  Hamon, Lord of Striking Thunder - Sacred Beast of Sinful Catastrophe
+30628  Harpie Conductor
+30629  Harpie Lady
+30630  Hi-Speedroid Kitedrake
+30631  Hiita the Fire Charmer
+30632  Hiita the Fire Spiritualist
+30633  Hot Red Dragon Archfiend
+30634  Hot Red Dragon Archfiend Abyss
+30635  Hot Red Dragon Archfiend Bane
+30636  House Dragonmaid
+30637  Hu-Li the Jewel Mikanko
+30638  Hu-Li the Jewel Mikanko
+30639  I:P Masquerena
+30640  I:P Masquerena
+30641  Icejade Gymir Aegirine
+30642  Ichiki Sayori-Hime
+30643  Infernoid Evil
+30644  Invoked Okeanos
+30645  Invoked Transcendence Aeon
+30646  Junora the Power Patron of Tuning
+30647  Jurrac Astero
+30648  K9-ØØ "Hound"
+30649  K9-17 "Ripper"
+30650  K9-X "Werewolf"
+30651  Kashtira Arise-Heart
+30652  Kerzebs, the Gaoled Glutton
+30653  Kewl Tune Back 2 Back
+30654  Khaos Starsource Dragon
+30655  Kitchen Dragonmaid
+30656  Knightmare Unicorn
+30657  Knightmare Unicorn
+30658  Konpon Chacha
+30659  Lore Leimey
+30660  Lore Leimey
+30661  Krishnerd Witch
+30662  Labrynth Archfiend
+30663  Labrynth Chandraglier
+30664  Labrynth Cooclock
+30665  Labrynth Stovie Torbie
+30666  Lady Labrynth of the Silver Castle
+30667  Lady Labrynth of the Silver Castle
+30668  Lacrima the Crimson Tears
+30669  Lady's Dragonmaid
+30670  Lancea, Ancestral Dragon of the Ice Mountain
+30671  Laundry Dragonmaid
+30672  Legendary Lord Six Samurai - Shi En
+30673  Legendary Lord Six Samurai - Enishi
+30674  Legendary Lord Six Samurai - Kizan
+30675  Lichy the Hopeful
+30676  Life Stream Dragon
+30677  Light and Darkness Dragonlord
+30678  Limlith the Skysavior Princess
+30679  Longirsu, the Orcust Orchestrator
+30680  Lovely Labrynth of the Silver Castle
+30681  Lovely Labrynth of the Silver Castle
+30682  Lua the Skysavior Angel
+30683  Lunalight Blue Cat
+30684  Lunalight Cat Dancer
+30685  Lunalight Crimson Fox
+30686  Lunalight Emerald Bird
+30687  Lunalight Gold Leo
+30688  Lunalight Kaleido Chick
+30689  Lunalight Leo Dancer
+30690  Lunalight Liger Dancer
+30691  Lunalight Panther Dancer
+30692  Lunalight Perfume Dancer
+30693  Lunalight Purple Butterfly
+30694  Lunalight Sabre Dancer
+30695  Lunalight Silver Hound
+30696  Lunalight White Rabbit
+30697  Lunalight Yellow Marten
+30698  Lyrilusc - Assembled Nightingale
+30699  Lyrilusc - Ensemblue Robin
+30700  Lyrilusc - Recital Starling
+30701  Madolche Puddingcess Chocolat-a-la-Mode
+30702  Madolche Queen Tiarafraise
+30703  Madolche Queen Tiaramisu
+30704  Madolche Teacher Glassouffle
+30705  Magiclad Dragon - Vezzal the Star Eater
+30706  Majespecter Draco - Ryu
+30707  Maliss ＜P＞ White Rabbit
+30708  Maliss ＜P＞ Chessy Cat
+30709  Maliss ＜P＞ Dormouse
+30710  Maliss＜Q＞ Red Ransom
+30711  Maliss ＜Q＞ White Binder
+30712  Maliss ＜Q＞ Hearts Crypter
+30713  Maliss ＜P＞ March Hare
+30714  Mariamne Paradox, the True Dracophoenix Knight
+30715  Marincess Aqua Argonaut
+30716  Marincess Coral Triangle
+30717  Marincess Great Bubble Reef
+30718  Marincess Marbled Rock
+30719  Marincess Wonder Heart
+30720  Masked HERO Dark Law
+30721  Masquerade the Blazing Dragon
+30722  Mässig Anglurr
+30723  Mässig Anglurr
+30724  Master Peace, the True Dracoverlord
+30725  Masterflare Hyperion
+30726  Medius the Pure
+30727  Millennium-Eyes Restrict
+30728  Mysterion the Dragon Crown
+30729  Necromaid Re:D
+30730  Nekroz of Areadbhair
+30731  Nerva the Power Patron of Creation
+30732  Ni-Ni the Mirror Mikanko
+30733  Ninaruru, the Magistus Glass Goddess
+30734  Number 4: Stealth Kragen
+30735  Number 89: Diablosis the Mind Hacker
+30736  Number 99: Utopic Dragon
+30737  Number F0: Utopic Future Zexal
+30738  Number S37: Spider Shark
+30739  Number S38: Titanic Galaxy
+30740  Nurse Dragonmaid
+30741  Odd-Eyes Absolute Dragon
+30742  Odd-Eyes Arc Pendulum Dragon
+30743  Incredible Ecclesia, the Virtuous
+30744  Odd-Eyes Gravity Dragon
+30745  Odd-Eyes Meteorburst Dragon
+30746  Odd-Eyes Pendulumgraph Dragon
+30747  Odd-Eyes Raging Dragon
+30748  Odd-Eyes Rebellion Dragon
+30749  Odd-Eyes Rebellion Xyz Dragon
+30750  Odd-Eyes Revolution Dragon
+30751  Odd-Eyes Venom Dragon
+30752  Odd-Eyes Vortex Dragon
+30753  Odd-Eyes Wing Dragon
+30754  Ohime the Manifested Mikanko
+30755  Ohime the Manifested Mikanko
+30756  Orcustrion
+30757  Parlor Dragonmaid
+30758  Power Tool Mecha Dragon
+30759  Blue-Eyes Toon Dragon
+30760  Primite Dragon Nether Berzelius
+30761  Psychic Blaster Mk-II
+30762  Psychic End Punisher
+30763  Radiant Typhoon Fonix, the Great Flame
+30764  Radiant Typhoon Varuroon, the Vibrant Vortex
+30765  Raidraptor - Final Fortress Falcon
+30766  Raidraptor - Rising Rebellion Falcon
+30767  Raidraptor - Satellite Cannon Falcon
+30768  Raidraptor - Ultimate Falcon
+30769  Raviel, Lord of Phantasms - Sacred Beast of Endless Eternity
+30770  Rciela, Sinister Soul of the White Forest
+30771  Red-Eyes Darkness Metal Dragon
+30772  Red Hypernova Dragon
+30773  Red Nova Dragon
+30774  Dogmatika Fleurdelis, the Thunderbolt
+30775  Reeshaddoll Wendikurhu
+30776  Refrain the Melodious Songstress
+30777  Regenesis Lord
+30778  Rindbrumm the Striking Dragon
+30779  Ritual Beast Ulti-Reirautari
+30780  S-Force Nightchaser
+30781  S:P Little Knight
+30782  Salamangreat Burst Gryphon
+30783  Salamangreat Raging Phoenix
+30784  Scarlight Red Dragon Archfiend
+30785  Scarred Dragon Archfiend
+30786  Serene Psychic Sorceress
+30787  Shiina, Twin Tempests of Celestial Thunder
+30788  Shooting Majestic Star Dragon
+30789  Shooting Quasar Dragon
+30790  Shooting Star Dragon
+30791  Silvera, Wolf Tamer of the White Forest
+30792  Sky Striker Ace - Kagari
+30793  Sky Striker Ace - Roze
+30794  Slifer the Sky Dragon
+30795  Snake Princess of Purity
+30796  Soleil the Skysavior Angel
+30797  Sosei Ryu-Ge Mistva
+30798  Time Thief Redoer
+30799  Stardust Chronicle Spark Dragon
+30800  Stardust Sifr Divine Dragon
+30801  Stardust Spark Dragon
+30802  Stella the Clad Dragon Researcher
+30803  Stella the Clad Dragon Researcher
+30804  Stratohammer Mjolnir
+30805  Summoned Skull
+30806  Supreme King Dragon Clear Wing
+30807  Supreme King Dragon Dark Rebellion
+30808  Supreme King Dragon Starving Venom
+30809  Surge Blitzclique
+30810  Swordsoul Sinister Sovereign - Qixing Longyuan
+30811  Swordsoul Supreme Sovereign - Chengying
+30812  T.G. Blade Blaster
+30813  Teardrop the Rikka Queen
+30814  Tearlaments Kaleido-Heart
+30815  Tearlaments Kitkallos
+30816  Tearlaments Rulkallos
+30817  Tellarknight Ptolemaeus
+30818  The Crimson King
+30819  The Dark Magicians
+30820  The First Darklord
+30821  The Iris Swordsoul
+30822  The Magnificent Blazephant
+30823  The Phantom Knights of Malevolent Scythe
+30824  The Secret of Manifestation
+30825  Thunder Dragon Colossus
+30826  Thunder Dragon Titan
+30827  Timaeus the United Dragon
+30828  Timaeus the United Magical Dragon
+30829  Tour Guide From the Underworld
+30830  Tri-Brigade Arms Bucephalus II
+30831  Tri-Brigade Arms Mouser
+30832  Tri-Brigade Ferrijit the Barren Blossom
+30833  Tri-Brigade Shuraig the Ominous Omen
+30834  Trickstar Band Drumatis
+30835  Trickstar Colchica
+30836  Trickstar Noble Angel
+30837  Trisborrel Dragon
+30838  Trishula, Zero Dragon of the Ice Barrier
+30839  Tyrant Red Dragon Archfiend
+30840  Ukiyoe-P.U.N.K. Amazing Dragon
+30841  Ultimate Flagship Ursatron
+30842  Ultimate Great Insect
+30843  Unchained Abomination
+30844  Unchained Soul Rage Abominator
+30845  Ultra Assistant Achi
+30846  Gimmick Puppet Fantasix Machinix
+30847  Nekroz of Metaltron
+30848  Ultimate Flag Mech Ace Breaker
+30849  Uria, Lord of Searing Flames - Sacred Beast of Cataclysmic Fire
+30850  Ursarctic Polar Star
+30851  Uzuhime the Manifested Mikanko
+30852  Varar, Vaalmonican Concord
+30853  Vicious Astraloud
+30854  Visas Amritara
+30855  Vision HERO Trinity
+30856  White Knight of Dogmatika
+30857  Witchcrafter Madame Rilliona
+30858  Wollow, Founder of the Drudge Dragons
+30859  Wynn the Wind Charmer
+30860  Wynn the Wind Spiritualist
+30861  Xtra HERO Cross Crusader
+30862  Xtra HERO Dread Decimator
+30863  Xtra HERO Infernal Devicer
+30864  Xtra HERO Wonder Driver
+30865  Zenna-no-Tsuinagihime
+30866  ZS - Utopic Sage
+30867  Centur-Ion Legatia
+30868  Blazing Cartesia, the Virtuous
+30869  Blazing Cartesia, the Virtuous
+30870  Ghost Ogre & Snow Rabbit
+3600  Frozen Fitzgerald
+3601  Dark Diviner
+3602  Hundred Eyes Dragon
+3603  Underground Arachnid
+3604  Zeman the Ape King
+3648  Dark Flattop
+3649  Moon Dragon Quilla
+30871  Call of the Haunted
+30872  Call of the Haunted
+30873  Clad Dragon Tome - Chapter on Curse Breaking
+30874  Diabellstar the Black Witch
+30875  Diabellstar the Black Witch
+30876  Diabellstar the Black Witch
+30877  Diabellstar the Black Witch
+30878  Maliss＜Q＞ Red Ransom
+30879  Maliss ＜Q＞ Hearts Crypter
+30880  Evil★Twin Ki-sikil
+30881  Evil★Twin Ki-sikil
+30882  Evil★Twin Lil-la
+30883  Evil★Twin Lil-la
+30884  Evil★Twins Ki-sikil & Lil-la
+30885  Kewl Tune Rotary
+30886  Kozmo Farmgirl
+30887  Hecahands Jauzah
+30888  Gorgon of Zilofthonia
+30889  Lacrima the Crimson Tears
+30890  Fiendsmith Engraver
 29896	Wynn the Wind Charmer 6338
 29897	Winged Kuriboh 6314
 29898	The Winged Dragon of Ra 5000 new
