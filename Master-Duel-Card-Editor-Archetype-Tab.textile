@@ -1,8 +1,0 @@
-The Archetype tab is a bit more complicated than the first two tabs.
-
-
-<img width="718" height="373" alt="Screenshot 2026-05-18 190257" src="https://github.com/user-attachments/assets/2c405a3d-a623-4ce2-95e1-95a2b4d8f26e" />
-
-Basically you will have a list on the left, then the right has the cards in each archetype. The numbers must be in order or the archetype breaks. Adding custom archetypes is not possible at the moment, also putting cards into Archetypes they don't belong in can help some cards work on them such as searching cards, but it depends on the card. Also the UI should update automatically, you only need to put the card ID into the archetype, not the name and it should auto-adjust when you get to the next archetype and update. The filters allow you to Filter by either card name or card ID.
-
-Note, because the card effects in the duel.dll are what determines which archetype a card points to, just throwing cards randomly into new archetypes won't actually change their effect. If you put a HERO search card into an Archfiend archetype for instance, it won't start searching Archfiends but still links back to the HERO archetype.
