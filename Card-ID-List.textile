@@ -1,4 +1,4 @@
-As of August 10, 2026
+As of September 4th, 2026
 
 Card ID	Name
 3001	UNKNOWN
@@ -20,6 +20,11 @@ Card ID	Name
 3114	冥府よりの使者
 3115	ダーク・アームド・ドラゴン・バニッシャー
 3116	氷結界の龍胤　エクハジャール
+3117	Zenet Revelator Nefertari
+3118	Zenet-Nakhte Sphinx
+3119	Cielo, the Night Sky of Raise Moon - No More Bets!
+3120	Squeeze, the Full Moon of Raise Moon - JACKPOT!
+3121	Trirealm Rift Darkness
 3168	Archfiend Emperor
 3169	Ecclesia and the Dark Dragon
 3170	The Dragon that Devours the Dogma
@@ -81,6 +86,7 @@ Card ID	Name
 3892	Ghost Belle & Haunted Mansion
 3894	El Shaddoll Construct
 3895	El Shaddoll Winda
+3898	Cyber Dragon Infinity
 3899	Sky Striker Ace - Kagari
 3900	Insect Monster Token
 3901	Kuriboh Token
@@ -519,6 +525,7 @@ Card ID	Name
 4341	Yami
 4342	Dark Hole
 4343	Raigeki
+4344	Mooyan Curry
 4345	Red Medicine
 4346	Goblin's Secret Remedy
 4347	Soul of the Pure
@@ -529,6 +536,7 @@ Card ID	Name
 4352	Ookazi
 4353	Tremendous Fire
 4354	Swords of Revealing Light
+4355	Spellbinding Circle
 4356	Dark-Piercing Light
 4357	Yaranzo
 4358	Kanan the Swordmistress
@@ -1007,6 +1015,7 @@ Card ID	Name
 4864	Horn of Heaven
 4865	Just Desserts
 4866	Royal Decree
+4867	Polymerization
 4868	Last Day of Witch
 4869	Exile of the Wicked
 4870	Magical Thorn
@@ -1259,6 +1268,7 @@ Card ID	Name
 5161	Yellow Luster Shield
 5162	Creature Swap
 5164	Spring of Rebirth
+5165	Dark Magician
 5166	Thousand Knives
 5168	Mystic Box
 5170	Ground Collapse
@@ -1338,10 +1348,12 @@ Card ID	Name
 5272	Spirit Message "N"
 5273	Spirit Message "A"
 5274	Spirit Message "L"
+5275	Bait Doll
 5276	Fusion Gate
 5277	Ekibyo Drakmord
 5278	Miracle Dig
 5279	Dragonic Attack
+5280	Spirit Elimination
 5281	Vengeful Bog Spirit
 5284	Amazoness Swords Woman
 5285	Makyura the Destructor
@@ -1443,6 +1455,7 @@ Card ID	Name
 5389	Smoke Grenade of the Thief
 5390	Spiritual Energy Settle Machine
 5391	Second Coin Toss
+5392	Convulsion of Nature
 5393	The Secret of the Bandit
 5394	After the Struggle
 5395	Magic Reflector
@@ -1524,6 +1537,7 @@ Card ID	Name
 5491	Gil Garth
 5492	Coffin Seller
 5493	Malevolent Catastrophe
+5494	Question
 5496	Lava Golem
 5497	Relieve Monster
 5498	Machine Duplication
@@ -1646,6 +1660,7 @@ Card ID	Name
 5626	YZ-Tank Dragon
 5627	Final Attack Orders
 5628	Dark Paladin
+5629	Double Spell
 5630	Spell Absorption
 5631	Diffusion Wave-Motion
 5632	Fiend's Sanctuary
@@ -2223,6 +2238,7 @@ Card ID	Name
 6273	Re-Fusion
 6274	The Big March of Animals
 6275	Cross Counter
+6276	Pole Position
 6277	Penalty Game!
 6278	Threatening Roar
 6279	Phoenix Wing Wind Blast
@@ -2526,6 +2542,8 @@ Card ID	Name
 6624	Option Hunter
 6625	Goblin Out of the Frying Pan
 6626	Malfunction
+6627	Learning Elf
+6629	Mirror Barrier
 6636	The Flute of Summoning Kuriboh
 6639	Elemental HERO Electrum
 6640	Exxod, Master of The Guard
@@ -2537,6 +2555,7 @@ Card ID	Name
 6646	Helios - The Primordial Sun
 6647	Helios Duo Megistus
 6648	Helios Trice Megistus
+6649	Armament Reincarnation
 6653	Elemental HERO Neos
 6654	Dandylion
 6655	Elemental HERO Phoenix Enforcer
@@ -2598,6 +2617,7 @@ Card ID	Name
 6711	Synthetic Seraphim
 6712	Forced Back
 6713	Puppet Pawn
+6715	Battlefield Tragedy
 6716	Promotion
 6717	Puppet Queen
 6719	Puppet Rook
@@ -2829,6 +2849,7 @@ Card ID	Name
 6986	Radiant Spirit
 6987	Alien Psychic
 6988	Elemental HERO Glow Neos
+6989	Elemental HERO Air Neos
 6990	Elemental HERO Grand Neos
 6991	Lycanthrope
 6992	Cú Chulainn the Awakened
@@ -3288,6 +3309,7 @@ Card ID	Name
 7508	The Melody of Awakening Dragon
 7510	Viper's Grudge
 7511	Urubonus, the Avatar of Malice
+7513	Poisonous Viper
 7514	Gaap the Divine Soldier
 7516	Caius the Shadow Monarch
 7517	Dimensional Alchemist
@@ -3977,6 +3999,7 @@ Card ID	Name
 8264	Ojama Red
 8265	Ojama Blue
 8266	Ojama Country
+8267	Shiba-Warrior Taro
 8268	Supersonic Skull Flame
 8269	Skull Flame
 8270	Burning Skull Head
@@ -7245,6 +7268,7 @@ Card ID	Name
 11735	Oracle of Zefra
 11736	Void Vanishment
 11737	Galaxy Cyclone
+11738	Harmonic Oscillation
 11739	Pendulum Rising
 11740	Unexpected Dai
 11741	Performapal Pinch Helper
@@ -9817,6 +9841,12 @@ Card ID	Name
 14362	Apple of Enlightenment
 14363	All-Eyes Phantom Dragon
 14364	Smile Potion
+14365	Blue-Eyes Alternative Ultimate Dragon
+14366	Magician of Black Chaos MAX
+14367	Exodia, the Legendary Defender
+14368	Palladium Oracle Mana
+14369	Red-Eyes Alternative Black Dragon
+14370	Neo Kaiser Glider
 14371	Malefic Divide
 14372	Malefic Selector
 14373	Malefic Tune
@@ -12194,6 +12224,7 @@ Card ID	Name
 18039	Guoglim, Spear of the Ghoti
 18040	Ghoti Cosmos
 18041	Ghoti Fury
+18145	Anotherverse Dragon
 18146	Photon Emperor
 18147	Galaxy Summoner
 18148	Galactikuriboh
@@ -13011,6 +13042,7 @@ Card ID	Name
 19937	Life Hack
 19938	Bunch of Beast Bodies
 19943	Tuning
+19945	Limiter Removal
 20029	Spell Card "Monster Reborn"
 20036	Archfiend's Advent
 20037	Phantom of Yubel
@@ -13280,6 +13312,7 @@ Card ID	Name
 20554	Vaalmonica Ereditare
 20555	Dominus Impulse
 20556	Summer Schoolwork Successful!
+20557	Ultimate Dragon of Pride and Soul
 20566	Support Token
 20567	Fallen of Albaz
 20568	Incredible Ecclesia, the Virtuous
@@ -13422,6 +13455,7 @@ Card ID	Name
 20815	Six Strike - Sextuple Barrage
 20816	Fiendsmith Kyrie
 20817	Crystron Cluster
+20818	Paladins of Bonds and Unity
 20819	Delta Token
 20835	Dragolithia Kunzite
 20901	Lunar Rabbit Omajinai
@@ -13523,6 +13557,7 @@ Card ID	Name
 21167	NT8000 - SIRIUS
 21168	Wicked Serpent Night Dragon
 21169	Crimson Firewing Pegasus
+21170	Brain Controller
 21171	Bomber Place
 21172	Azamina
 21173	Fallen Angel of the Golden Land
@@ -13570,8 +13605,10 @@ Card ID	Name
 21215	Songs of the Dominators
 21216	Dragon's Mind
 21217	Abduction
+21218	Dragon Master Lords
 21219	Unknown
 21220	Endymion, the Crescent Magistus
+21224	Effect Veiler
 21226	Accesscode Talker
 21227	Sky Striker Ace - Raye
 21228	Sky Striker Ace - Hayate
@@ -13579,6 +13616,7 @@ Card ID	Name
 21231	Diabellstar the Black Witch
 21233	Called by the Grave
 21234	Pot of Extravagance
+21235	Lightning Storm
 21238	Festiballoon
 21239	Sloppy Stasher Squirrel
 21240	Bazoo the Soul-Devourer
@@ -13733,6 +13771,7 @@ Card ID	Name
 21615	Sanaki the Mikanko Devotee
 21616	Uzuhime the Manifested Mikanko
 21617	Mikanko Shinbu - Noble Twins
+21618	Anotherverse Stratios
 21620	Sandwich Day
 21621	Elemental HERO Thunder Giant - Voltic Thunder
 21622	Drill Armed Dragon
@@ -13897,6 +13936,9 @@ Card ID	Name
 21963	Kewl Tune Playlist
 21965	Rescue Rabbit
 21966	Arequus the Shining Mars Saint
+22063	Disguise, the Copycat Hero
+22064	Cursed Copycat Noble Arms
+22065	Chanbar, the Flashy Sportsknight
 22066	Faisan, Hunting Scout of the Deep Forest
 22067	Chevreuil, Hunting Scout of the Deep Forest
 22068	Hunting Horn
@@ -13982,6 +14024,7 @@ Card ID	Name
 22168	Exosister Betrayal
 22169	Forbidden Crown
 22170	Nightmare Hands
+22171	Riot's Reason
 22172	Borrel Reboot
 22173	Elfnotes: Rhapsodia of Madness
 22174	Elfnotes: Aristeia of Trust
@@ -13990,7 +14033,12 @@ Card ID	Name
 22177	Furtive Techniques Fur Hire, Fur All Your Ultimate Moves
 22178	Assist★Yummy!
 22179	Forbidden Ritual Art
+22180	Arsenal Audit
+22181	Tip of the Tinying Tongue
+22182	Shichi-Go-San
 22183	Darklord Token
+22184	Treasure Panther
+22185	Draluvice the Diabolic Dragon Fortress
 22186	Dogmatika Ecclesia, the Virtuous
 22187	Dogmatika Fleurdelis, the Knighted
 22188	Fusion Deployment
@@ -14019,18 +14067,27 @@ Card ID	Name
 22302	Stardust Dragon/Assault Mode
 22310	Junk Meister
 22311	Over Tuning
+22312	Champion's Pulse
+22313	Gagaga Illusion
+22314	Gagaga Escape
+22315	Endless Bond
 22316	Thorns of Violet Poison
 22317	Penetration Fusion
 22318	Surprise Fusion
+22319	Sky Striker Mecha - Adil Saber
 22320	Genni, the Maid of Endymion
 22321	Empire of Endymion
 22322	Arrow of Regulus
 22323	Surprise Token
+22327	Mechanical Mechanic
+22328	Jade Dragon Mech
+22329	Mischief of the Wolves
 22330	Mercurium the Living Quicksilver
 22331	Vodnika the Fountain Spirit
 22332	Rain of Frogs
 22333	Flux Ochsenfeld
 22334	Shipping Archfiend
+22335	Storm-Bane Dragon Destorbim
 22336	GMX Researcher Selande
 22337	GMX Chairman Kimridge
 22338	GMX Associate Noma
@@ -14048,54 +14105,91 @@ Card ID	Name
 22351	Ectoplasmic Fortification
 22352	Vortex of Time
 22353	Deadly Zombie Breath
+22354	Spellbook of the Grand Circle
+22355	Charmers of the Grand Circle
 22356	The Three Champions of Swordsoul
 22498	Regulus, the Prince of Endymion
 22499	Verre, the Maid of Endymion
+22510	Darkness Resonator
+22511	Power Vice Dragon
+22512	Fiend Piece Golem
+22513	Red Nova Dragon/Assault Mode
 22514	Assault Sonic Warrior
 22515	Heavy Armored Knight Babeldecker
 22516	Night Train Blue Traveler
 22517	Predaplant Lilizard
 22518	Predaplant Longinephila
+22519	Vidolium the Unstable Power Patron of Unity
+22520	Nervedo the Shadebeast Power Patron
+22521	Jupredo the Shademachine Power Patron
+22522	Junoldo the Shadespirit Power Patron
 22523	Elfnote Regina
+22524	Clown Crew Biancaviso
 22525	Fairy Tail - Matchgiru
+22526	Spiritual Art Familiars
 22527	Mimighoul Flower
 22528	Hecahands Mankibuel
 22529	Trito Enneacraft - "exapatisIA"
 22530	Enneacraft - Atil.SPIA
 22531	Kewl Tune Rotary
+22532	Fleeting Phantom Mask Master
 22533	Fydraulis Harmonia
 22534	Diabrocken the Ominous Specter
 22535	Convex Knight
 22536	Princess Dracaena, the Thirsting Tree
 22537	WAKE CUP! Kuro
+22538	Clown Crew Flair
 22539	Archfiend Matriarch
 22540	Starving Venom Wing Dragon
+22541	Clown Crew Diabolo
 22542	Weaver of Fairy Tails
 22543	Teller of Fairy Tails
 22544	Hecahands Dandalos
+22545	The Crimson King
+22546	Crimson Blade Dragon
+22547	Red Hypernova Dragon
 22548	Predaplant Bal Teah
+22549	Clown Crew Meteor
 22550	Kewl Tune Crackle
 22551	Kewl Tune B2B
 22552	Superdreadnought Rail Cannon Gustav Rocket
 22553	Superdreadnought Rail Cannon Flying Launcher
+22554	DoomZ XIII Over - Graflareio
+22555	Clown Crew Fiends
 22556	Fairy Tail - Wiccat
+22557	Dark Ceruvim Irisfil
 22558	Breachborrel Dragon
+22559	Charmer Quartet in Bloom
 22560	Rahamu, Envoy of the Sacred Tome
+22561	Crimson Call
 22562	Junk Signal
 22563	Exceptional Schedule
 22564	Predaprimitive
+22565	Prohibited Power Patron Portal - Terminus
+22566	Plundered Power Patron Plane - Vidolia
+22567	DoomZ Command "A.D.R.A.S.T.E.I.A."
+22568	Clown Crew Rehearsal
+22569	Clown Crew Matinee Operatics
+22570	Clown Crew Malabarisme
 22571	Once Upon a Fairy Tail
 22572	Fairy Tail Ball
 22573	Tails of the Fairy Tails
 22574	Enneacraft Reset
+22575	Possessed Destiny
 22576	Archfiend's Usurpation
 22577	H.E.R.O. Flash!
 22578	Super Duper Polymerization
+22579	Fifty Fifty?
+22580	King's Resonance
 22581	Artmage Impasto -Recapture-
+22582	Clown Crew Soiree Operations
+22583	Clown Crew New Face
 22584	Hecahands Bait
 22585	Northern Crossfire
 22586	Dominus Spark
+22587	Summon Shock
 22588	Solemn Accusation
+22589	Solving for Pendulum
 22590	Diagram Token
 22591	Prince of Fairies
 22593	Miracle Ejector
@@ -14105,17 +14199,27 @@ Card ID	Name
 22694	Favorite HERO Flame Wingman
 22695	Winged Kuriboh Sabatiel LV10
 22715	W:P Fancy Ball
+22719	Cyber End Dragon, the Final Strike Dragon
+22720	Cyber Dragon, the Luminous Mech Dragon
+22721	Future Fusion Nova
+22722	Crimson Dragon Quetzalcoatl
+22723	Red Nova Dragon - Burning Soul
+22724	Red Dragon Archfiend's Chains
 22728	Starving Venom Fusion Dragon, Four Heavenly Dragons
 22729	Clear Wing Synchro Dragon, Four Heavenly Dragons
 22746	I:P Masquerena
 22747	S:P Little Knight
 22771	Favorite HERO Shining Flare Wingman
+22789	Cyber End Dragon, the Final Strike Dragon
 22805	Wake Up Your Elemental HERO
 22811	Mirrorjade the Iceblade Dragon
 22812	Super Polymerization
+22815	Chimeratech Megafleet Dragon
 22823	Dominus Impulse
+22920	Clown Crew Cappello
 22922	Predaplant Daredevil
 22924	Fata Dragna
+22926	VIP Whale
 22927	Genia of the Ring
 22930	Officiating Reverie
 22931	Officiator of Doom Samuel
@@ -14126,7 +14230,96 @@ Card ID	Name
 22936	GMX 55th Experiment Report
 22937	GMX Lab #5
 22938	Anti-GMX Final Experiment
+22950	Black Chaos
+22951	Skull Archfiend of Chaos
+22952	Celtic Mystic
+22953	Griffoh
+22954	Inferno of the Sacred Beasts - Uria, Lord of Searing Flames
+22955	Calamity of the Sacred Beasts - Hamon, Lord of Striking Thunder
+22956	Infinity of the Sacred Beasts - Raviel, Lord of Phantasms
+22957	Summoner of the Sacred Beasts
+22958	Martyr of the Sacred Beasts
+22959	Whisker Blitzclique
+22960	Surge Blitzclique
+22961	Crackle Blitzclique
+22962	Grain Blitzclique
+22963	Emi Blitzclique
+22964	Aleister the Reminiscent
+22965	Aiwass, Divine Spirit of the Law
+22966	Virakam, the Divine Spirit of Artifice
+22967	The Phantom Knights of Decayed Cloak
+22968	The Phantom Knights of Doomed Soleret
+22969	S-Force Signify
+22970	Melffy Rabbys
+22971	Phara the Primordial Goddess
+22972	Astrazma Urania
+22973	Sorcerer of the Swamp
+22974	Twilight Specter Rayrage
+22975	Gray Layer
+22976	Magician of Dark Chaos - Black Chaos
+22977	Black Luster Soldier - Soldier of Light and Darkness
+22978	The Chaotic Phantasmal Sacred Beasts
+22979	Invoked Sorath
+22980	Invoked Baybarron
+22981	Invoked Oceanus
+22982	Hyperinvoked Aeon
+22983	Melffys' Joyful Surprise
+22984	Elfnote June Pride
+22985	Glitch Clutch Nullgainer
+22986	The Phantom Knights of Malevolent Scythe
+22987	Melffy Godmommy
+22988	Purification Power Patron
+22989	S-Force Nightcatcher
+22990	S-Force Mystify
+22991	Clown Crew Dristy
+22992	Zenna's Deceiving Doll Maidens
+22993	Light and Darkness Ritual
+22994	Chaos Mystic Box
+22995	Chaos Magical Hats
+22996	Sacred Beasts Released
+22997	Fallen Paradise of the Sacred Beasts
+22998	Sacred Beasts Thunderclap
+22999	Hideout in the Sky, Coulomb
+23000	Blitzclique - Breakaway
+23001	Blitzclique - Steppleader
+23002	Invocation - "Sword"
+23003	Sacred Spirit Sword Aiwass
+23004	Prohibitive Power Patron Purview - Vilaea
+23005	Theorealize Past Lull
+23006	The Phantom Knights' Rank-Up-Magic Requiem
+23007	S-Force Origin
+23008	Melffy Footsteps
+23009	Spiritual Power Recovery Potion
+23010	Pot of Sloth
+23011	Ragged Records of Rites
+23012	Superconductive Plasma Blast
 23013	Summer
+23014	Mind Shuffle
+23015	Sacred Beasts Combined Assault
+23016	Abyss of the Sacred Beasts
+23017	Blitzclique Return Stroke
+23018	Blitzclique Alternator
+23019	Gamma Summon
+23020	Power Patron Shade of the Final Hour
+23021	Elfnotes: Quatrain of Succession
+23022	The Phantom Knights of Umbrage Veil
+23023	S-Force World Sorting
+23024	Melffy Playtime Surprise
+23025	Clown Crew Finale
+23026	Foolish Trap Hole
+23027	Lane Restriction
+23028	Annihilate Retroglight
+23029	Garden of Talistones
+23487	Dark Magician
+23488	Dark Magician Girl
+23489	Blue-Eyes Ultimate Dragon
+23490	Polymerization
+23491	Monster Reborn
+23492	Dracotail Faimena
+23493	Yummy★Snatchy
+23494	Vanquish Soul Caesar Valius
+23495	K9-17 "Ripper"
+23496	Ame no Murakumo no Mitsurugi
 30019	Number 107: Galaxy-Eyes Tachyon Dragon
 30054	Dogmatika Fleurdelis, the Thunderbolt
 30056	Enneacraft - Atori.MAR
