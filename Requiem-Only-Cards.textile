@@ -1,7 +1,47 @@
+As of Requiem 1.9 (9-24-2026)
+Typically cards before 3400 are alternate arts or custom arts and cards after 30000 are overframes with a couple of alternates there too. Official ID's are from 3400-24000 or so.
+
+
 3165  Borrelshroud Dragon
 3166  Conduction Warrior Plasma Magnum
 3167  Elfnote Lucina
 3176  Dragunity Lord - Georgius
+3243  Valkyrie Zweite
+3244  Valkyrie Vierte
+3245  Valkyrie Sigrun
+3246  Valkyrie Sechste
+3247  Valkyrie Funfte
+3248  Valkyrie Erste
+3249  Valkyrie Erda
+3250  Valkyrie Chariot
+3251  Valkyrie Dritte
+3252  Valkyrie Brunhilde
+3253  Light Bringer Lucifer
+3254  Etoile Cyber
+3255  Cyber Prima
+3256  White Night Queen
+3257  White Night Queen
+3258  Witchcrafter Madame Rilliona
+3259  Ultimate Dragon of Pride and Soul
+3260  Nightwinged Cleric
+3261  Paladins of Bonds and Unity
+3262  Magicians of Bonds and Unity
+3263  Magician of Dark Chaos - Black Chaos
+3264  Lev Shaddoll Fusion
+3265  Invocation - "Chalice"
+3266  Granguignol the Dusk Dragon
+3267  Favorite HERO Shining Flare Wingman
+3268  Favorite HERO Flame Wingman
+3269  Exosister Karmael
+3270  Fallen Angel in Darkness
+3271  Dragon of Pride and Soul
+3272  Dragon Master Lords
+3273  Dominus Spark
+3274  Black Luster Soldier - Soldier of Light and Darkness
+3275  Black Chaos
+3276  Aleister the Reminiscent
+3277  Akasuna the Battle Ashtra
+3278  Adamancipator Conductor
 3279  Vanquish Soul Razen
 3280  Trishula, Dragon of the Ice Barrier
 3281  Tri-Brigade Kitt
@@ -440,9 +480,17 @@
 3889  Ghost Ogre & Snow Rabbit
 3896  Tour Guide From the Underworld
 3897  Dark Magician Girl the Dragon Knight
+4661  Cursebreaker
+4665  Winged Trumpeter
 4671  Curse of Millennium Shield
+4672  Yamadron Ritual
 4673  Gate Guardian Ritual
 4681  Ultimate Dragon
+4684  Revival of Sennen Genjin
+4686  Curse of Tri-Horned Dragon
+4689  Bear Trap
+4690  Invisible Wire
+4697  Revived Serpent Night Dragon
 4699  Contract of Mask
 4701  Puppet Ritual
 4704  Cosmo Queen's Prayer
@@ -450,10 +498,38 @@
 4726  Mask of Shine & Dark
 4730  Space Megatron
 4765  Doll of Demise
+4779  Ooashi
+4781  Mutant Crab
 4782  Gate Sword
 4783  Steel Fan Fighter
 4784  Leopard Girl
+4793  Serpent Night Dragon
+4796  Yamadron
+4797  Tri-Horned Dragon
+4801  Sengenjin
+4807  Ice Queen Maiden
+4824  Backup Gardna
+4825  Beckon to Darkness
+4827  Butcher Dore
+4829  Magical Neutralizing Force Field
+4833  Orichalcos Kyutora
+4959  Orichalcos Malevolence
+4994  Mechanical Ninja - Raikoh
+4995  Lightning Wallaby
+4996  Iron Face
+4997  Rifleman of Landstar
+5013  Boomerang Boy
+5014  Tears of the Mermaid
 5039  Carat Idol
+5047  Legend Nymph
+5049  Burning Phoenix
+5050  Emperor of Flames
+5052  Owl Hermit of the Black Forest
+5054  Southern Ocean Diabolos
+5055  Rough Missile Launcher
+5056  Dragon Pirate Soldier
+5057  Captain Leo
+5058  Spectre
 5064  Ruklamba the Spirit King
 5068  Aqua Serpent
 5070  Soldier Ari
@@ -461,7 +537,14 @@
 5074  Aeris
 5075  Last Tusk Mammoth
 5076  Command Angel
+5077  Rose Shaman
+5078  Rose Paladin
 5080  Talons of Shurilane
+5081  Umbrella Chimera
+5082  RootWood
+5084  Angler Fat Fish
+5085  Long Nose Mammoth
+5087  Red Main Blutches
 5155  Blue-eyes Ultimate Dragon
 5156  Cosmo Queen
 5157  Millennium Shield
@@ -487,19 +570,33 @@
 5189  Philosopher's Stone - Sabatier
 5190  Ayer's Rock Sunrise
 5297  Card of Last Will
+5458  White Knight Gardna
+5459  White Knight Lancer
+5460  White Knight Swordsman
 5868  Victory Dragon
 5925  Ulevo
 5929  Meteo the Matchless
+6157  Bounce Spell
+6306  Caterpillar Tank
+6369  Para Mutant
 6459  Tyler the Great Warrior
 6533  King of Destruction - Xexex
 6534  Queen of Fate - Eternia
+6559  Kaien the Emissary of Darkness
 6631  Thoroughbred Elf
 6634  Assault Lion
 6652  Power Connection
 6829  White Knight Lord
 6958  Testament of the Arcane Lords
 6959  Armament of the Lethal Lords
+7032  Pierce Musketeer
 7055  Shuttleroid
+7061  Material Bat
+7062  Material Lion
+7063  Material Scorpion
+7097  Material Armadillo
+7355  Tusk Dragon
+7356  Dragon-Mail Knight
 7374  Chimaera, the Master of Beasts
 7375  Emperor of Lightning
 7496  Frost Tiger
@@ -507,11 +604,21 @@
 7992  Tyr, the Vanquishing Warlord
 7993  Lorelei, the Symphonic Arsenal
 8123  Wyvern Token
+8531  Tiny Angel
 8610  Aggiba, the Malevolent Sh'nn S'yo
 8611  Skuna, the Leonine Rakan
 8767  Long-Tailed Black Horse
+8769  White Papillon
+8774  Screwturn the Apprentice Warrior
+8887  Butterfly Fairy
+8926  Alli-Soldier
+9056  Masked Hero Inferno
+9058  Masked Hero Bassols
+9221  Jackie Jumper
 9247  Stardust Divinity
 9248  Grizzly, the Red Star Beast
+9259  Masked Hero Gust
+9428  Lady Beetle
 9850  King Landia the Goldfang
 9851  Queen Nereia the Silvercrown
 10112  Holactie the Creator of Light
@@ -624,6 +731,15 @@
 15351  Red-Eyes Black Dragon
 15352  Black Dragon's Chick
 15353  Inferno Fire Blast
+15354  Cosmo Clean
+15355  Washing Arlownay
+15356  Wipe of the Spritzical Elf
+15357  Demi-glace Dark Witch
+15358  Gourmet Maid
+15359  Miso Omotics
+15360  Elegant Eats
+15361  Spirit of the Soup
+15362  Cut with Water
 15404  Righteous Dragon
 15410  Dark Magician
 15411  Sportsdragon Keeper
@@ -839,6 +955,9 @@
 16043  Cosmic String Noodryad
 16044  Sevens Road Magician
 16045  Multistrike Dragon Dragias
+16051  Mystic Broom Power
+16052  The Agent of Sanitation - Venus
+16053  Vacuum Fairy Lily
 16111  Celtic Guardian
 16112  Cyber Falcon
 16113  Necromaid Nana
@@ -964,7 +1083,7 @@
 16340  Night Vision the Phantom Pigeon
 16341  Siesta Torero
 16342  Maginical Miracle
-16343  Coiled Dragon of Fertility
+16343  Coil Dragon of the Fertile Land
 16344  Kheiron the Star Knight
 16345  JAM:P Up!
 16346  JAM:P Start!
@@ -1045,7 +1164,7 @@
 16612  Angel Judge
 16613  Rolled Sticky Save
 16614  Rolled Hot Arrow
-16615  Startup Goblin
+16615  Upgrade Goblin
 16616  Heavenly Revelation
 16617  Turnback Shot
 16618  Hammer Crush
@@ -2041,15 +2160,15 @@
 18754  Supreme Railartillery Magnum Overlord [L]
 18755  Supreme Railartillery Magnum Overlord
 18756  Supreme Railartillery Magnum Overlord [R]
-18757  Abyssal Dragon Lord Abyss Poseidra [L]
-18758  Abyssal Dragon Lord Abyss Poseidra
-18759  Abyssal Dragon Lord Abyss Poseidra [R]
-18760  Abyssal Sea Dragon Abyss Kraken [L]
-18761  Abyssal Sea Dragon Abyss Kraken
-18762  Abyssal Sea Dragon Abyss Kraken [R]
-18763  Shinesteel Ultra Dragon Devastar Okeabyss [L]
-18764  Shinesteel Ultra Dragon Devastar Okeabyss
-18765  Shinesteel Ultra Dragon Devastar Okeabyss [R]
+18757  Abyss Poseidra, the Abyssal Dragon Deity [L]
+18758  Abyss Poseidra, the Abyssal Dragon Deity
+18759  Abyss Poseidra, the Abyssal Dragon Deity [R]
+18760  Abyss Kraken, the Abyssal Sea Serpent [L]
+18761  Abyss Kraken, the Abyssal Sea Serpent
+18762  Abyss Kraken, the Abyssal Sea Serpent [R]
+18763  Devaster Oceabyss, the Radiant Steel Overdragon [L]"
+18764  Devaster Oceabyss, the Radiant Steel Overdragon
+18765  Devaster Oceabyss, the Radiant Steel Overdragon [R]
 18766  Supreme Dog Ropero
 18767  Super Electromagnetic Maximum
 18768  B.B.B. - Beast Brave Brandish
@@ -2057,16 +2176,16 @@
 18770  Abysslayer Makara
 18771  Abysslayer Cetus
 18772  Abysslayer Vodyanoy
-18773  Legacyrex Legarex
-18774  Darkglow Angler
-18775  Groundmaster Bathynomus
+18773  Legacy Rex Legarex
+18774  Dark Glow Angler
+18775  Grandmaster Bathynomus
 18776  Manifestriction Dragon Maxseal
 18777  Mollusk Dragon Oumugailus
 18778  Ascending Weather Eel
 18779  Deep Sea Dragon Bat Eel
 18780  Abyss Flash
-18781  Abyss Gash
-18782  Wrath of Abyss
+18781  Abyss Gush
+18782  The Wrath of Abyss
 18783  Abysskite Ultimail
 18784  Abysskite Prevent Wall
 18785  Abysskite Protection
@@ -2083,15 +2202,15 @@
 18878  Supreme Skystream Magnum Overlord [L]
 18879  Supreme Skystream Magnum Overlord
 18880  Supreme Skystream Magnum Overlord [R]
-18881  Abyssal Dragon Lord Abyss Poseidra [L]
-18882  Abyssal Dragon Lord Abyss Poseidra
-18883  Abyssal Dragon Lord Abyss Poseidra [R]
-18884  Abyssal Sea Dragon Abyss Kraken [L]
-18885  Abyssal Sea Dragon Abyss Kraken
-18886  Abyssal Sea Dragon Abyss Kraken [R]
-18887  Shinesteel Ultra Dragon Devastar Okeabyss [L]
-18888  Shinesteel Ultra Dragon Devastar Okeabyss
-18889  Shinesteel Ultra Dragon Devastar Okeabyss [R]
+18881  Abyss Poseidra, the Abyssal Dragon Deity [L]
+18882  Abyss Poseidra, the Abyssal Dragon Deity
+18883  Abyss Poseidra, the Abyssal Dragon Deity [R]
+18884  Abyss Kraken, the Abyssal Sea Serpent [L]
+18885  Abyss Kraken, the Abyssal Sea Serpent
+18886  Abyss Kraken, the Abyssal Sea Serpent [R]
+18887  Devaster Oceabyss, the Radiant Steel Overdragon [L]
+18888  Devaster Oceabyss, the Radiant Steel Overdragon
+18889  Devaster Oceabyss, the Radiant Steel Overdragon [R]
 18890  Steel Mech Lord Mirror Innovator
 18891  Levia-Dragon - Daedalus
 18892  Deepsea Hunter
@@ -2132,7 +2251,7 @@
 18950  Cyber Processor
 18951  Star Replacer
 18952  Don A. Corn of the Verdant Vast
-18953  Braid Blade Reader
+18953  Braid Reader
 18954  Skyporter Max
 18955  Devil Foolish
 18956  Splame
@@ -3579,6 +3698,7 @@
 22041  Guardian Eatos
 22042  Hungry Burger
 22043  Abad the Negahell Emperor
+22044  OuTerverSe
 22045  Handy Lady
 22046  Handy Girl
 22047  Marvalus the Skilled
@@ -3859,7 +3979,7 @@
 22714  Master Spirit Tech Force - Pendulum Ruler
 22716  Blue-Eyes White Dragon, the White Phantom Beast
 22717  Deep-Eyes White Dragon, the Blue Abyss
-22718  The Flute of Guiding Dragon
+22718  The Guiding Flute of Summoning Dragons
 22725  Neo Galaxy-Eyes Photon Dragon - Photon Howling
 22726  Galaxy-Eyes Photon Change Dragon
 22727  Galaxy Defense Robot Orbital 7
@@ -3874,8 +3994,8 @@
 22738  Dark Tuner Nightmare Hand
 22739  Gatling Ogre
 22740  Infernity Doom Slinger
-22741  Chaos End Ruler - Ruler of the Beginning and the End
-22742  Hyper-Rank-Up-Magic Ultimate Force
+22741  Chaos End Ruler - Master of the Beginning and End
+22742  Hyper Rank-Up-Magic Ultimate Force
 22743  Perfectron Hydradrive Dragon
 22744  Homunculus Token
 22745  Dark Creator Token
@@ -3898,12 +4018,12 @@
 22785  Cyberse Contract Witch
 22786  Blue-Eyes White Dragon, the White Phantom Beast
 22787  Deep-Eyes White Dragon, the Blue Abyss
-22788  The Flute of Guiding Dragon
-22790  Revolution Cyber Dragon
+22788  The Guiding Flute of Summoning Dragons
+22790  Cyber Dragon, the Luminous Mech Dragon
 22791  Future Fusion Nova
-22792  Crimson Dragon Quetzacoatl
+22792  Crimson Dragon Quetzalcoatl
 22793  Red Nova Dragon - Burning Soul
-22794  Red Dragon Archfiend's Chain
+22794  Red Dragon Archfiend's Chains
 22795  Neo Galaxy-Eyes Photon Dragon - Photon Howling
 22796  Galaxy-Eyes Photon Change Dragon
 22797  Galaxy Defense Robot Orbital 7
@@ -4305,6 +4425,8 @@
 23414  Moonlight at Dawn
 23415  Silver Belfry Battery Bastion
 23416  Witchcrafter Seed
+23417  Moonlight at Dawn
+23418  Silver Belfry Battery Bastion
 23419  Odd-Eyes Override Dragon
 23420  Speedroid Darumaknocker
 23421  Lunalight Scarlet Tiger
@@ -4312,6 +4434,7 @@
 23428  The Magical King of Dimension Zeta
 23429  Leng Ling
 23430  Headhunters' Lemurcunning
+23432  Crocodile
 23433  Chaos Emperor Dragon - Envoy of the End
 23434  XYZ-Dragon Cannon
 23435  YXZ-Cannon Dragon
@@ -4361,6 +4484,21 @@
 23503  Ultimate Sky
 23504  Dominusteer Rosepamela
 23513  Audhumla, Progenitor of the Frozen Expanse
+23514  Tigress in Silent Repose
+23515  Just Flip a Coin
+23516  Kumenyo, the Nine-Hued Deer
+23517  Kerolia the Frolicsome
+23518  Archidux, the Squid Sorcerer
+23519  Skyborne Blue Cularsaw
+23520  Half Slice of Nickeline
+23521  Chaospawn Bishop
+23522  Angelechy Castellan
+23523  Angelechy Seneschal
+23524  Angelechy Strategy Score
+23525  Angelechy Brilliant Move
+23526  Angelechy Opposition
+23527  Angelechy Endgame Problem
+23528  Angelechy Verdict
 23530  Chaoskampf Beast Leviatriton
 23531  Destined Duel
 23532  Sennet Prophet - Nefertari
@@ -4381,7 +4519,7 @@
 23547  Raise Moon Lamp Croucier
 23548  Raise Moon Starter Squeeze
 23549  Raise Moon Sky Cielo - No More Bets
-23550  Raise Moon Hope Squeeze - Jackpot
+23550  Squeeze, the Full Moon of Raise Moon - JACKPOT!
 23551  The Stars of Raise Moon
 23552  "Raise Moon" the City that Never Sleeps
 23553  The Glitter of Raise Moon
@@ -4396,31 +4534,31 @@
 23562  Xenovader△ Territory - Valvols
 23563  Trirealm Rift Gospel
 23564  Xenovader△ Judgment
-23565  YAC1-JP001
-23566  YAC1-JP002
-23567  YAC1-JP003
+23565  Exodia the Obliterator
+23566  Perfect Eclosion - Perfectly Ultimate Great Moth
+23567  Harpie Lady - Elegant Egotist
 23568  Blue-Eyes Ultimate Dragon, the God-Surpassing Servant
 23569  Barrel Dragon the Machine Dragon
 23570  Relinquished the Wicked Eye of Illusion
-23571  YAC1-JP007
+23571  Dark Necrofear, the Ruler of Demise
 23572  Gilford the Lightning, the Warrior of Thunderbolts
 23573  Dark Paladin - Wave-Motion
-23574  YAC1-JP010
+23574  Silent Magician, the Silent Fighter
 23575  Penalty Game "GREED, the Illusion of Avarice"
 23576  Zombyra
 23577  Evil Dragon Cards - Earth Dragon
 23578  Evil Dragon Cards - Metal Dragon
 23579  Super Critical
-23580  YAC1-JP016
-23581  YAC1-JP017
-23582  YAC1-JP018
-23583  YAC1-JP019
-23584  YAC1-JP020
-23585  YAC1-JP021
-23586  YAC1-JP022
-23587  YAC1-JP023
-23588  YAC1-JP024
-23589  YAC1-JP025
+23580  Field Power Bonus
+23581  Aroma Strategy
+23582  King of Yamimado
+23583  Attribute Rejection
+23584  Knight of Twin Swords
+23585  Flashforce Sword
+23586  Archfiend of Gilfer - Flame Attack
+23587  Gearfried the Steel Knight
+23588  Spell Card "Enemy Controller"
+23589  Final Journey of the Soul
 23713  Elemental HERO Neos
 23714  Priestess of Wise Salvation
 23715  Royal Rebel's Pitch Shifter
@@ -4482,7 +4620,7 @@
 23771  Instant Gift
 23772  Final Ritual of the Ancients
 23773  Midnight Reading
-23774  RD/KP26-JP062
+23774  Rebel's Dive
 23775  Star Protector Recapture
 23776  Staaart Boasting About Your Health
 23777  Cathedral of Arthenée
@@ -5326,3 +5464,50 @@
 30971  Expurrely Noir
 30972  Teller of Fairy Tails
 30973  Floowandereeze & Empen
+30974  Clown Crew Biancaviso
+30975  Gate Guardians Combined
+30976  Summoned Skull
+30977  Sennet Prophet - Amenhotep
+30978  Sennetmes Nekhbet
+30979  Verre, the Maid of Endymion
+30980  Genni, the Maid of Endymion
+30981  Raise Moon Lamp Croucier
+30982  Dark Necrofear, the Ruler of Demise
+30983  Earthbound Immortal Aslla piscu
+30984  Earthbound Immortal Ccapac Apu
+30985  Earthbound Immortal Cusillu
+30986  Earthbound Immortal Chacu Challhua
+30987  Earthbound Immortal Ccarayhua
+30988  Earthbound Immortal Uru
+30989  Earthbound Immortal Wiraqocha Rasca
+30990  Fortune Lady Every
+30991  ABC-Dragon Buster
+30992  Fortune Lady Every
+30993  Perfect Eclosion - Perfectly Ultimate Great Moth
+30994  Bloom Diva the Melodious Choir
+30995  CXyz Dark Fairy Cheer Girl
+30996  Goddess Skuld's Oracle
+30997  Goddess Urd's Verdict
+30998  Goddess Verdande's Guidance
+30999  High Priestess of Prophecy
+31000  Kozmo Dark Destroyer
+31001  Mekk-Knight Blue Sky
+31002  Mekk-Knight Green Horizon
+31003  Mekk-Knight Indigo Eclipse
+31004  Mekk-Knight Orange Sunset
+31005  Mekk-Knight Purple Nightfall
+31006  Mekk-Knight Red Moon
+31007  Mekk-Knight Yellow Star
+31008  Mischief of the Time Goddess
+31009  Power Angel Valkyria
+31010  Shiranui Squiresaga
+31011  Silent Magician
+31012  Spellbook of Wisdom
+31013  Supay, Duskwalker
+31014  Talaya, Princess of Cherry Blossoms
+31015  Time Thief Perpetua
+31016  Tour Bus From the Underworld
+31017  The Grand Spellbook Tower
+31018  Harpie Lady - Elegant Egotist
+31019  Exodia the Obliterator
+31020  Silent Magician, the Silent Fighter
